@@ -1,15 +1,27 @@
 import React from 'react';
 import { useParams, useLocation, NavLink } from 'react-router-dom';
 import { useLanguage } from '../context/LanguageContext';
-import { ShieldCheck, Compass, MessageCircle, Phone, CheckCircle2, ArrowRight, Car, Map, Hotel, Utensils, Coffee, Camera, Globe, Languages, Award, Sparkles, Star, Clock, Droplets } from 'lucide-react';
+import { ShieldCheck, Compass, MessageCircle, Phone, CheckCircle2, ArrowRight, Car, Map, Hotel, Utensils, Coffee, Camera, Globe, Languages, Award, Sparkles, Star, Clock, Droplets, Users, Info, ShoppingBag, HeartHandshake, BadgeCheck, ThumbsUp } from 'lucide-react';
 import SEOHead from '../components/SEOHead';
 import { trackWhatsAppClick, trackPhoneCallClick } from '../utils/analytics';
 import { getLocalizedPath } from '../config/languages';
+import { SERVICE_EXTRAS_TRANSLATIONS } from '../data/serviceExtrasTranslations';
 
 const ServiceDetailsPage = () => {
     const { serviceId } = useParams();
     const location = useLocation();
     const { t, lang } = useLanguage();
+
+    const pathLang = location.pathname.split('/').filter(Boolean)[0];
+    const activeLang = SERVICE_EXTRAS_TRANSLATIONS[pathLang]
+        ? pathLang
+        : SERVICE_EXTRAS_TRANSLATIONS[lang]
+        ? lang
+        : 'en';
+    const extras = SERVICE_EXTRAS_TRANSLATIONS[activeLang] || SERVICE_EXTRAS_TRANSLATIONS.en;
+    const isCurrentRTL = ['he', 'ar'].includes(activeLang);
+    const guideEx = extras.guide;
+    const taxiEx = extras.taxi;
 
     const pageT = t?.serviceDetails || {};
     const taxiT = t?.taxi || {};
@@ -356,7 +368,10 @@ const ServiceDetailsPage = () => {
     };
 
     return (
-        <div className="min-h-screen bg-[#F8F5EF] text-[#25231F] pt-28 pb-24">
+        <div
+            className={`min-h-screen bg-[#F8F5EF] text-[#25231F] pt-28 pb-24 ${isCurrentRTL ? 'text-right' : 'text-left'}`}
+            dir={isCurrentRTL ? 'rtl' : 'ltr'}
+        >
             <SEOHead
                 title={seo.title}
                 description={seo.description}
@@ -437,6 +452,335 @@ const ServiceDetailsPage = () => {
                         </a>
                     </div>
                 </div>
+
+                {/* ─── Government-Approved Tourist Guides & Official Rate List (if guide) ─── */}
+                {effectiveService === 'guide' && (
+                    <div className="mb-14 space-y-10">
+                        <div className="text-center max-w-3xl mx-auto">
+                            <span className="text-xs font-bold uppercase tracking-[0.25em] text-[#C49A32] bg-[#EFE7D9] px-4 py-1 rounded-full inline-block mb-2">
+                                {guideEx.kicker}
+                            </span>
+                            <h2 className="text-2xl sm:text-4xl font-serif font-black text-[#25231F]">
+                                {guideEx.heading}
+                            </h2>
+                            <p className="text-xs sm:text-sm text-[#25231F]/75 mt-2">
+                                {guideEx.sub}
+                            </p>
+                        </div>
+
+                        {/* Two Category Cards: State Level vs Local Level */}
+                        <div className="grid grid-cols-1 lg:grid-cols-2 gap-7 items-stretch">
+                            {/* 1. State Level Guides */}
+                            <div className="bg-white rounded-3xl border-2 border-[#C49A32]/60 shadow-2xl overflow-hidden flex flex-col justify-between transition-all duration-300 hover:-translate-y-1">
+                                <div>
+                                    <div className="bg-gradient-to-br from-[#1C1A17] via-[#2A251F] to-[#1C1A17] p-6 sm:p-7 text-white text-center relative overflow-hidden">
+                                        <div className="absolute -right-8 -top-8 w-36 h-36 bg-[#C49A32]/15 rounded-full blur-2xl pointer-events-none" />
+                                        <div className="flex flex-wrap items-center justify-center gap-2 mb-3 relative z-10">
+                                            <span className="inline-flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-widest text-[#E5C378] bg-[#C49A32]/20 border border-[#C49A32]/40 px-3 py-1 rounded-full whitespace-nowrap">
+                                                <Award className="w-3.5 h-3.5" /> {guideEx.state.badge}
+                                            </span>
+                                            <span className="text-[10px] font-black uppercase tracking-wider text-[#1C1A17] bg-gradient-to-r from-[#E5C378] to-[#C49A32] px-3 py-1 rounded-full shadow-sm whitespace-nowrap">
+                                                {guideEx.state.tag}
+                                            </span>
+                                        </div>
+                                        <h3 className="text-xl sm:text-2xl font-serif font-black text-white tracking-tight leading-snug relative z-10">
+                                            {guideEx.state.title}
+                                        </h3>
+                                    </div>
+
+                                    <div className="p-5 sm:p-7 space-y-4 text-center">
+                                        <p className="text-xs sm:text-sm text-[#25231F]/80 leading-relaxed">
+                                            {guideEx.state.desc}
+                                        </p>
+
+                                        <div className="p-4 rounded-2xl bg-[#FCFAF6] border border-[#C49A32]/40 flex flex-col items-center justify-center gap-1.5 shadow-sm">
+                                            <span className="text-[10px] font-extrabold uppercase tracking-wider text-[#A65F3D]">
+                                                {guideEx.startingLabel}
+                                            </span>
+                                            <span className="text-3xl font-serif font-black text-[#25231F] leading-none">
+                                                {guideEx.state.price}
+                                            </span>
+                                        </div>
+
+                                        <div className="bg-[#F8F5EF] rounded-2xl p-4 border border-[#EFE7D9] space-y-2 text-xs text-[#25231F]/85 text-left">
+                                            <div className="text-[11px] font-bold uppercase tracking-widest text-[#A65F3D] mb-2 flex items-center justify-center gap-1.5">
+                                                <Sparkles className="w-3.5 h-3.5 text-[#C49A32]" /> {guideEx.state.hlTitle}
+                                            </div>
+                                            {guideEx.state.hls.map((hl, hli) => (
+                                                <div key={hli} className="flex items-start gap-2">
+                                                    <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
+                                                    <span>{hl}</span>
+                                                </div>
+                                            ))}
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div className="px-5 sm:px-7 pb-6 sm:pb-7 grid grid-cols-1 sm:grid-cols-2 gap-3">
+                                    <button
+                                        onClick={() => {
+                                            const msg = `Hello Visit Chittorgarh! I would like to book a *State Level Govt-Approved Guide* and confirm latest rates.`;
+                                            trackWhatsAppClick('service_guide_state_wa');
+                                            window.open(`https://wa.me/917597451057?text=${encodeURIComponent(msg)}`, '_blank');
+                                        }}
+                                        className="w-full py-3.5 bg-[#128C7E] hover:bg-[#075E54] text-white font-black rounded-xl text-xs uppercase tracking-wider flex items-center justify-center gap-2 shadow-md transition-all active:scale-95"
+                                    >
+                                        <MessageCircle className="w-4 h-4 fill-white text-[#128C7E]" /> {guideEx.state.waBtn}
+                                    </button>
+                                    <a
+                                        href="tel:+917597451057"
+                                        onClick={() => trackPhoneCallClick('service_guide_state_call')}
+                                        className="w-full py-3.5 bg-[#25231F] hover:bg-[#3a362f] text-white font-bold rounded-xl text-xs uppercase tracking-wider flex items-center justify-center gap-2 shadow-md transition-all"
+                                    >
+                                        <Phone className="w-4 h-4 text-[#C49A32]" /> {guideEx.callNow}
+                                    </a>
+                                </div>
+                            </div>
+
+                            {/* 2. Local Level Guides */}
+                            <div className="bg-white rounded-3xl border border-[#C49A32]/40 shadow-2xl overflow-hidden flex flex-col justify-between transition-all duration-300 hover:-translate-y-1">
+                                <div>
+                                    <div className="bg-gradient-to-br from-[#7A4126] via-[#945132] to-[#6B371F] p-6 sm:p-7 text-white text-center relative overflow-hidden">
+                                        <div className="absolute -right-8 -top-8 w-36 h-36 bg-[#E5C378]/15 rounded-full blur-2xl pointer-events-none" />
+                                        <div className="flex flex-wrap items-center justify-center gap-2 mb-3 relative z-10">
+                                            <span className="inline-flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-widest text-[#FDE6B6] bg-white/15 border border-white/25 px-3 py-1 rounded-full whitespace-nowrap">
+                                                <Compass className="w-3.5 h-3.5" /> {guideEx.local.badge}
+                                            </span>
+                                            <span className="text-[10px] font-black uppercase tracking-wider text-[#25231F] bg-[#FDE6B6] px-3 py-1 rounded-full shadow-sm whitespace-nowrap">
+                                                {guideEx.local.tag}
+                                            </span>
+                                        </div>
+                                        <h3 className="text-xl sm:text-2xl font-serif font-black text-white tracking-tight leading-snug relative z-10">
+                                            {guideEx.local.title}
+                                        </h3>
+                                    </div>
+
+                                    <div className="p-5 sm:p-7 space-y-4 text-center">
+                                        <p className="text-xs sm:text-sm text-[#25231F]/80 leading-relaxed">
+                                            {guideEx.local.desc}
+                                        </p>
+
+                                        <div className="p-4 rounded-2xl bg-[#FCFAF6] border border-[#A65F3D]/30 flex flex-col items-center justify-center gap-1.5 shadow-sm">
+                                            <span className="text-[10px] font-extrabold uppercase tracking-wider text-[#A65F3D]">
+                                                {guideEx.startingLabel}
+                                            </span>
+                                            <span className="text-3xl font-serif font-black text-[#25231F] leading-none">
+                                                {guideEx.local.price}
+                                            </span>
+                                        </div>
+
+                                        <div className="bg-[#F8F5EF] rounded-2xl p-4 border border-[#EFE7D9] space-y-2 text-xs text-[#25231F]/85 text-left">
+                                            <div className="text-[11px] font-bold uppercase tracking-widest text-[#A65F3D] mb-2 flex items-center justify-center gap-1.5">
+                                                <CheckCircle2 className="w-3.5 h-3.5 text-[#C49A32]" /> {guideEx.local.hlTitle}
+                                            </div>
+                                            {guideEx.local.hls.map((hl, hli) => (
+                                                <div key={hli} className="flex items-start gap-2">
+                                                    <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
+                                                    <span>{hl}</span>
+                                                </div>
+                                            ))}
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div className="px-5 sm:px-7 pb-6 sm:pb-7 grid grid-cols-1 sm:grid-cols-2 gap-3">
+                                    <button
+                                        onClick={() => {
+                                            const msg = `Hello Visit Chittorgarh! I would like to book a *Local Level District-Approved Guide* and confirm latest rates.`;
+                                            trackWhatsAppClick('service_guide_local_wa');
+                                            window.open(`https://wa.me/917597451057?text=${encodeURIComponent(msg)}`, '_blank');
+                                        }}
+                                        className="w-full py-3.5 bg-[#128C7E] hover:bg-[#075E54] text-white font-black rounded-xl text-xs uppercase tracking-wider flex items-center justify-center gap-2 shadow-md transition-all active:scale-95"
+                                    >
+                                        <MessageCircle className="w-4 h-4 fill-white text-[#128C7E]" /> {guideEx.local.waBtn}
+                                    </button>
+                                    <a
+                                        href="tel:+917597451057"
+                                        onClick={() => trackPhoneCallClick('service_guide_local_call')}
+                                        className="w-full py-3.5 bg-[#25231F] hover:bg-[#3a362f] text-white font-bold rounded-xl text-xs uppercase tracking-wider flex items-center justify-center gap-2 shadow-md transition-all"
+                                    >
+                                        <Phone className="w-4 h-4 text-[#C49A32]" /> {guideEx.callNow}
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        {/* Official Guide Rate List */}
+                        <div className="bg-white rounded-3xl p-5 sm:p-8 border-2 border-[#C49A32]/35 shadow-xl">
+                            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-6 pb-4 border-b border-[#EFE7D9]">
+                                <div>
+                                    <span className="text-[10px] font-bold uppercase tracking-widest text-[#A65F3D] block mb-1">
+                                        {guideEx.rateKicker}
+                                    </span>
+                                    <h3 className="text-xl sm:text-2xl font-serif font-black text-[#25231F] flex items-center gap-2">
+                                        <BadgeCheck className="w-5 h-5 text-[#C49A32]" />
+                                        <span>{guideEx.rateHeading}</span>
+                                    </h3>
+                                </div>
+                                <span className="text-[11px] font-bold text-[#25231F]/70 bg-[#F8F5EF] px-3 py-1.5 rounded-full border border-[#EFE7D9] w-fit">
+                                    {guideEx.rateTag}
+                                </span>
+                            </div>
+
+                            <div className="grid grid-cols-1 gap-4 md:hidden">
+                                {[
+                                    { group: `1–4 ${guideEx.thTourists}`, stateFull: '₹1,150', stateHalf: '₹800', localFull: '₹1,000', localHalf: '₹725' },
+                                    { group: `5–15 ${guideEx.thTourists}`, stateFull: '₹1,550', stateHalf: '₹1,150', localFull: '₹1,300', localHalf: '₹875' },
+                                    { group: `16–35 ${guideEx.thTourists}`, stateFull: '₹2,500', stateHalf: '₹1,550', localFull: '₹1,600', localHalf: '₹1,025' },
+                                ].map((row, ri) => (
+                                    <div key={ri} className="rounded-2xl bg-[#FCFAF6] border border-[#EFE7D9] p-4 shadow-sm">
+                                        <div className="flex items-center justify-between mb-3 pb-2 border-b border-[#EFE7D9]">
+                                            <span className="text-sm font-serif font-black text-[#25231F] flex items-center gap-1.5">
+                                                <Users className="w-4 h-4 text-[#C49A32]" /> {row.group}
+                                            </span>
+                                            <span className="text-[10px] font-bold uppercase tracking-wider text-[#A65F3D] bg-[#EFE7D9]/60 px-2.5 py-0.5 rounded-full">
+                                                {guideEx.startingFrom}
+                                            </span>
+                                        </div>
+                                        <div className="grid grid-cols-2 gap-2.5 text-xs">
+                                            <div className="bg-white p-2.5 rounded-xl border border-[#EFE7D9]">
+                                                <span className="text-[10px] text-[#25231F]/60 block">{guideEx.thStateFull}</span>
+                                                <span className="font-serif font-black text-base text-[#25231F]">{row.stateFull}</span>
+                                            </div>
+                                            <div className="bg-white p-2.5 rounded-xl border border-[#EFE7D9]">
+                                                <span className="text-[10px] text-[#25231F]/60 block">{guideEx.thStateHalf}</span>
+                                                <span className="font-serif font-black text-base text-[#25231F]">{row.stateHalf}</span>
+                                            </div>
+                                            <div className="bg-white p-2.5 rounded-xl border border-[#EFE7D9]">
+                                                <span className="text-[10px] text-[#25231F]/60 block">{guideEx.thLocalFull}</span>
+                                                <span className="font-serif font-black text-base text-[#A65F3D]">{row.localFull}</span>
+                                            </div>
+                                            <div className="bg-white p-2.5 rounded-xl border border-[#EFE7D9]">
+                                                <span className="text-[10px] text-[#25231F]/60 block">{guideEx.thLocalHalf}</span>
+                                                <span className="font-serif font-black text-base text-[#A65F3D]">{row.localHalf}</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                ))}
+                            </div>
+
+                            <div className="hidden md:block overflow-x-auto">
+                                <table className="w-full text-xs text-left" dir={isCurrentRTL ? 'rtl' : 'ltr'}>
+                                    <thead>
+                                        <tr className="bg-[#25231F] text-white uppercase tracking-wider text-[11px]">
+                                            <th className="py-3.5 px-4 rounded-tl-xl">{guideEx.thTourists}</th>
+                                            <th className="py-3.5 px-4">{guideEx.thStateFull}</th>
+                                            <th className="py-3.5 px-4">{guideEx.thStateHalf}</th>
+                                            <th className="py-3.5 px-4">{guideEx.thLocalFull}</th>
+                                            <th className="py-3.5 px-4 rounded-tr-xl">{guideEx.thLocalHalf}</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody className="divide-y divide-[#EFE7D9]">
+                                        {[
+                                            { group: '1–4', stateFull: '₹1,150', stateHalf: '₹800', localFull: '₹1,000', localHalf: '₹725' },
+                                            { group: '5–15', stateFull: '₹1,550', stateHalf: '₹1,150', localFull: '₹1,300', localHalf: '₹875' },
+                                            { group: '16–35', stateFull: '₹2,500', stateHalf: '₹1,550', localFull: '₹1,600', localHalf: '₹1,025' },
+                                        ].map((row, ri) => (
+                                            <tr key={ri} className="hover:bg-[#F8F5EF]/80 transition-colors">
+                                                <td className="py-4 px-4 font-bold text-sm text-[#25231F]">{row.group}</td>
+                                                <td className="py-4 px-4 font-serif font-black text-base text-[#25231F]">{row.stateFull}</td>
+                                                <td className="py-4 px-4 font-serif font-bold text-sm text-[#25231F]/85">{row.stateHalf}</td>
+                                                <td className="py-4 px-4 font-serif font-black text-base text-[#A65F3D]">{row.localFull}</td>
+                                                <td className="py-4 px-4 font-serif font-bold text-sm text-[#A65F3D]/90">{row.localHalf}</td>
+                                            </tr>
+                                        ))}
+                                    </tbody>
+                                </table>
+                            </div>
+
+                            {/* Language Extra Charges Highlight Strip */}
+                            <div className="mt-5 p-3.5 sm:p-4 rounded-2xl bg-[#F8F5EF] border border-[#C49A32]/40 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                                <div className="flex items-start gap-2.5 text-xs text-[#25231F]">
+                                    <Languages className="w-4 h-4 text-[#A65F3D] shrink-0 mt-0.5" />
+                                    <span>
+                                        <strong className="text-[#A65F3D]">{guideEx.langLabel}</strong> {guideEx.langText}
+                                    </span>
+                                </div>
+                                <button
+                                    onClick={() => {
+                                        const msg = `Hello Visit Chittorgarh! Please share accurate guide pricing for my preferred language.`;
+                                        trackWhatsAppClick('service_guide_lang_dm_wa');
+                                        window.open(`https://wa.me/917597451057?text=${encodeURIComponent(msg)}`, '_blank');
+                                    }}
+                                    className="px-4 py-2 bg-[#128C7E] hover:bg-[#075E54] text-white font-bold rounded-xl text-[11px] uppercase tracking-wider shrink-0 flex items-center justify-center gap-1.5 shadow-sm transition-colors"
+                                >
+                                    <MessageCircle className="w-3.5 h-3.5" /> {guideEx.langBtn}
+                                </button>
+                            </div>
+                        </div>
+
+                        {/* Important Note – Pricing & Availability */}
+                        <div className="bg-[#FCFAF6] rounded-3xl p-6 sm:p-8 border-2 border-[#C49A32]/35 shadow-sm">
+                            <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+                                <div className="space-y-2.5 max-w-3xl">
+                                    <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[#A65F3D]">
+                                        <Info className="w-4 h-4 text-[#C49A32]" /> {guideEx.noteTitle}
+                                    </div>
+                                    <ul className="space-y-2 text-xs sm:text-sm text-[#25231F]/85">
+                                        {guideEx.notes.map((note, ni) => (
+                                            <li key={ni} className="flex items-start gap-2">
+                                                <span className="w-1.5 h-1.5 rounded-full bg-[#C49A32] shrink-0 mt-2" />
+                                                <span>{note}</span>
+                                            </li>
+                                        ))}
+                                    </ul>
+                                </div>
+                                <div className="shrink-0">
+                                    <button
+                                        onClick={() => {
+                                            const msg = `Hello Visit Chittorgarh! Please confirm the latest tourist guide rates and availability for my trip.`;
+                                            trackWhatsAppClick('service_guide_confirm_rates_wa');
+                                            window.open(`https://wa.me/917597451057?text=${encodeURIComponent(msg)}`, '_blank');
+                                        }}
+                                        className="w-full sm:w-auto px-6 py-3.5 bg-[#C49A32] hover:bg-[#b08728] text-[#1C1A17] font-black rounded-2xl text-xs uppercase tracking-wider flex items-center justify-center gap-2 shadow-md transition-transform hover:scale-[1.02]"
+                                    >
+                                        <MessageCircle className="w-4 h-4" /> {guideEx.noteBtn}
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        {/* Important: Verify Your Tourist Guide */}
+                        <div className="rounded-3xl p-8 sm:p-12 bg-gradient-to-br from-[#25231F] via-[#322C24] to-[#1C1A17] text-white border-2 border-[#C49A32] shadow-2xl relative overflow-hidden">
+                            <div className="max-w-3xl mx-auto text-center relative z-10">
+                                <span className="inline-flex items-center gap-2 px-4 py-1 rounded-full text-[11px] font-bold uppercase tracking-widest bg-[#C49A32]/20 text-[#E5C378] border border-[#C49A32]/40 mb-4">
+                                    <ShieldCheck className="w-4 h-4" /> {guideEx.verifyBadge}
+                                </span>
+                                <h2 className="text-2xl sm:text-4xl font-serif font-black text-white mb-4">
+                                    {guideEx.verifyHeading}
+                                </h2>
+                                <p className="text-xs sm:text-base text-white/90 font-medium mb-3">
+                                    {guideEx.verifyP1}
+                                </p>
+                                <p className="text-xs sm:text-sm text-white/80 leading-relaxed mb-3">
+                                    {guideEx.verifyP2}
+                                </p>
+                                <div className="bg-white/10 border border-white/15 rounded-2xl p-4 sm:p-5 mb-6 text-xs sm:text-sm text-white/90">
+                                    <strong className="text-[#E5C378]">{guideEx.verifyRecLabel}</strong> {guideEx.verifyRec}
+                                </div>
+                                <p className="text-base sm:text-lg font-serif font-bold text-[#E5C378] mb-7">
+                                    {guideEx.verifyMotto}
+                                </p>
+                                <div className="flex flex-col sm:flex-row items-center justify-center gap-3.5">
+                                    <button
+                                        onClick={handleWhatsApp}
+                                        className="w-full sm:w-auto px-8 py-3.5 bg-[#128C7E] hover:bg-[#075E54] text-white rounded-2xl text-xs font-black uppercase tracking-wider flex items-center justify-center gap-2 shadow-lg transition-transform active:scale-95"
+                                    >
+                                        <MessageCircle className="w-4 h-4 fill-white text-[#128C7E]" />
+                                        {guideEx.verifyWa}
+                                    </button>
+                                    <a
+                                        href="tel:+917597451057"
+                                        onClick={() => trackPhoneCallClick('service_guide_verify_call')}
+                                        className="w-full sm:w-auto px-8 py-3.5 bg-[#C49A32] hover:bg-[#b08728] text-[#1C1A17] rounded-2xl text-xs font-black uppercase tracking-wider flex items-center justify-center gap-2 shadow-lg transition-transform active:scale-95"
+                                    >
+                                        <Phone className="w-4 h-4" /> {guideEx.verifyCall}
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                )}
 
                 {/* Available Languages (if guide) */}
                 {service.languages && (
@@ -556,6 +900,302 @@ const ServiceDetailsPage = () => {
                                     <span className="text-xs font-bold text-[#25231F]">{monument}</span>
                                 </div>
                             ))}
+                        </div>
+                    </div>
+                )}
+
+                {/* ─── Sedan Taxi & Auto Rickshaw Starting Tariff (if taxi) ─── */}
+                {effectiveService === 'taxi' && (
+                    <div className="mb-14 space-y-10">
+                        <div className="text-center max-w-2xl mx-auto">
+                            <span className="text-xs font-bold uppercase tracking-[0.25em] text-[#C49A32] bg-[#EFE7D9] px-4 py-1 rounded-full inline-block mb-2">
+                                {taxiEx.kicker}
+                            </span>
+                            <h2 className="text-2xl sm:text-4xl font-serif font-black text-[#25231F]">
+                                {taxiEx.heading}
+                            </h2>
+                            <p className="text-xs sm:text-sm text-[#25231F]/70 mt-1.5">
+                                {taxiEx.sub}
+                            </p>
+                        </div>
+
+                        {/* Separate Premium Pricing Cards: Sedan vs Auto Rickshaw */}
+                        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-stretch">
+                            {/* 1. Sedan Taxi Services Card */}
+                            <div className="bg-white rounded-3xl border-2 border-[#C49A32]/60 shadow-2xl overflow-hidden flex flex-col justify-between transition-all duration-300 hover:-translate-y-1">
+                                <div>
+                                    <div className="bg-gradient-to-br from-[#1C1A17] via-[#2A251F] to-[#1C1A17] p-6 sm:p-7 text-white relative overflow-hidden">
+                                        <div className="absolute -right-8 -top-8 w-36 h-36 bg-[#C49A32]/15 rounded-full blur-2xl pointer-events-none" />
+                                        <div className="flex items-center justify-between gap-2 mb-3 relative z-10">
+                                            <span className="inline-flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-widest text-[#E5C378] bg-[#C49A32]/20 border border-[#C49A32]/40 px-3 py-1 rounded-full">
+                                                <Car className="w-3.5 h-3.5" /> {taxiEx.sedan.badge}
+                                            </span>
+                                            <span className="text-[10px] font-black uppercase tracking-wider text-[#1C1A17] bg-gradient-to-r from-[#E5C378] to-[#C49A32] px-3 py-1 rounded-full shadow-sm">
+                                                {taxiEx.sedan.tag}
+                                            </span>
+                                        </div>
+                                        <h3 className="text-2xl sm:text-3xl font-serif font-black text-white tracking-tight relative z-10">
+                                            {taxiEx.sedan.title}
+                                        </h3>
+                                        <p className="text-xs text-white/70 mt-1 relative z-10">
+                                            {taxiEx.sedan.sub}
+                                        </p>
+                                    </div>
+
+                                    <div className="p-5 sm:p-7 space-y-3">
+                                        {taxiEx.sedan.routes.map((item, idx) => (
+                                            <div
+                                                key={idx}
+                                                className="p-3.5 sm:p-4 rounded-2xl bg-[#FCFAF6] border border-[#EFE7D9] hover:border-[#C49A32] hover:bg-white transition-all flex items-center justify-between gap-3 shadow-sm"
+                                            >
+                                                <div className="min-w-0 flex-1">
+                                                    <div className="text-xs sm:text-sm font-bold text-[#25231F] leading-snug">
+                                                        {item.route}
+                                                    </div>
+                                                    <div className="text-[11px] text-[#25231F]/60 mt-0.5 leading-snug">
+                                                        {item.note}
+                                                    </div>
+                                                </div>
+                                                <div className="text-right shrink-0 bg-[#F8F5EF] px-3 py-2 rounded-xl border border-[#C49A32]/30">
+                                                    <span className="text-[9px] font-extrabold uppercase tracking-wider text-[#A65F3D] block leading-none mb-1">
+                                                        {taxiEx.startingFrom}
+                                                    </span>
+                                                    <span className="text-base sm:text-lg font-serif font-black text-[#25231F] leading-none">
+                                                        {item.price}
+                                                    </span>
+                                                </div>
+                                            </div>
+                                        ))}
+
+                                        <div className="mt-4 bg-[#F8F5EF] rounded-2xl p-4 sm:p-5 border border-[#EFE7D9]">
+                                            <div className="text-[11px] font-bold uppercase tracking-widest text-[#A65F3D] mb-3 flex items-center gap-1.5">
+                                                <Sparkles className="w-3.5 h-3.5 text-[#C49A32]" /> {taxiEx.sedan.facTitle}
+                                            </div>
+                                            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs text-[#25231F]/85">
+                                                {taxiEx.sedan.facs.map((fac, fi) => {
+                                                    const FacIcon = fi === 0 ? Users : fi === 1 ? Droplets : fi === 2 ? CheckCircle2 : Info;
+                                                    return (
+                                                        <div key={fi} className="flex items-start gap-2">
+                                                            <FacIcon className={`w-4 h-4 shrink-0 mt-0.5 ${fi === 1 || fi === 2 ? 'text-emerald-600' : 'text-[#C49A32]'}`} />
+                                                            <span>{fac}</span>
+                                                        </div>
+                                                    );
+                                                })}
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div className="px-5 sm:px-7 pb-6 sm:pb-7 pt-2 grid grid-cols-1 sm:grid-cols-2 gap-3">
+                                    <button
+                                        onClick={() => {
+                                            const msg = `Hello Visit Chittorgarh! I would like to book a *Sedan Taxi* and confirm exact pricing.`;
+                                            trackWhatsAppClick('service_sedan_wa');
+                                            window.open(`https://wa.me/917597451057?text=${encodeURIComponent(msg)}`, '_blank');
+                                        }}
+                                        className="w-full py-3.5 bg-[#128C7E] hover:bg-[#075E54] text-white font-black rounded-xl text-xs uppercase tracking-wider flex items-center justify-center gap-2 shadow-md transition-all active:scale-95"
+                                    >
+                                        <MessageCircle className="w-4 h-4 fill-white text-[#128C7E]" /> {taxiEx.sedan.waBtn}
+                                    </button>
+                                    <a
+                                        href="tel:+917597451057"
+                                        onClick={() => trackPhoneCallClick('service_sedan_call')}
+                                        className="w-full py-3.5 bg-[#25231F] hover:bg-[#3a362f] text-white font-bold rounded-xl text-xs uppercase tracking-wider flex items-center justify-center gap-2 shadow-md transition-all"
+                                    >
+                                        <Phone className="w-4 h-4 text-[#C49A32]" /> {taxiEx.callNow}
+                                    </a>
+                                </div>
+                            </div>
+
+                            {/* 2. Auto Rickshaw Services Card */}
+                            <div className="bg-white rounded-3xl border border-[#C49A32]/40 shadow-2xl overflow-hidden flex flex-col justify-between transition-all duration-300 hover:-translate-y-1">
+                                <div>
+                                    <div className="bg-gradient-to-br from-[#7A4126] via-[#945132] to-[#6B371F] p-6 sm:p-7 text-white relative overflow-hidden">
+                                        <div className="absolute -right-8 -top-8 w-36 h-36 bg-[#E5C378]/15 rounded-full blur-2xl pointer-events-none" />
+                                        <div className="flex items-center justify-between gap-2 mb-3 relative z-10">
+                                            <span className="inline-flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-widest text-[#FDE6B6] bg-white/15 border border-white/25 px-3 py-1 rounded-full">
+                                                <Compass className="w-3.5 h-3.5" /> {taxiEx.auto.badge}
+                                            </span>
+                                            <span className="text-[10px] font-black uppercase tracking-wider text-[#25231F] bg-[#FDE6B6] px-3 py-1 rounded-full shadow-sm">
+                                                {taxiEx.auto.tag}
+                                            </span>
+                                        </div>
+                                        <h3 className="text-2xl sm:text-3xl font-serif font-black text-white tracking-tight relative z-10">
+                                            {taxiEx.auto.title}
+                                        </h3>
+                                        <p className="text-xs text-white/80 mt-1 relative z-10">
+                                            {taxiEx.auto.sub}
+                                        </p>
+                                    </div>
+
+                                    <div className="p-5 sm:p-7 space-y-3">
+                                        {taxiEx.auto.routes.map((item, idx) => (
+                                            <div
+                                                key={idx}
+                                                className="p-3.5 sm:p-4 rounded-2xl bg-[#FCFAF6] border border-[#EFE7D9] hover:border-[#A65F3D]/60 hover:bg-white transition-all flex items-center justify-between gap-3 shadow-sm"
+                                            >
+                                                <div className="min-w-0 flex-1">
+                                                    <div className="text-xs sm:text-sm font-bold text-[#25231F] leading-snug">
+                                                        {item.route}
+                                                    </div>
+                                                    <div className="text-[11px] text-[#25231F]/60 mt-0.5 leading-snug">
+                                                        {item.note}
+                                                    </div>
+                                                </div>
+                                                <div className="text-right shrink-0 bg-[#F8F5EF] px-3 py-2 rounded-xl border border-[#A65F3D]/25">
+                                                    <span className="text-[9px] font-extrabold uppercase tracking-wider text-[#A65F3D] block leading-none mb-1">
+                                                        {taxiEx.startingFrom}
+                                                    </span>
+                                                    <span className="text-base sm:text-lg font-serif font-black text-[#25231F] leading-none">
+                                                        {item.price}
+                                                    </span>
+                                                </div>
+                                            </div>
+                                        ))}
+
+                                        <div className="mt-4 bg-[#F8F5EF] rounded-2xl p-4 sm:p-5 border border-[#EFE7D9]">
+                                            <div className="text-[11px] font-bold uppercase tracking-widest text-[#A65F3D] mb-3 flex items-center gap-1.5">
+                                                <CheckCircle2 className="w-3.5 h-3.5 text-[#C49A32]" /> {taxiEx.auto.facTitle}
+                                            </div>
+                                            <div className="space-y-2.5 text-xs text-[#25231F]/85">
+                                                {taxiEx.auto.facs.map((fac, fi) => {
+                                                    const FacIcon = fi === 0 ? Users : fi === 1 ? CheckCircle2 : ShieldCheck;
+                                                    return (
+                                                        <div key={fi} className="flex items-start gap-2">
+                                                            <FacIcon className={`w-4 h-4 shrink-0 mt-0.5 ${fi === 0 ? 'text-[#C49A32]' : 'text-emerald-600'}`} />
+                                                            <span>{fac}</span>
+                                                        </div>
+                                                    );
+                                                })}
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div className="px-5 sm:px-7 pb-6 sm:pb-7 pt-2 grid grid-cols-1 sm:grid-cols-2 gap-3">
+                                    <button
+                                        onClick={() => {
+                                            const msg = `Hello Visit Chittorgarh! I would like to book an *Auto Rickshaw* and confirm exact pricing.`;
+                                            trackWhatsAppClick('service_auto_wa');
+                                            window.open(`https://wa.me/917597451057?text=${encodeURIComponent(msg)}`, '_blank');
+                                        }}
+                                        className="w-full py-3.5 bg-[#128C7E] hover:bg-[#075E54] text-white font-black rounded-xl text-xs uppercase tracking-wider flex items-center justify-center gap-2 shadow-md transition-all active:scale-95"
+                                    >
+                                        <MessageCircle className="w-4 h-4 fill-white text-[#128C7E]" /> {taxiEx.auto.waBtn}
+                                    </button>
+                                    <a
+                                        href="tel:+917597451057"
+                                        onClick={() => trackPhoneCallClick('service_auto_call')}
+                                        className="w-full py-3.5 bg-[#25231F] hover:bg-[#3a362f] text-white font-bold rounded-xl text-xs uppercase tracking-wider flex items-center justify-center gap-2 shadow-md transition-all"
+                                    >
+                                        <Phone className="w-4 h-4 text-[#C49A32]" /> {taxiEx.callNow}
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        {/* 3. Important Pricing Information Disclaimer */}
+                        <div className="bg-[#FCFAF6] rounded-3xl p-6 sm:p-8 border-2 border-[#C49A32]/35 shadow-sm">
+                            <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+                                <div className="space-y-2.5 max-w-3xl">
+                                    <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[#A65F3D]">
+                                        <Info className="w-4 h-4 text-[#C49A32]" /> {taxiEx.discTitle}
+                                    </div>
+                                    <p className="text-xs sm:text-sm text-[#25231F]/85 leading-relaxed">
+                                        {taxiEx.discP1}
+                                    </p>
+                                    <p className="text-xs sm:text-sm text-[#25231F]/85 leading-relaxed">
+                                        {taxiEx.discP2}
+                                    </p>
+                                    <p className="text-xs sm:text-sm font-semibold text-[#25231F]">
+                                        {taxiEx.discP3}
+                                    </p>
+                                </div>
+                                <div className="shrink-0 flex flex-col sm:flex-row lg:flex-col gap-3">
+                                    <button
+                                        onClick={() => {
+                                            const msg = `Hello Visit Chittorgarh! Please share exact pricing and availability for my trip.`;
+                                            trackWhatsAppClick('service_exact_pricing_wa');
+                                            window.open(`https://wa.me/917597451057?text=${encodeURIComponent(msg)}`, '_blank');
+                                        }}
+                                        className="px-6 py-3.5 bg-[#C49A32] hover:bg-[#b08728] text-[#1C1A17] font-black rounded-2xl text-xs uppercase tracking-wider flex items-center justify-center gap-2 shadow-md transition-transform hover:scale-[1.02]"
+                                    >
+                                        <MessageCircle className="w-4 h-4" /> {taxiEx.discBtn}
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        {/* 4. Why Choose Visit Chittorgarh? */}
+                        <div>
+                            <div className="text-center max-w-2xl mx-auto mb-8">
+                                <span className="text-xs font-bold uppercase tracking-[0.25em] text-[#C49A32] bg-[#EFE7D9] px-4 py-1 rounded-full inline-block mb-2">
+                                    {taxiEx.whyKicker}
+                                </span>
+                                <h2 className="text-2xl sm:text-3xl font-serif font-black text-[#25231F]">
+                                    {taxiEx.whyHeading}
+                                </h2>
+                                <p className="text-xs sm:text-sm text-[#25231F]/70 mt-1">
+                                    {taxiEx.whySub}
+                                </p>
+                            </div>
+
+                            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                                {taxiEx.whyItems.map((item, idx) => {
+                                    const TAXI_WHY_ICONS = [ShieldCheck, Droplets, Sparkles, Car, ThumbsUp, ShoppingBag, Utensils, BadgeCheck];
+                                    const IconComp = TAXI_WHY_ICONS[idx] || ShieldCheck;
+                                    return (
+                                        <div
+                                            key={idx}
+                                            className="bg-white rounded-2xl p-5 border border-[#EFE7D9] shadow-heritage hover:border-[#C49A32] hover:-translate-y-0.5 transition-all duration-200 flex flex-col"
+                                        >
+                                            <div className="w-10 h-10 rounded-xl bg-[#F8F5EF] border border-[#EFE7D9] flex items-center justify-center text-[#C49A32] mb-3.5">
+                                                <IconComp className="w-5 h-5" />
+                                            </div>
+                                            <h3 className="text-sm font-serif font-bold text-[#25231F] mb-1.5">
+                                                {item.title}
+                                            </h3>
+                                            <p className="text-xs text-[#25231F]/75 leading-relaxed">
+                                                {item.desc}
+                                            </p>
+                                        </div>
+                                    );
+                                })}
+                            </div>
+                        </div>
+
+                        {/* 5. Customer Trust & Service Promise */}
+                        <div className="rounded-3xl p-8 sm:p-12 bg-gradient-to-br from-[#25231F] via-[#322C24] to-[#1C1A17] text-white border-2 border-[#C49A32] shadow-2xl relative overflow-hidden">
+                            <div className="max-w-3xl mx-auto text-center relative z-10">
+                                <span className="inline-flex items-center gap-2 px-4 py-1 rounded-full text-[11px] font-bold uppercase tracking-widest bg-[#C49A32]/20 text-[#E5C378] border border-[#C49A32]/40 mb-4">
+                                    <HeartHandshake className="w-4 h-4" /> {taxiEx.promiseBadge}
+                                </span>
+                                <h2 className="text-2xl sm:text-4xl font-serif font-black text-white mb-4">
+                                    {taxiEx.promiseHeading}
+                                </h2>
+                                <p className="text-xs sm:text-base text-white/85 leading-relaxed mb-4">
+                                    {taxiEx.promiseP1}
+                                </p>
+                                <p className="text-xs sm:text-base text-[#E5C378] leading-relaxed mb-8 font-medium">
+                                    {taxiEx.promiseP2}
+                                </p>
+                                <div className="flex flex-col sm:flex-row items-center justify-center gap-3.5">
+                                    <button
+                                        onClick={handleWhatsApp}
+                                        className="w-full sm:w-auto px-8 py-3.5 bg-[#128C7E] hover:bg-[#075E54] text-white rounded-2xl text-xs font-black uppercase tracking-wider flex items-center justify-center gap-2 shadow-lg transition-transform active:scale-95"
+                                    >
+                                        <MessageCircle className="w-4 h-4 fill-white text-[#128C7E]" />
+                                        {taxiEx.waBook}
+                                    </button>
+                                    <a
+                                        href="tel:+917597451057"
+                                        onClick={() => trackPhoneCallClick('service_promise_call')}
+                                        className="w-full sm:w-auto px-8 py-3.5 bg-[#C49A32] hover:bg-[#b08728] text-[#1C1A17] rounded-2xl text-xs font-black uppercase tracking-wider flex items-center justify-center gap-2 shadow-lg transition-transform active:scale-95"
+                                    >
+                                        <Phone className="w-4 h-4" /> {taxiEx.callConcierge}
+                                    </a>
+                                </div>
+                            </div>
                         </div>
                     </div>
                 )}

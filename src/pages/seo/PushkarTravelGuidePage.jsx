@@ -29,6 +29,7 @@ import {
   HeartHandshake,
 } from 'lucide-react';
 import SEOHead from '../../components/SEOHead';
+import WhatsAppConfirmation from '../../components/WhatsAppConfirmation';
 import { useLanguage } from '../../context/LanguageContext';
 import { getPushkarContent } from '../../data/pushkarData';
 
@@ -389,6 +390,7 @@ const PushkarTravelGuidePage = () => {
 
   const [activeTab, setActiveTab] = useState('all');
   const [openFaq, setOpenFaq] = useState(0);
+  const [submittedWaUrl, setSubmittedWaUrl] = useState('');
 
   // Enquiry form state
   const [formState, setFormState] = useState({
@@ -410,7 +412,9 @@ const PushkarTravelGuidePage = () => {
   const handleFormSubmit = (e) => {
     e.preventDefault();
     const message = `Namaste / Shalom Visit Chittorgarh!%0A%0AInquiring from Pushkar Travel Guide (%23${activeLang.toUpperCase()}):%0A👤 Name: ${encodeURIComponent(formState.name)}%0A📞 Phone: ${encodeURIComponent(formState.phone)}%0A📅 Travel Date: ${encodeURIComponent(formState.date)}%0A👥 Guests: ${encodeURIComponent(formState.guests)}%0A🚖 Service: ${encodeURIComponent(formState.service)}%0A%0APlease share availability and best quote.`;
-    window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${message}`, '_blank');
+    const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${message}`;
+    setSubmittedWaUrl(waUrl);
+    window.open(waUrl, '_blank', 'noopener,noreferrer');
   };
 
   const triggerPlanTrip = () => {
@@ -1015,6 +1019,18 @@ const PushkarTravelGuidePage = () => {
               {content.enquiryForm.subheading}
             </p>
 
+            {submittedWaUrl ? (
+              <WhatsAppConfirmation
+                name={formState.name}
+                waUrl={submittedWaUrl}
+                summary={[
+                  { label: 'Phone', value: formState.phone },
+                  { label: 'Service', value: formState.service },
+                  { label: 'Date', value: formState.date },
+                ]}
+                onReset={() => setSubmittedWaUrl('')}
+              />
+            ) : (
             <form onSubmit={handleFormSubmit} className="space-y-4 text-xs">
               <div>
                 <label className="block text-[#25231F] font-bold mb-1">
@@ -1104,6 +1120,7 @@ const PushkarTravelGuidePage = () => {
                 <MessageCircle className="w-4 h-4" /> {content.enquiryForm.btnSubmit}
               </button>
             </form>
+            )}
           </div>
 
           {/* FAQ Accordion */}

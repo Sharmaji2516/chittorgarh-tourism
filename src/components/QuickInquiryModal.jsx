@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { X, Calendar, User, Phone, CheckCircle2, Loader2, Star, ShieldCheck, Mail } from 'lucide-react';
 import { saveBookingToFirebase } from '../lib/firebase';
+import WhatsAppConfirmation from './WhatsAppConfirmation';
 
 const QuickInquiryModal = ({ isOpen, onClose, entityName, category }) => {
     const [formData, setFormData] = useState({
@@ -146,23 +147,19 @@ const QuickInquiryModal = ({ isOpen, onClose, entityName, category }) => {
 
                         <div className="p-6 md:p-10">
                             {submitted ? (
-                                <motion.div
-                                    initial={{ opacity: 0, scale: 0.9 }} animate={{ opacity: 1, scale: 1 }}
-                                    className="flex flex-col items-center text-center space-y-6"
-                                >
-                                    <div className="w-20 h-20 bg-royal-gold rounded-full flex items-center justify-center shadow-2xl shadow-royal-gold/20">
-                                        <CheckCircle2 className="w-10 h-10 text-royal-black" />
-                                    </div>
-                                    <div className="space-y-4">
-                                        <h4 className="text-2xl font-serif text-white">Shukriya!</h4>
-                                        <p className="text-royal-gold/80 text-[11px] font-black uppercase tracking-[0.2em] leading-relaxed">
-                                            The owner will contact you soon to confirm availability and provide the best pricing.
-                                        </p>
-                                    </div>
-                                    <button onClick={onClose} className="w-full py-4 bg-white/5 border border-white/10 text-white font-black uppercase tracking-widest text-[10px] rounded-2xl hover:bg-white hover:text-black transition-all">
-                                        Done
-                                    </button>
-                                </motion.div>
+                                <WhatsAppConfirmation
+                                    name={formData.name}
+                                    waUrl={`https://wa.me/917597451057?text=${encodeURIComponent(`Hello Visit Chittorgarh! I submitted an inquiry for ${entityName} (${formData.startDate} to ${formData.endDate}).`)}`}
+                                    subtitle="The owner will contact you soon to confirm availability and provide the best pricing."
+                                    summary={[
+                                        { label: 'Service', value: entityName },
+                                        { label: 'Phone', value: formData.phone },
+                                        { label: 'Dates', value: `${formData.startDate} → ${formData.endDate}` },
+                                    ]}
+                                    onReset={onClose}
+                                    resetLabel="Done"
+                                    dark
+                                />
                             ) : (
                                 <form onSubmit={handleSubmit} className="space-y-6">
                                     <div className="grid grid-cols-2 gap-4">

@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import WhatsAppConfirmation from './WhatsAppConfirmation';
 import {
   X, Calendar, User, Phone, Mail, MapPin, Users, Clock,
   CheckCircle2, MessageSquare, AlertCircle, Compass, ChevronDown, ShieldCheck, ArrowRight
@@ -224,38 +225,17 @@ const TripPlannerModal = ({
         </div>
 
         {isSuccess ? (
-          <div className="p-6 sm:p-10 text-center overflow-y-auto flex-1">
-            <div className="w-14 h-14 bg-emerald-100 text-emerald-700 rounded-full flex items-center justify-center mx-auto mb-4">
-              <CheckCircle2 className="w-8 h-8" />
-            </div>
-            <h3 className="text-2xl font-serif font-bold text-[#25231F] mb-2">
-              Inquiry Connected!
-            </h3>
-            <p className="text-xs sm:text-sm text-[#25231F]/75 max-w-md mx-auto mb-6 leading-relaxed">
-              Your {isFocused ? <strong>{itemName}</strong> : 'trip'} inquiry is pre-filled in WhatsApp with our local Chittorgarh desk (
-              <strong className="text-[#25231F]">{VERIFIED_PHONE_DISPLAY}</strong>).
-            </p>
-            <div className="flex flex-col sm:flex-row gap-3 justify-center">
-              <a
-                href={`https://wa.me/${VERIFIED_WA_NUMBER}`}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="px-6 py-3.5 bg-[#128C7E] hover:bg-[#0f766a] text-white font-bold rounded-xl text-xs uppercase tracking-wider flex items-center justify-center gap-2 shadow-md"
-              >
-                <MessageSquare className="w-4 h-4" />
-                Continue in WhatsApp
-              </a>
-              <button
-                type="button"
-                onClick={() => {
-                  setIsSuccess(false);
-                  onClose();
-                }}
-                className="px-6 py-3.5 bg-[#EFE7D9] text-[#25231F] font-semibold rounded-xl text-xs uppercase tracking-wider hover:bg-[#E4DAC6] transition-colors"
-              >
-                Done
-              </button>
-            </div>
+          <div className="p-6 sm:p-8 overflow-y-auto flex-1">
+            <WhatsAppConfirmation
+              name={name}
+              waUrl={`https://wa.me/${VERIFIED_WA_NUMBER}`}
+              subtitle={`Your ${isFocused ? itemName : 'trip'} inquiry has been sent to our local Chittorgarh desk (${VERIFIED_PHONE_DISPLAY}).`}
+              onReset={() => {
+                setIsSuccess(false);
+                onClose();
+              }}
+              resetLabel="Done"
+            />
           </div>
         ) : (
           <form onSubmit={handleFormSubmit} className="flex flex-col flex-1 min-h-0 overflow-hidden">

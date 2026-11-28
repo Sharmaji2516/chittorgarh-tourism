@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Phone, MessageCircle, Mail, Clock, ShieldCheck, Send, ShieldCheck as CheckIcon } from 'lucide-react';
 import SEOHead from '../components/SEOHead';
+import WhatsAppConfirmation from '../components/WhatsAppConfirmation';
 import { trackWhatsAppClick, trackPhoneCallClick } from '../utils/analytics';
 import { useLanguage } from '../context/LanguageContext';
 import { getLocalizedPath } from '../config/languages';
@@ -16,6 +17,8 @@ const ContactPage = () => {
     message: ''
   });
 
+  const [submittedWaUrl, setSubmittedWaUrl] = useState('');
+
   const handleFormSubmit = (e) => {
     e.preventDefault();
     const msg = `🏰 *Direct Inquiry from VisitChittorgarh.in*\n\n` +
@@ -24,8 +27,10 @@ const ContactPage = () => {
       `• *Service Required:* ${formData.service}\n` +
       `• *Travel Date:* ${formData.date || 'Flexible'}\n` +
       `• *Details:* ${formData.message || 'Please contact me with quotation and availability.'}`;
+    const waUrl = `https://wa.me/917597451057?text=${encodeURIComponent(msg)}`;
     trackWhatsAppClick('contact_page_form');
-    window.open(`https://wa.me/917597451057?text=${encodeURIComponent(msg)}`, '_blank');
+    setSubmittedWaUrl(waUrl);
+    window.open(waUrl, '_blank', 'noopener,noreferrer');
   };
 
   return (
@@ -174,6 +179,18 @@ const ContactPage = () => {
             <p className="text-xs text-[#25231F]/70 mb-6 font-light">
               {pageT.formDesc || "Fill out your travel details and connect immediately with our verified team via WhatsApp."}
             </p>
+            {submittedWaUrl ? (
+              <WhatsAppConfirmation
+                name={formData.name}
+                waUrl={submittedWaUrl}
+                summary={[
+                  { label: 'Phone', value: formData.phone },
+                  { label: 'Service', value: formData.service },
+                  { label: 'Date', value: formData.date || 'Flexible' },
+                ]}
+                onReset={() => setSubmittedWaUrl('')}
+              />
+            ) : (
             <form onSubmit={handleFormSubmit} className="space-y-4">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
@@ -256,6 +273,7 @@ const ContactPage = () => {
                 <span>{pageT.submitBtn || "Send on WhatsApp"}</span>
               </button>
             </form>
+            )}
           </div>
 
           {/* Trust & Google Review Card: Right 5 Columns */}
