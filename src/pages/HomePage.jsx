@@ -213,6 +213,82 @@ const HomePage = () => {
       {/* SECTION 1: Premium Hero Section */}
       <Hero />
 
+      {/* Rajasthan Government Approved Startup Recognition Strip */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 pb-8 sm:pb-12">
+        <div className="rounded-2xl sm:rounded-3xl bg-gradient-to-r from-[#1C1A17] via-[#2B241D] to-[#1C1A17] border-2 border-[#C49A32]/65 px-5 py-4 sm:px-8 sm:py-5 shadow-xl flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
+          <div className="flex flex-col sm:flex-row items-center gap-3.5">
+            <div className="w-11 h-11 rounded-2xl bg-[#C49A32]/20 border border-[#C49A32]/50 flex items-center justify-center text-[#E5C378] shrink-0">
+              <Award className="w-6 h-6" />
+            </div>
+            <div>
+              <span className="text-[10px] font-extrabold uppercase tracking-[0.22em] text-[#E5C378] block">
+                Official Government Recognition
+              </span>
+              <h2 className="text-sm sm:text-base font-serif font-bold text-white">
+                We Are a Rajasthan Government Approved Startup — Authorized Heritage &amp; Travel Concierge
+              </h2>
+            </div>
+          </div>
+          <div className="flex flex-wrap items-center justify-center gap-2 shrink-0">
+            <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/10 border border-white/15 text-[11px] font-bold text-white">
+              <ShieldCheck className="w-3.5 h-3.5 text-[#E5C378]" /> Govt. Approved
+            </span>
+            <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/10 border border-white/15 text-[11px] font-bold text-white">
+              <CheckCircle2 className="w-3.5 h-3.5 text-[#E5C378]" /> Verified Local Desk
+            </span>
+          </div>
+        </div>
+
+        {/* Advance Booking & Full Package Privilege Banner */}
+        <div className="mt-5 rounded-3xl bg-gradient-to-br from-[#FFF8E7] via-[#FDF0D5] to-[#FFFDF8] border-2 border-[#C49A32] p-6 sm:p-8 shadow-xl text-center relative overflow-hidden">
+          <div className="max-w-3xl mx-auto space-y-5 relative z-10">
+            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#25231F] text-[#E5C378] text-[10px] font-black uppercase tracking-[0.2em] shadow-sm">
+              <Sparkles className="w-3.5 h-3.5" /> Exclusive Guest Privilege • From Us to You
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div className="bg-white/95 rounded-2xl p-5 border border-[#C49A32]/40 shadow-sm flex flex-col items-center text-center">
+                <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#E5C378] to-[#C49A32] text-[#1C1A17] flex items-center justify-center font-black text-sm mb-2.5 shadow-sm">
+                  5%
+                </div>
+                <span className="text-[10px] font-black uppercase tracking-widest text-[#A65F3D] mb-1">
+                  Book Before Arrival
+                </span>
+                <p className="text-xs sm:text-sm font-bold text-[#25231F] leading-snug">
+                  Book any service before reaching &amp; get{' '}
+                  <span className="text-[#A65F3D]">up to 5% off</span>.
+                </p>
+              </div>
+
+              <div className="bg-white/95 rounded-2xl p-5 border border-[#C49A32]/40 shadow-sm flex flex-col items-center text-center">
+                <div className="w-10 h-10 rounded-xl bg-[#25231F] text-[#E5C378] flex items-center justify-center mb-2.5 shadow-sm">
+                  <Award className="w-5 h-5" />
+                </div>
+                <span className="text-[10px] font-black uppercase tracking-widest text-[#A65F3D] mb-1">
+                  Full Package Gift
+                </span>
+                <p className="text-xs sm:text-sm font-bold text-[#25231F] leading-snug">
+                  Book a full trip with us &amp; get{' '}
+                  <span className="text-[#A65F3D]">up to 5% off or a free meal</span>.
+                </p>
+              </div>
+            </div>
+
+            <div className="pt-1 flex flex-col items-center gap-3">
+              <button
+                onClick={() => triggerPlanTrip()}
+                className="w-full sm:w-auto px-8 py-3.5 bg-gradient-to-r from-[#128C7E] to-[#075E54] hover:brightness-110 text-white font-black rounded-2xl text-xs uppercase tracking-wider inline-flex items-center justify-center gap-2 shadow-lg transition-transform active:scale-95"
+              >
+                <MessageCircle className="w-4 h-4" /> Claim Your Privilege <ArrowRight className="w-4 h-4" />
+              </button>
+              <p className="text-[11px] text-[#25231F]/65 font-medium max-w-xl">
+                *Terms &amp; Conditions apply. Exact reward is decided by our team, but something special is assured from us to you.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* SECTION 2: Dual Concierge Mode (Advance Trip Planning vs Instant On-Spot Arrival) */}
       <section className="relative z-20 -mt-6 sm:-mt-12 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-2xl mx-auto mb-6 sm:mb-8">

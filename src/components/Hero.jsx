@@ -1,5 +1,5 @@
-import React from 'react';
-import { motion } from 'framer-motion';
+import React, { useState, useEffect } from 'react';
+import { motion, AnimatePresence } from 'framer-motion';
 import { useLanguage } from '../context/LanguageContext';
 import { Award, MessageCircle } from 'lucide-react';
 import { trackWhatsAppClick } from '../utils/analytics';
@@ -7,40 +7,75 @@ import { trackWhatsAppClick } from '../utils/analytics';
 const VERIFIED_WA_LINK =
   'https://wa.me/917597451057?text=Namaste!%20I%20would%20like%20to%20plan%20a%20tour%20to%20Chittorgarh%20Fort.%20Please%20share%20details.';
 
+const BANNER_IMAGES = [
+  { src: '/home-banner/fort-1.jpg', alt: 'Chittorgarh Fort Panoramic View 1' },
+  { src: '/home-banner/udaipur-1.jpg', alt: 'Udaipur Heritage View 1' },
+  { src: '/home-banner/sanwariya-1.jpg', alt: 'Sanwariya Seth Temple Chittorgarh' },
+  { src: '/home-banner/fort-2.jpg', alt: 'Chittorgarh Fort Heritage View 2' },
+  { src: '/home-banner/udaipur-2.jpg', alt: 'Udaipur Heritage View 2' },
+  { src: '/home-banner/fort-3.jpg', alt: 'Chittorgarh Fort Architecture View 3' },
+  { src: '/home-banner/udaipur-3.jpg', alt: 'Udaipur Lake & Palace View 3' },
+  { src: '/home-banner/fort-4.jpg', alt: 'Chittorgarh Fort View 4' },
+  { src: '/home-banner/udaipur-4.jpg', alt: 'Udaipur Heritage View 4' },
+  { src: '/home-banner/udaipur-5.jpg', alt: 'Udaipur Lake View 5' },
+  { src: '/home-banner/udaipur-6.jpg', alt: 'Udaipur Royal View 6' },
+];
+
 const Hero = () => {
   const { t, lang } = useLanguage();
   const heroT = t.hero || {};
   const statsT = heroT.stats || {};
+  const [currentSlide, setCurrentSlide] = useState(0);
+
+  // Auto-advance banner slider every 5 seconds
+  useEffect(() => {
+    const timer = setInterval(() => {
+      setCurrentSlide((prev) => (prev + 1) % BANNER_IMAGES.length);
+    }, 5000);
+    return () => clearInterval(timer);
+  }, []);
 
   return (
-    <header className="relative w-full bg-[#F8F5EF] overflow-hidden">
-      {/* Visual Hero Banner */}
-      <div className="relative w-full min-h-[92vh] sm:min-h-[90vh] flex items-center justify-center">
-        {/* Background Image with Warm Heritage Vignette */}
-        <div className="absolute inset-0 z-0">
-          <img
-            src="/Fort.webp"
-            srcSet="/Fort-mobile.webp 600w, /Fort.webp 1200w"
-            sizes="100vw"
-            alt="Chittorgarh Fort — UNESCO World Heritage Site in Rajasthan, India"
-            fetchPriority="high"
-            decoding="sync"
-            width={1200}
-            height={675}
-            className="w-full h-full object-cover object-center scale-105"
-          />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#25231F]/95 via-[#25231F]/50 to-[#25231F]/35"></div>
-          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-transparent via-[#25231F]/25 to-[#25231F]/80"></div>
-        </div>
+    <header className="relative w-full bg-[#1C1A17] overflow-hidden pt-[68px] sm:pt-[96px]">
+      {/* ─── 1. Full-Width Automatic Image Slider (No Text / No Dots / Full Uncropped) ─── */}
+      <section
+        aria-label="Home Page Banner Carousel"
+        className="relative w-full h-[74vh] sm:h-[82vh] lg:h-[86vh] bg-[#1C1A17] overflow-hidden"
+      >
+        <AnimatePresence mode="sync">
+          <motion.div
+            key={BANNER_IMAGES[currentSlide].src}
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            transition={{ duration: 0.85, ease: 'easeInOut' }}
+            className="absolute inset-0 w-full h-full"
+          >
+            {/* Ambient blurred backdrop so portrait/landscape photos fill width cleanly without cropping */}
+            <div
+              aria-hidden="true"
+              style={{ backgroundImage: `url('${BANNER_IMAGES[currentSlide].src}')` }}
+              className="absolute inset-0 bg-cover bg-center blur-2xl scale-110 opacity-60"
+            />
+            <img
+              src={BANNER_IMAGES[currentSlide].src}
+              alt={BANNER_IMAGES[currentSlide].alt}
+              draggable={false}
+              className="relative z-10 w-full h-full object-contain object-center select-none"
+            />
+          </motion.div>
+        </AnimatePresence>
+      </section>
 
-        {/* Hero Content */}
-        <div className="relative z-10 w-full max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-24 pb-14 sm:py-36 text-center text-white">
+      {/* ─── 2. Existing Homepage Hero Content (Below Image Slider) ─── */}
+      <div className="relative w-full bg-gradient-to-b from-[#1C1A17] via-[#25231F] to-[#1C1A17] text-white border-t border-[#C49A32]/25">
+        <div className="w-full max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 text-center">
           {/* Heritage Badge */}
           <motion.div
             initial={{ opacity: 0, y: -15 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
-            className="inline-flex items-center gap-1.5 sm:gap-2 px-3.5 py-1 sm:px-4 sm:py-1.5 rounded-full bg-white/15 backdrop-blur-md border border-white/25 text-white text-[10px] sm:text-xs font-semibold uppercase tracking-[0.2em] mb-4 sm:mb-6 shadow-sm"
+            className="inline-flex items-center gap-1.5 sm:gap-2 px-3.5 py-1 sm:px-4 sm:py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-white text-[10px] sm:text-xs font-semibold uppercase tracking-[0.2em] mb-4 sm:mb-6 shadow-sm"
           >
             <Award className="w-3.5 h-3.5 text-[#DFBA5A] shrink-0" />
             <span className="truncate">
@@ -114,7 +149,7 @@ const Hero = () => {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.8, delay: 0.6 }}
-            className="mt-8 sm:mt-12 p-3 sm:p-5 rounded-2xl sm:rounded-3xl bg-black/40 backdrop-blur-md border border-white/15 grid grid-cols-2 md:grid-cols-4 gap-2.5 sm:gap-4 text-center max-w-3xl mx-auto"
+            className="mt-8 sm:mt-12 p-3 sm:p-5 rounded-2xl sm:rounded-3xl bg-black/35 backdrop-blur-md border border-white/15 grid grid-cols-2 md:grid-cols-4 gap-2.5 sm:gap-4 text-center max-w-3xl mx-auto"
           >
             <div className="flex flex-col items-center gap-0.5 p-1.5 rounded-xl bg-white/5">
               <span className="font-serif text-lg sm:text-2xl font-bold text-[#DFBA5A]">

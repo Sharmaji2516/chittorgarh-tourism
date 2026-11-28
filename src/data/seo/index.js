@@ -146,6 +146,13 @@ export const CORE_SITE_ROUTES = [
     priority: '0.94',
   },
   {
+    path: '/rajasthan-travel-services',
+    title: 'Rajasthan Travel & Concierge Services | Taxi, Guides, Stays & Tours',
+    description: 'Complete Rajasthan travel and concierge services by Visit Chittorgarh across Udaipur, Jaipur, Pushkar, Ajmer, Jodhpur, Mount Abu, and Chittorgarh.',
+    changefreq: 'weekly',
+    priority: '0.95',
+  },
+  {
     path: '/royal-journeys',
     title: 'Chittorgarh Tour Packages | Curated Mewar Heritage Itineraries',
     description: 'Browse curated 1-day, 2-day, and 3-day Chittorgarh Fort & Rajasthan heritage tour packages with authorized guides and private AC cabs.',

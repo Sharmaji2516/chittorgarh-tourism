@@ -37,6 +37,7 @@ const ChittorgarhThreeDaysTour = lazy(() => import('./pages/seo/ChittorgarhThree
 const PlacesToVisitPage = lazy(() => import('./pages/seo/PlacesToVisitPage'));
 const ChittorgarhTravelGuidePage = lazy(() => import('./pages/seo/ChittorgarhTravelGuidePage'));
 const PushkarTravelGuidePage = lazy(() => import('./pages/seo/PushkarTravelGuidePage'));
+const RajasthanTravelServicesPage = lazy(() => import('./pages/seo/RajasthanTravelServicesPage'));
 const SEODirectoryPage = lazy(() => import('./pages/seo/SEODirectoryPage'));
 const SEODynamicPage = lazy(() => import('./pages/seo/SEODynamicPage'));
 
@@ -207,6 +208,10 @@ const MainContent = () => {
       {
         path: 'pushkar-travel-guide',
         element: <PushkarTravelGuidePage />,
+      },
+      {
+        path: 'rajasthan-travel-services',
+        element: <RajasthanTravelServicesPage />,
       },
       { path: 'destinations-and-routes', element: <SEODirectoryPage /> },
 

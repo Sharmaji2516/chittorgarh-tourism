@@ -127,15 +127,29 @@ const StaysPage = () => {
     setIsStayModalOpen(true);
   };
 
-  const handleDirectWhatsApp = (categoryLabel) => {
-    const msg = categoryLabel
-      ? `🏰 *Stay Enquiry — Visit Chittorgarh*\n\n` +
-      `Hello! I need stays in Chittorgarh (${categoryLabel}).\n` +
-      `Please share available options, property details, and customized stay packages on WhatsApp.`
-      : `🏰 *Stay Enquiry — Visit Chittorgarh*\n\n` +
-      `Hello! I need stays in Chittorgarh.\n` +
-      `Please share available Heritage Properties, Hotels, B&B, or Private Villa options on WhatsApp.`;
-    trackWhatsAppClick('stays_direct_wa', categoryLabel || 'general');
+  const handleDirectWhatsApp = (categoryObj) => {
+    let msg = '';
+    if (categoryObj && typeof categoryObj === 'object') {
+      msg =
+        `🏨 *New Stay Enquiry — ${categoryObj.title}*\n` +
+        `• *Category:* ${categoryObj.badge} (${categoryObj.tag})\n` +
+        `• *Highlights:*\n${(categoryObj.points || []).map((p) => `  - ${p}`).join('\n')}\n` +
+        `• *Page:* ${location.pathname}\n\n` +
+        `Hello Visit Chittorgarh! I need stays in Chittorgarh under *${categoryObj.title}*. Please share suitable property details, availability, and custom packages on WhatsApp.`;
+    } else if (typeof categoryObj === 'string' && categoryObj) {
+      msg =
+        `🏨 *New Stay & Hospitality Enquiry*\n` +
+        `• *Section:* ${categoryObj}\n` +
+        `• *Page:* ${location.pathname}\n\n` +
+        `Hello Visit Chittorgarh! I need stays / dining assistance in Chittorgarh for *${categoryObj}*. Please share available options on WhatsApp.`;
+    } else {
+      msg =
+        `🏨 *New Stay Enquiry — Visit Chittorgarh*\n` +
+        `• *Page:* ${location.pathname}\n\n` +
+        `Hello Visit Chittorgarh! I need stays in Chittorgarh. Please share available Heritage Properties, Hotels, B&B, or Private Villa options on WhatsApp.`;
+    }
+    const label = typeof categoryObj === 'object' ? categoryObj?.title : categoryObj || 'general';
+    trackWhatsAppClick('stays_direct_wa', label);
     window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener,noreferrer');
   };
 
@@ -594,7 +608,7 @@ const StaysPage = () => {
 
                   <div className="px-5 sm:px-7 pb-6 sm:pb-7 grid grid-cols-1 sm:grid-cols-2 gap-3">
                     <button
-                      onClick={() => handleDirectWhatsApp(cat.title)}
+                      onClick={() => handleDirectWhatsApp(cat)}
                       className="w-full py-3.5 bg-[#128C7E] hover:bg-[#075E54] text-white font-black rounded-xl text-xs uppercase tracking-wider flex items-center justify-center gap-2 shadow-md transition-all active:scale-95"
                     >
                       <MessageCircle className="w-4 h-4 fill-white text-[#128C7E]" /> {ui.btnWa}

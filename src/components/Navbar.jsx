@@ -107,6 +107,7 @@ const Navbar = () => {
     { name: t.nav?.guide || 'Guide', href: '/service/guide' },
     { name: t.nav?.taxi || 'Taxi', href: '/service/taxi' },
     { name: t.nav?.stays || 'Stays', href: '/stays' },
+    { name: 'Rajasthan Services', href: '/rajasthan-travel-services', hideOnCompact: true },
     { name: t.nav?.blog || 'Blog', href: '/blog', hideOnCompact: true },
     { name: t.nav?.about || 'About', href: '/about', hideOnCompact: true },
     { name: t.nav?.contact || 'Contact', href: '/contact', hideOnCompact: true },

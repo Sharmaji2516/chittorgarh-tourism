@@ -90,7 +90,7 @@ const ServiceDetailsPage = () => {
             desc: pageT.taxiDesc || taxiT.desc || "Punctual, sanitized private cabs for Chittorgarh Fort exploration, Udaipur airport transfers, and customized Rajasthan road trips. Chauffeurs are local, courteous, and highly experienced.",
             question: pageT.taxiWhy || "Why Book Our Private Cab Fleet?",
             badge: "Sanitized AC Private Chauffeur Fleet • Doorstep Transfers",
-            startingPrice: "Starting From ₹2,400 (~$28 USD)",
+            startingPrice: "Starting From ₹999",
             startingNote: "*Rates may vary based on route, vehicle model & family size",
             valuePillars: [
                 { title: "Mineral Water Included", subtitle: "Complimentary Bottles in Every Cab", icon: Droplets },
@@ -109,7 +109,7 @@ const ServiceDetailsPage = () => {
                 {
                     name: "AC Sedan (Swift Dzire / Etios)",
                     capacity: "1 - 4 Guests",
-                    price: "Starting From ₹2,400 (~$28 USD)",
+                    price: "Starting From ₹999",
                     tag: "Most Popular for Couples & Small Families",
                     features: [
                         "Complimentary Packaged Mineral Water Bottles",
@@ -169,7 +169,7 @@ const ServiceDetailsPage = () => {
             desc: pageT.guideDesc || guideT.desc || "Unlock the epic history of Mewar with certified local historians who narrate the true legends of Rani Padmini, Maharana Kumbha, and the historic sieges with deep scholarly reverence. Certified guides available in English, French (Français), German (Deutsch), Spanish & Hindi.",
             question: pageT.guideWhy || "What Makes Our Historians Exceptional?",
             badge: "Rajasthan Tourism (RTDC) Certified Historians",
-            startingPrice: "Starting From ₹1,500 (~$18 USD)",
+            startingPrice: "Starting From ₹799",
             startingNote: "*Rates may vary based on group size & foreign language selection",
             valuePillars: [
                 { title: "Govt. Certified", subtitle: "RTDC & Ministry Licensed", icon: Award },
@@ -195,7 +195,7 @@ const ServiceDetailsPage = () => {
                 {
                     title: "Half-Day Citadel Heritage Tour",
                     duration: "3 – 4 Hours",
-                    price: "Starting From ₹1,500 (~$18 USD)",
+                    price: "Starting From ₹799",
                     target: "English / Hindi Certified Historian",
                     highlights: [
                         "All 7 Historic Fort Gates (Padan Pol to Ram Pol)",
@@ -519,9 +519,16 @@ const ServiceDetailsPage = () => {
                                 <div className="px-5 sm:px-7 pb-6 sm:pb-7 grid grid-cols-1 sm:grid-cols-2 gap-3">
                                     <button
                                         onClick={() => {
-                                            const msg = `Hello Visit Chittorgarh! I would like to book a *State Level Govt-Approved Guide* and confirm latest rates.`;
+                                            const msg =
+                                                `🏛️ *New Enquiry — Tour Guide Service*\n` +
+                                                `• *Category:* ${guideEx.state.title} (${guideEx.state.badge})\n` +
+                                                `• *Scope:* ${guideEx.state.tag}\n` +
+                                                `• *Starting Price:* ${guideEx.state.price} (${guideEx.startingLabel})\n` +
+                                                `• *Highlights:*\n${guideEx.state.hls.map((h) => `  - ${h}`).join('\n')}\n` +
+                                                `• *Page:* ${location.pathname}\n\n` +
+                                                `Hello Visit Chittorgarh! I would like to book this State Level Guide option. Please share latest rates and availability.`;
                                             trackWhatsAppClick('service_guide_state_wa');
-                                            window.open(`https://wa.me/917597451057?text=${encodeURIComponent(msg)}`, '_blank');
+                                            window.open(`https://wa.me/917597451057?text=${encodeURIComponent(msg)}`, '_blank', 'noopener,noreferrer');
                                         }}
                                         className="w-full py-3.5 bg-[#128C7E] hover:bg-[#075E54] text-white font-black rounded-xl text-xs uppercase tracking-wider flex items-center justify-center gap-2 shadow-md transition-all active:scale-95"
                                     >
@@ -586,9 +593,16 @@ const ServiceDetailsPage = () => {
                                 <div className="px-5 sm:px-7 pb-6 sm:pb-7 grid grid-cols-1 sm:grid-cols-2 gap-3">
                                     <button
                                         onClick={() => {
-                                            const msg = `Hello Visit Chittorgarh! I would like to book a *Local Level District-Approved Guide* and confirm latest rates.`;
+                                            const msg =
+                                                `🏛️ *New Enquiry — Tour Guide Service*\n` +
+                                                `• *Category:* ${guideEx.local.title} (${guideEx.local.badge})\n` +
+                                                `• *Specialty:* ${guideEx.local.tag}\n` +
+                                                `• *Starting Price:* ${guideEx.local.price} (${guideEx.startingLabel})\n` +
+                                                `• *Highlights:*\n${guideEx.local.hls.map((h) => `  - ${h}`).join('\n')}\n` +
+                                                `• *Page:* ${location.pathname}\n\n` +
+                                                `Hello Visit Chittorgarh! I would like to book this Local Level Guide option. Please share latest rates and availability.`;
                                             trackWhatsAppClick('service_guide_local_wa');
-                                            window.open(`https://wa.me/917597451057?text=${encodeURIComponent(msg)}`, '_blank');
+                                            window.open(`https://wa.me/917597451057?text=${encodeURIComponent(msg)}`, '_blank', 'noopener,noreferrer');
                                         }}
                                         className="w-full py-3.5 bg-[#128C7E] hover:bg-[#075E54] text-white font-black rounded-xl text-xs uppercase tracking-wider flex items-center justify-center gap-2 shadow-md transition-all active:scale-95"
                                     >
@@ -698,9 +712,14 @@ const ServiceDetailsPage = () => {
                                 </div>
                                 <button
                                     onClick={() => {
-                                        const msg = `Hello Visit Chittorgarh! Please share accurate guide pricing for my preferred language.`;
+                                        const msg =
+                                            `🌐 *Language-Specific Guide Pricing Enquiry*\n` +
+                                            `• *Section:* ${guideEx.rateHeading} — ${guideEx.langLabel}\n` +
+                                            `• *Note:* ${guideEx.langText}\n` +
+                                            `• *Page:* ${location.pathname}\n\n` +
+                                            `Hello Visit Chittorgarh! Please share accurate guide pricing for my preferred language.`;
                                         trackWhatsAppClick('service_guide_lang_dm_wa');
-                                        window.open(`https://wa.me/917597451057?text=${encodeURIComponent(msg)}`, '_blank');
+                                        window.open(`https://wa.me/917597451057?text=${encodeURIComponent(msg)}`, '_blank', 'noopener,noreferrer');
                                     }}
                                     className="px-4 py-2 bg-[#128C7E] hover:bg-[#075E54] text-white font-bold rounded-xl text-[11px] uppercase tracking-wider shrink-0 flex items-center justify-center gap-1.5 shadow-sm transition-colors"
                                 >
@@ -989,9 +1008,15 @@ const ServiceDetailsPage = () => {
                                 <div className="px-5 sm:px-7 pb-6 sm:pb-7 pt-2 grid grid-cols-1 sm:grid-cols-2 gap-3">
                                     <button
                                         onClick={() => {
-                                            const msg = `Hello Visit Chittorgarh! I would like to book a *Sedan Taxi* and confirm exact pricing.`;
+                                            const msg =
+                                                `🚖 *New Enquiry — ${taxiEx.sedan.title}*\n` +
+                                                `• *Category:* ${taxiEx.sedan.badge}\n` +
+                                                `• *Routes & Starting Fares:*\n${taxiEx.sedan.routes.map((r) => `  - ${r.route}: Starting From ${r.price}`).join('\n')}\n` +
+                                                `• *Facilities:* ${taxiEx.sedan.facs.join(', ')}\n` +
+                                                `• *Page:* ${location.pathname}\n\n` +
+                                                `Hello Visit Chittorgarh! I would like to book a Sedan Taxi. Please confirm availability and exact pricing.`;
                                             trackWhatsAppClick('service_sedan_wa');
-                                            window.open(`https://wa.me/917597451057?text=${encodeURIComponent(msg)}`, '_blank');
+                                            window.open(`https://wa.me/917597451057?text=${encodeURIComponent(msg)}`, '_blank', 'noopener,noreferrer');
                                         }}
                                         className="w-full py-3.5 bg-[#128C7E] hover:bg-[#075E54] text-white font-black rounded-xl text-xs uppercase tracking-wider flex items-center justify-center gap-2 shadow-md transition-all active:scale-95"
                                     >
@@ -1075,9 +1100,15 @@ const ServiceDetailsPage = () => {
                                 <div className="px-5 sm:px-7 pb-6 sm:pb-7 pt-2 grid grid-cols-1 sm:grid-cols-2 gap-3">
                                     <button
                                         onClick={() => {
-                                            const msg = `Hello Visit Chittorgarh! I would like to book an *Auto Rickshaw* and confirm exact pricing.`;
+                                            const msg =
+                                                `🛺 *New Enquiry — ${taxiEx.auto.title}*\n` +
+                                                `• *Category:* ${taxiEx.auto.badge}\n` +
+                                                `• *Routes & Starting Fares:*\n${taxiEx.auto.routes.map((r) => `  - ${r.route}: Starting From ${r.price}`).join('\n')}\n` +
+                                                `• *Highlights:* ${taxiEx.auto.facs.join(', ')}\n` +
+                                                `• *Page:* ${location.pathname}\n\n` +
+                                                `Hello Visit Chittorgarh! I would like to book an Auto Rickshaw. Please confirm availability and exact pricing.`;
                                             trackWhatsAppClick('service_auto_wa');
-                                            window.open(`https://wa.me/917597451057?text=${encodeURIComponent(msg)}`, '_blank');
+                                            window.open(`https://wa.me/917597451057?text=${encodeURIComponent(msg)}`, '_blank', 'noopener,noreferrer');
                                         }}
                                         className="w-full py-3.5 bg-[#128C7E] hover:bg-[#075E54] text-white font-black rounded-xl text-xs uppercase tracking-wider flex items-center justify-center gap-2 shadow-md transition-all active:scale-95"
                                     >
