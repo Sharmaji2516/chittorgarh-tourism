@@ -1308,7 +1308,7 @@ With a verified local historian (starting at just ₹499), you uncover hidden in
     relatedPackageLink: "/flavors"
   },
   {
-    id: "best-time-to-visit-chittorgarh",
+    id: "best-season-weather-guide-chittorgarh",
     title: "Best Time to Visit Chittorgarh: Season-by-Season Weather Guide",
     category: "Travel Tips",
     summary: "Month-by-month weather guide for Chittorgarh Fort—comparing winter (Oct–Mar), monsoon greenery (Jul–Sep), and summer mornings.",
