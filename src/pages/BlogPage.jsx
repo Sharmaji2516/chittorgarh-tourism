@@ -167,7 +167,7 @@ const BlogPage = () => {
               <div className="bg-gradient-to-b from-white via-[#FCFAF6] to-[#F8F5EF] rounded-3xl p-8 sm:p-14 border border-[#C49A32]/35 shadow-xl mb-12 text-center">
                 <div className="inline-flex items-center gap-2 bg-[#C49A32]/10 border border-[#C49A32]/30 px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-[0.2em] text-[#C49A32] mb-4">
                   <BookOpen className="w-4 h-4 text-[#C49A32]" />
-                  <span>{pageT.kicker || "The Mewar Chronicles • Verified Travel Insights"}</span>
+                  <span>{localizedPosts.length}+ Verified Travel Guides &amp; Route Articles</span>
                 </div>
 
                 <h1 className="text-3xl sm:text-5xl font-serif font-black text-[#25231F] leading-tight mb-4 max-w-3xl mx-auto">
@@ -211,7 +211,7 @@ const BlogPage = () => {
                 </div>
 
                 {/* Search Bar */}
-                <div className="max-w-xl mx-auto relative">
+                <div className="max-w-xl mx-auto relative mb-5">
                   <Search className="w-5 h-5 text-[#25231F]/40 absolute left-4 top-3.5" />
                   <input
                     type="text"
@@ -220,6 +220,40 @@ const BlogPage = () => {
                     placeholder={pageT.searchPlaceholder || "Search articles: Fort, Taxi, Sanwariya Seth, Dal Baati..."}
                     className="w-full pl-12 pr-4 py-3 bg-white border border-[#EFE7D9] rounded-2xl text-xs sm:text-sm text-[#25231F] focus:outline-none focus:border-[#C49A32] shadow-sm transition-colors"
                   />
+                </div>
+
+                {/* Popular SEO Keyword Quick Filters */}
+                <div className="flex flex-wrap items-center justify-center gap-2 max-w-3xl mx-auto">
+                  <span className="text-[11px] font-bold uppercase tracking-wider text-[#A65F3D] mr-1">
+                    Popular Topics:
+                  </span>
+                  {[
+                    'Chittorgarh Fort',
+                    'Udaipur',
+                    'Taxi',
+                    'Tour Guide',
+                    'Ticket Price',
+                    'One Day',
+                    'Family',
+                    'Sanwariya',
+                    'Stays',
+                  ].map((kw) => (
+                    <button
+                      key={kw}
+                      type="button"
+                      onClick={() => {
+                        setActiveCategoryKey('All');
+                        setSearchQuery(searchQuery === kw ? '' : kw);
+                      }}
+                      className={`px-3 py-1 rounded-full text-[11px] font-bold border transition-colors ${
+                        searchQuery === kw
+                          ? 'bg-[#C49A32] text-[#1C1A17] border-[#C49A32]'
+                          : 'bg-white text-[#25231F]/75 border-[#EFE7D9] hover:border-[#C49A32]'
+                      }`}
+                    >
+                      #{kw}
+                    </button>
+                  ))}
                 </div>
               </div>
 
@@ -298,6 +332,42 @@ const BlogPage = () => {
                   </button>
                 </div>
               )}
+
+              {/* Bottom Conversion Banner on Blog Hub */}
+              <div className="mt-14 rounded-3xl bg-gradient-to-br from-[#1C1A17] via-[#2B241D] to-[#171411] text-white p-8 sm:p-10 border-2 border-[#C49A32]/60 shadow-xl text-center">
+                <span className="text-[10px] font-black uppercase tracking-[0.22em] text-[#E5C378] block mb-2">
+                  DIRECT LOCAL CONCIERGE
+                </span>
+                <h2 className="text-2xl sm:text-3xl font-serif font-black mb-3">
+                  Need a Fixed-Fare Taxi, Govt-Approved Guide, or 1-Day Package?
+                </h2>
+                <p className="text-xs sm:text-sm text-white/80 max-w-2xl mx-auto mb-6">
+                  Skip guesswork and gate touts. Message our local Chittorgarh desk on WhatsApp for transparent rupee rates and custom trip planning.
+                </p>
+                <div className="flex flex-wrap items-center justify-center gap-3">
+                  <a
+                    href="https://wa.me/917597451057?text=Hello%20Visit%20Chittorgarh!%20I%20was%20reading%20your%20travel%20blog%20and%20would%20like%20a%20custom%20quote%20for%20my%20Chittorgarh%20trip."
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={() => trackWhatsAppClick('blog_hub_cta', 'Blog Hub Enquiry')}
+                    className="px-7 py-3.5 bg-[#128C7E] hover:bg-[#075E54] text-white font-black rounded-2xl text-xs uppercase tracking-wider inline-flex items-center gap-2 shadow-lg"
+                  >
+                    <MessageCircle className="w-4 h-4" /> Get Fixed Quote on WhatsApp
+                  </a>
+                  <NavLink
+                    to={getLocalizedPath('/service/taxi', lang)}
+                    className="px-6 py-3.5 bg-white/10 hover:bg-white/20 text-white border border-white/20 font-bold rounded-2xl text-xs uppercase tracking-wider"
+                  >
+                    View Taxi Rates
+                  </NavLink>
+                  <NavLink
+                    to={getLocalizedPath('/service/guide', lang)}
+                    className="px-6 py-3.5 bg-white/10 hover:bg-white/20 text-white border border-white/20 font-bold rounded-2xl text-xs uppercase tracking-wider"
+                  >
+                    View Guide Rates
+                  </NavLink>
+                </div>
+              </div>
             </motion.div>
           ) : (
             /* Single Article Reader View - Clean Royal Typography, No Photos */

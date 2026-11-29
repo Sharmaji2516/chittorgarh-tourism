@@ -36,7 +36,7 @@ const ContactPage = () => {
   return (
     <div className="min-h-screen bg-[#F8F5EF] text-[#25231F] pt-28 pb-24">
       <SEOHead
-        title={pageT.title || "Contact Official Concierge Desk | Visit Chittorgarh"}
+        title={pageT.title || "Contact Travel & Concierge Desk | Visit Chittorgarh"}
         description={pageT.desc || "Get in touch with Visit Chittorgarh. Direct phone and WhatsApp support (+91 75974 51057) for private cabs, RTDC tour guides, and customized Rajasthan itineraries."}
         canonical={getLocalizedPath('/contact', lang)}
         keywords={"contact Visit Chittorgarh, Chittorgarh tourism phone, Chittorgarh guide whatsapp, Chittorgarh taxi contact"}

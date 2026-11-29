@@ -17,7 +17,7 @@ import {
  * SEOHead — Multilingual SEO metadata, hreflang tags, and JSON-LD injector for www.visitchittorgarh.in
  */
 const SEOHead = ({
-  title = 'Visit Chittorgarh | Official Rajasthan Heritage, Fort & Tourism Portal',
+  title = 'Chittorgarh Taxi, Tour Guides & Fort Tours | Visit Chittorgarh',
   description = "Plan your visit to Chittorgarh Fort — India's largest UNESCO citadel. Book verified Mewari guides, sanitized private cabs, heritage stays & authentic Rajasthan itineraries.",
   canonical = '/',
   ogImage = DEFAULT_OG_IMAGE,

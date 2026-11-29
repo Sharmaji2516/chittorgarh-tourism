@@ -200,7 +200,7 @@ const HomePage = () => {
   return (
     <div className="min-h-screen bg-[#F8F5EF] text-[#25231F] overflow-x-hidden selection:bg-[#C49A32] selection:text-white pb-24 md:pb-0">
       <SEOHead
-        title={t.seo?.homeTitle || 'Visit Chittorgarh | Official Tourism Guide, Fort Tours & Private Taxi'}
+        title={t.seo?.homeTitle || 'Chittorgarh Taxi, Tour Guides & Fort Tours | Visit Chittorgarh'}
         description={
           t.seo?.homeDesc ||
           "Plan your visit to Chittorgarh Fort, India's largest citadel. Book authorized Mewari guides, sanitized private cabs, heritage stays & authentic Rajasthani dining."
@@ -708,7 +708,7 @@ const HomePage = () => {
           {/* 100% Transparent All-Inclusive Itemized Pricing & License Credentials Charter */}
           <div className="bg-gradient-to-br from-[#25231F] via-[#2D2924] to-[#1E1C19] text-white rounded-3xl p-6 sm:p-9 mb-12 shadow-2xl border border-[#C49A32]/40 relative overflow-hidden">
             <div className="absolute top-0 right-0 w-80 h-80 bg-[#C49A32]/10 blur-3xl pointer-events-none rounded-full" />
-            
+
             <div className="relative z-10">
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-5 mb-6 border-b border-white/10">
                 <div>
@@ -1168,9 +1168,8 @@ const HomePage = () => {
                     </h3>
                   </div>
                   <ChevronDown
-                    className={`w-5 h-5 text-[#C49A32] shrink-0 transition-transform duration-300 ${
-                      isOpen ? 'rotate-180' : ''
-                    }`}
+                    className={`w-5 h-5 text-[#C49A32] shrink-0 transition-transform duration-300 ${isOpen ? 'rotate-180' : ''
+                      }`}
                   />
                 </button>
                 {isOpen && (

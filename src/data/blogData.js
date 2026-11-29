@@ -421,5 +421,955 @@ Unlike many hill forts requiring steep pedestrian climbs, Chittorgarh Fort has a
     tags: ["Travel Tips", "Family Travel", "Senior Citizen Travel", "Comfort Guide"],
     relatedPackage: "Senior & Family Friendly Fort Tour",
     relatedPackageLink: "/royal-journeys"
+  },
+  {
+    id: "udaipur-to-chittorgarh-taxi-fare",
+    title: "Udaipur to Chittorgarh Taxi Fare & Route Guide (2026)",
+    category: "Chittorgarh Travel Guide",
+    summary: "Check Udaipur to Chittorgarh taxi fare, distance (115 km), highway time, and one-way vs. same-day round-trip AC Sedan & SUV options.",
+    content: `Travelling from Udaipur to Chittorgarh is one of the smoothest heritage drives in Rajasthan via NH-27. Whether you need a direct one-way drop or a same-day Fort sightseeing round trip, booking a fixed-fare private cab keeps your schedule relaxed.
+
+### Distance & Travel Time
+- **Road Distance:** ~115 km via NH-27 (4-lane highway)
+- **Travel Time:** Approx. 2 hours 15 minutes
+
+### Starting AC Sedan Fares
+- **Udaipur Drop (City / Airport / Hotel):** Starting from ₹1,999
+- **Udaipur Round Trip (Same-Day / Outstation Return):** Starting from ₹3,999
+- **Chittorgarh Fort 3-Hour Local Sightseeing:** Starting from ₹1,199
+*(Rates vary by vehicle model — Sedan, SUV, or Tempo Traveller — and parking/toll charges apply as applicable.)*
+
+### Quick Links & Booking
+- [Explore Private Taxi & Car Rental Fleet](/service/taxi)
+- [View Udaipur to Chittorgarh Taxi Page](/udaipur-to-chittorgarh-taxi)
+- [Book Govt-Approved Fort Tour Guide](/service/guide)
+
+**Get a fixed fare on WhatsApp:** Message +91 75974 51057 with your pickup point, date, and group size.`,
+    author: "Visit Chittorgarh Transport Desk",
+    date: "April 05, 2026",
+    readTime: "4 min read",
+    image: "/home-banner/udaipur-1.jpg",
+    tags: ["Udaipur to Chittorgarh", "Taxi Fare", "Car Rental", "NH-27"],
+    relatedPackage: "Udaipur to Chittorgarh Private Cab",
+    relatedPackageLink: "/service/taxi"
+  },
+  {
+    id: "udaipur-airport-to-chittorgarh-cab",
+    title: "Udaipur Airport (UDR) to Chittorgarh Cab & Transfer Guide",
+    category: "Travel Tips",
+    summary: "Landing at Maharana Pratap Airport, Udaipur? Book a punctual doorstep cab from Dabok Airport directly to Chittorgarh Fort or your hotel.",
+    content: `Maharana Pratap Airport (UDR) at Dabok is the closest airport to Chittorgarh, located roughly 95 km east along NH-27. Pre-booking a private airport pickup lets you skip last-minute taxi bargaining and start your Mewar journey comfortably.
+
+### Airport Transfer Highlights
+- **Distance from UDR Airport to Chittorgarh:** ~95 km (~1 hour 45 minutes)
+- **Meet & Greet:** Chauffeur tracks flight arrival and waits at the exit gate with complimentary bottled water.
+- **Direct Drop or Fort Stopover:** Go straight to your Chittorgarh hotel, stop at Sanwariya Ji Temple en route, or begin Fort sightseeing immediately.
+
+### Useful Links
+- [Book Udaipur Airport Pickup Cab](/service/taxi)
+- [Explore Stays in Chittorgarh](/stays)
+- [Plan Rajasthan Multi-City Travel](/rajasthan-travel-services)
+
+**Get a fixed fare on WhatsApp:** Share your flight number and date on +91 75974 51057.`,
+    author: "Visit Chittorgarh Concierge",
+    date: "April 08, 2026",
+    readTime: "4 min read",
+    image: "/home-banner/udaipur-2.jpg",
+    tags: ["Udaipur Airport", "Airport Transfer", "Chittorgarh Cab"],
+    relatedPackage: "Airport & Station Private Transfers",
+    relatedPackageLink: "/service/taxi"
+  },
+  {
+    id: "jaipur-to-chittorgarh-taxi-fare",
+    title: "Jaipur to Chittorgarh Taxi Fare, Route & Travel Time",
+    category: "Rajasthan Tourism",
+    summary: "Planning a road trip from Jaipur to Chittorgarh? Compare highway routes via Kishangarh–Bhilwara, travel time, and private cab options.",
+    content: `Chittorgarh lies around 315 km southwest of Jaipur along a well-maintained national highway corridor via Kishangarh, Ajmer bypass, and Bhilwara.
+
+### Route & Timing Overview
+- **Distance:** ~315 km (Approx. 5 to 5.5 hours)
+- **Popular Add-Ons:** Many travelers combine Jaipur → Pushkar/Ajmer → Chittorgarh → Udaipur in a seamless Rajasthan circuit.
+- **Vehicle Options:** AC Sedan (1–4 guests), Innova Crysta SUV (5–7 guests), and Tempo Traveller for larger families.
+
+### Helpful Links
+- [View Jaipur to Chittorgarh Taxi Details](/jaipur-to-chittorgarh-taxi)
+- [Explore All-Rajasthan Travel & Concierge Services](/rajasthan-travel-services)
+- [Hire Authorized Local Tour Guide](/service/guide)
+
+**Get a fixed fare on WhatsApp:** Message +91 75974 51057 for an instant custom quotation.`,
+    author: "Rajasthan Route Desk",
+    date: "April 12, 2026",
+    readTime: "4 min read",
+    image: "/assets/destinations/jaipur.jpg",
+    tags: ["Jaipur to Chittorgarh", "Rajasthan Road Trip", "Taxi Service"],
+    relatedPackage: "Rajasthan Intercity Taxi Services",
+    relatedPackageLink: "/rajasthan-travel-services"
+  },
+  {
+    id: "chittorgarh-railway-station-to-fort-taxi",
+    title: "Chittorgarh Railway Station to Fort: Taxi & Auto Guide",
+    category: "Travel Tips",
+    summary: "Arriving by train at Chittorgarh Junction? Know the distance to Chittorgarh Fort, luggage storage tips, and starting auto & sedan rates.",
+    content: `Chittorgarh Junction (COR) connects seamlessly to Jaipur, Udaipur, Ajmer, Kota, Delhi, and Mumbai. Chittorgarh Fort sits roughly 6 km from the railway station—an easy 15-minute ride.
+
+### Station Pickup Options
+- **Auto Rickshaw (Budget Explorer):** Chittorgarh Fort 3-hour sightseeing starting from ₹300 (2 passengers) / ₹799 (up to 4 passengers).
+- **Private AC Sedan:** Complete 3-hour Fort sightseeing round trip starting from ₹1,199 with locked boot space for suitcases.
+
+### Why Pre-Book Station Pickup?
+Pre-booking avoids station-gate touts and ensures your vehicle stays with you across all 700 acres of the hilltop fort.
+
+- [Book Station Pickup & Fort Cab](/service/taxi)
+- [Book Local Fort Specialist Guide](/service/guide)
+
+**Get a fixed fare on WhatsApp:** Send your train arrival time to +91 75974 51057.`,
+    author: "Local Transit Desk",
+    date: "April 15, 2026",
+    readTime: "4 min read",
+    image: "/home-banner/fort-2.jpg",
+    tags: ["Chittorgarh Railway Station", "Auto Rickshaw", "Fort Taxi"],
+    relatedPackage: "Station Pickup + Fort Sightseeing",
+    relatedPackageLink: "/service/taxi"
+  },
+  {
+    id: "chittorgarh-fort-ticket-price-and-timings",
+    title: "Chittorgarh Fort Ticket Price and Timings (2026 Guide)",
+    category: "Chittorgarh Travel Guide",
+    summary: "Updated ASI entry ticket prices, opening hours, Sound & Light show timings, and gate-entry tips for visiting Chittorgarh Fort in 2026.",
+    content: `Before visiting India’s largest UNESCO World Heritage fort, knowing the exact entry timings and Archaeological Survey of India (ASI) ticket rules saves time at Padan Pol gate.
+
+### ASI Entry Timings & Fees
+- **Fort Opening Hours:** 9:00 AM to 6:00 PM daily
+- **Indian Citizens / SAARC:** ₹40 per person
+- **Foreign Tourists:** ₹600 per person
+- **Sound & Light Show:** Held in the evening near Rana Kumbha Palace (timings shift slightly by season).
+
+### Smart Visiting Tips
+- Arrive by 8:30–9:00 AM for cooler weather and clear photography at Vijay Stambh and Padmini Palace.
+- Avoid online payment failures at the gate—our concierge can coordinate your guide and vehicle in advance.
+
+- [View Detailed Fort Timings & Tickets Page](/chittorgarh-fort-timings-tickets)
+- [Book Govt-Approved Tour Guide (From ₹499)](/service/guide)
+- [Book Fort Sightseeing Cab (From ₹1,199)](/service/taxi)
+
+**Plan easily on WhatsApp:** Message +91 75974 51057.`,
+    author: "Mewari Heritage Desk",
+    date: "April 18, 2026",
+    readTime: "4 min read",
+    image: "/assets/images/vijay-stambh-new.webp",
+    tags: ["Fort Ticket Price", "Timings 2026", "ASI Entry", "Chittorgarh Fort"],
+    relatedPackage: "Chittorgarh Fort Guided Experience",
+    relatedPackageLink: "/service/guide"
+  },
+  {
+    id: "best-local-tour-guide-chittorgarh",
+    title: "Best Local Tour Guide in Chittorgarh: How to Choose & Verify",
+    category: "Chittorgarh Travel Guide",
+    summary: "Why hiring a Rajasthan Government-approved guide transforms your Chittorgarh Fort visit—plus how to verify official Tourism ID cards and starting rates.",
+    content: `Chittorgarh Fort spans 700 acres of palaces, temples, victory towers, and stepwells. Without an authorized storyteller, most visitors miss the real legends behind Rani Padmini, Maharana Kumbha, and Meera Bai.
+
+### Guide Categories & Starting Rates
+- **Rajasthan Govt-Approved State Level Guide:** Authorized across all Rajasthan monuments — Starting from ₹799 (up to 4 tourists).
+- **District Tourism Approved Local Level Guide:** Chittorgarh Fort specialist — Starting from ₹499 (up to 4 tourists).
+*(Extra charges apply for international languages such as French, German, Spanish, Italian, Japanese, or Hebrew.)*
+
+### Always Verify Before Hiring
+Ask to see the guide’s valid **Tourism Department ID Card** and avoid unverified touts pushing commission shops.
+
+- [Book Verified Govt-Approved Guide](/service/guide)
+- [Combine Taxi + Guide for Fort Tour](/service/taxi)
+
+**Book on WhatsApp:** +91 75974 51057.`,
+    author: "Mewari Heritage Desk",
+    date: "April 22, 2026",
+    readTime: "5 min read",
+    image: "/assets/images/padmini-palace-new.webp",
+    tags: ["Tour Guide", "Govt Approved Guide", "Chittorgarh Fort"],
+    relatedPackage: "Authorized Heritage Tour Guide",
+    relatedPackageLink: "/service/guide"
+  },
+  {
+    id: "chittorgarh-one-day-tour-from-udaipur",
+    title: "Chittorgarh One Day Tour from Udaipur: Complete Itinerary",
+    category: "Travel Itineraries",
+    summary: "How to plan a seamless same-day Chittorgarh Fort & Sanwariya Ji tour from Udaipur with private AC cab, guide, and authentic Mewari lunch.",
+    content: `A one-day excursion from Udaipur to Chittorgarh is one of Rajasthan’s most rewarding day trips.
+
+### Suggested Same-Day Schedule
+- **7:30 AM:** Pickup from your Udaipur hotel in a sanitized AC Sedan or SUV.
+- **9:45 AM:** Reach Chittorgarh Fort and meet your authorized tour guide.
+- **10:00 AM – 1:30 PM:** Explore Vijay Stambh, Kirti Stambh, Rana Kumbha Palace, Meera Temple, Gaumukh Reservoir, and Padmini Palace.
+- **1:30 PM – 2:30 PM:** Enjoy authentic Rajasthani lunch in the city.
+- **3:00 PM – 4:30 PM:** Optional darshan at Shri Sanwariya Seth Temple (Mandaphiya) on the highway back to Udaipur.
+- **6:30 PM:** Drop-off at your Udaipur hotel.
+
+### Helpful Links
+- [View Udaipur to Chittorgarh Day Trip](/udaipur-to-chittorgarh-day-trip)
+- [Check 1-Day Chittorgarh Tour Plan](/chittorgarh-1-day-tour)
+- [Explore Taxi + Guide Options](/service/taxi)
+
+**Get a fixed package quote on WhatsApp:** +91 75974 51057.`,
+    author: "Itinerary Planner Desk",
+    date: "April 25, 2026",
+    readTime: "5 min read",
+    image: "/home-banner/fort-1.jpg",
+    tags: ["One Day Tour", "Udaipur Day Trip", "Itinerary"],
+    relatedPackage: "Udaipur to Chittorgarh 1-Day Tour",
+    relatedPackageLink: "/udaipur-to-chittorgarh-day-trip"
+  },
+  {
+    id: "chittorgarh-family-tour-package",
+    title: "Chittorgarh Family Tour Package: Comfort, Safety & Custom Pace",
+    category: "Travel Itineraries",
+    summary: "Designing a relaxed Chittorgarh family holiday with doorstep SUV/Sedan transport, senior-friendly fort stops, verified guides, and curated stays.",
+    content: `Families travelling with kids and parents need flexible pacing, clean vehicles, and dependable local support.
+
+### What Makes a Family Package Stress-Free?
+- **Doorstep Motor Access:** Your cab drives directly between all 700-acre Fort monuments—no long uphill walks.
+- **Spacious Fleet:** Choose AC Sedans for 1–4 guests, Innova Crysta for 5–7 guests, or Tempo Travellers for joint families.
+- **Handpicked Stays & Dining:** Comfortable family rooms, B&Bs, or heritage properties with hygienic Rajasthani meals.
+
+### Book & Customize
+- [Explore Royal Journeys & Packages](/royal-journeys)
+- [Browse Handpicked Family Stays](/stays)
+- [Plan Across Rajasthan](/rajasthan-travel-services)
+
+**Request a custom family quote on WhatsApp:** +91 75974 51057.`,
+    author: "Family Travel Specialist",
+    date: "April 28, 2026",
+    readTime: "4 min read",
+    image: "/home-banner/fort-3.jpg",
+    tags: ["Family Tour Package", "Group Travel", "Chittorgarh"],
+    relatedPackage: "Customized Family Heritage Package",
+    relatedPackageLink: "/royal-journeys"
+  },
+  {
+    id: "chittorgarh-taxi-and-guide-package",
+    title: "Chittorgarh Taxi & Guide Combo Package: Best Value Sightseeing",
+    category: "Chittorgarh Travel Guide",
+    summary: "Why bundling your private sightseeing cab and govt-approved local tour guide saves time, avoids gate touts, and delivers a richer Fort experience.",
+    content: `Instead of booking a driver separately and negotiating with unknown guides at the fort entrance, combining both into one coordinated **Taxi + Guide Combo** gives you one trusted point of contact.
+
+### Key Benefits of the Combo
+- **Zero Gate Confusion:** Your guide meets your cab directly—no middlemen or forced shopping stops.
+- **Synchronized Route:** Your chauffeur and historian coordinate drop-offs at Vijay Stambh, Kumbha Palace, Gaumukh, and Padmini Palace seamlessly.
+- **Transparent Starting Rates:** Combine AC Sedan Fort sightseeing (from ₹1,199) or Auto Rickshaw (from ₹300) with a Govt-Approved Guide (from ₹499 / ₹799).
+
+- [Book Private Cab](/service/taxi)
+- [Book Govt-Approved Guide](/service/guide)
+
+**Get a combined Taxi + Guide quote on WhatsApp:** +91 75974 51057.`,
+    author: "Visit Chittorgarh Concierge",
+    date: "May 02, 2026",
+    readTime: "4 min read",
+    image: "/home-banner/fort-4.jpg",
+    tags: ["Taxi and Guide Package", "Chittorgarh Sightseeing", "Combo"],
+    relatedPackage: "Taxi + Govt-Approved Guide Combo",
+    relatedPackageLink: "/service/taxi"
+  },
+  {
+    id: "where-to-stay-in-chittorgarh",
+    title: "Where to Stay in Chittorgarh: Heritage Properties, Hotels & Villas",
+    category: "Local Food & Culture",
+    summary: "Looking for the best places to stay near Chittorgarh Fort? Compare heritage properties, comfortable hotels, welcoming B&Bs, and private villas.",
+    content: `Staying overnight in Chittorgarh lets you experience both the peaceful morning fort sunrise and the evening Sound & Light show without rushing back to Udaipur.
+
+### Accommodation Categories We Arrange
+- **Heritage Properties:** Royal Mewari architecture, courtyards, and traditional hospitality.
+- **Comfortable Hotels:** Clean, modern family rooms near key city & highway points.
+- **Bed & Breakfast (B&B):** Warm, home-cooked Rajasthani meals and local host guidance.
+- **Private Villas:** Peaceful spaces ideal for families and groups seeking privacy.
+
+### Plan Your Stay
+- [Explore All Stays & Fill Stay Planner](/stays)
+- [Add Fort Taxi & Guide to Your Stay](/service/taxi)
+
+**Message on WhatsApp for tailored stay options:** +91 75974 51057.`,
+    author: "Hospitality Concierge",
+    date: "May 05, 2026",
+    readTime: "4 min read",
+    image: "/home-banner/sanwariya-1.jpg",
+    tags: ["Where to Stay", "Chittorgarh Hotels", "Heritage Stays"],
+    relatedPackage: "Handpicked Chittorgarh Stays",
+    relatedPackageLink: "/stays"
+  },
+  {
+    id: "chittorgarh-to-udaipur-taxi-fare",
+    title: "Chittorgarh to Udaipur Taxi Fare: Airport, Hotel & Railway Drop",
+    category: "Chittorgarh Travel Guide",
+    summary: "Need a cab from Chittorgarh to Udaipur city or Dabok Airport? Check highway distance, travel time, and starting AC Sedan fares.",
+    content: `After completing your Chittorgarh Fort tour, booking a direct private cab back to Udaipur city or Maharana Pratap Airport (UDR) is the fastest, most comfortable option.
+
+### Chittorgarh to Udaipur Transfer Details
+- **Distance:** ~115 km to Udaipur City | ~95 km to Udaipur Airport (UDR)
+- **Drive Time:** 1 hr 45 mins – 2 hrs 15 mins via NH-27
+- **AC Sedan Drop:** Starting from ₹1,999 (tolls/parking extra as applicable)
+
+### Helpful Links
+- [Book Private Cab to Udaipur](/service/taxi)
+- [View Rajasthan Intercity Services](/rajasthan-travel-services)
+
+**Get a fixed fare on WhatsApp:** +91 75974 51057.`,
+    author: "Visit Chittorgarh Transport Desk",
+    date: "May 08, 2026",
+    readTime: "4 min read",
+    image: "/home-banner/udaipur-3.jpg",
+    tags: ["Chittorgarh to Udaipur Taxi", "Airport Drop", "AC Sedan"],
+    relatedPackage: "Chittorgarh to Udaipur Cab",
+    relatedPackageLink: "/service/taxi"
+  },
+  {
+    id: "udaipur-to-chittorgarh-distance-and-travel-time",
+    title: "Udaipur to Chittorgarh Distance, Highway Route & Travel Time",
+    category: "Rajasthan Tourism",
+    summary: "Complete NH-27 road guide between Udaipur and Chittorgarh: total distance, road condition, highway stops, and best departure times.",
+    content: `The 4-lane NH-27 corridor makes driving between Udaipur and Chittorgarh effortless year-round.
+
+### Highway Facts
+- **Total Distance:** 115 km
+- **Average Time:** 2 hours 15 minutes
+- **Popular En-route Stop:** Shri Sanwariya Seth Temple in Mandaphiya (~40 km before Chittorgarh).
+
+### Plan Your Drive
+- [Book Chauffeur-Driven Cab](/service/taxi)
+- [Plan Udaipur–Chittorgarh Day Trip](/udaipur-to-chittorgarh-day-trip)
+
+**Book on WhatsApp:** +91 75974 51057.`,
+    author: "Rajasthan Route Desk",
+    date: "May 10, 2026",
+    readTime: "4 min read",
+    image: "/home-banner/udaipur-4.jpg",
+    tags: ["Udaipur to Chittorgarh Distance", "Travel Time", "NH-27"],
+    relatedPackage: "Udaipur–Chittorgarh Private Transfer",
+    relatedPackageLink: "/udaipur-to-chittorgarh-taxi"
+  },
+  {
+    id: "udaipur-chittorgarh-toll-and-fuel-charges",
+    title: "Udaipur to Chittorgarh Toll, Parking & Fuel Charges Explained",
+    category: "Travel Tips",
+    summary: "Understand NH-27 highway tolls, Chittorgarh Fort vehicle parking rules, and transparent cab billing before booking your taxi.",
+    content: `Transparent pricing prevents last-minute surprises during your trip. Here is how cab charges work on the Udaipur–Chittorgarh sector.
+
+### What to Expect
+- **Vehicle & Fuel:** Included in your quoted cab rate (Sedan from ₹1,999 one-way / ₹3,999 round trip).
+- **Highway Tolls & Fort Parking:** Charged separately as per actual FASTag/ASI parking receipts unless specified in an all-inclusive quote.
+
+### Book Transparently
+- [Explore Taxi Services & Rates](/service/taxi)
+- [Request All-Inclusive Quote](/rajasthan-travel-services)
+
+**Message on WhatsApp:** +91 75974 51057.`,
+    author: "Visit Chittorgarh Transport Desk",
+    date: "May 12, 2026",
+    readTime: "3 min read",
+    image: "/home-banner/udaipur-5.jpg",
+    tags: ["Toll Charges", "Fort Parking", "Taxi Billing"],
+    relatedPackage: "Transparent Outstation Taxi",
+    relatedPackageLink: "/service/taxi"
+  },
+  {
+    id: "best-time-to-leave-udaipur-for-chittorgarh",
+    title: "Best Time to Leave Udaipur for Chittorgarh Day Trip",
+    category: "Travel Tips",
+    summary: "Timing tips to beat noon heat, reach Chittorgarh Fort right at opening time, and fit Sanwariya Ji darshan into one comfortable day.",
+    content: `Leaving Udaipur early makes your Chittorgarh Fort excursion significantly more enjoyable—especially between March and October.
+
+### Ideal Departure Windows
+- **7:00 AM – 7:30 AM Departure:** Arrive at Chittorgarh Fort by 9:30 AM, finish main monuments before peak afternoon sun, and enjoy a relaxed lunch.
+- **Add Sanwariya Ji:** Visit Mandaphiya temple around 3:30 PM on your return leg to Udaipur.
+
+- [Plan 1-Day Udaipur–Chittorgarh Trip](/udaipur-to-chittorgarh-day-trip)
+- [Book Early Morning Cab](/service/taxi)
+
+**Confirm pickup on WhatsApp:** +91 75974 51057.`,
+    author: "Itinerary Planner Desk",
+    date: "May 14, 2026",
+    readTime: "3 min read",
+    image: "/home-banner/udaipur-6.jpg",
+    tags: ["Best Time to Leave", "Udaipur Day Trip", "Fort Timing"],
+    relatedPackage: "Same-Day Udaipur–Chittorgarh Tour",
+    relatedPackageLink: "/udaipur-to-chittorgarh-day-trip"
+  },
+  {
+    id: "chittorgarh-self-drive-or-taxi",
+    title: "Chittorgarh Fort: Self-Drive vs. Chauffeur Taxi — Which Is Better?",
+    category: "Travel Tips",
+    summary: "Comparing parking stress, narrow fort gates, and local route familiarity when choosing between self-driving and hiring a local cab.",
+    content: `Chittorgarh Fort’s entry gates (like Padan Pol and Ram Pol) have sharp turns and busy two-way traffic during peak tourist hours.
+
+### Why Most Travelers Prefer a Local Chauffeur
+- **Zero Parking Hassle:** Your driver drops you right at Vijay Stambh, Padmini Palace, and Kumbha Palace gates and parks safely.
+- **Luggage Security:** Keep suitcases locked safely in the car boot while you explore.
+- **Affordable Local Rates:** 3-hour Fort sightseeing Sedan starts from ₹1,199.
+
+- [Book Private Sightseeing Cab](/service/taxi)
+- [Book Govt-Approved Guide](/service/guide)
+
+**Book on WhatsApp:** +91 75974 51057.`,
+    author: "Visit Chittorgarh Concierge",
+    date: "May 16, 2026",
+    readTime: "4 min read",
+    image: "/home-banner/fort-2.jpg",
+    tags: ["Self Drive vs Taxi", "Chittorgarh Cab", "Fort Parking"],
+    relatedPackage: "Chauffeur-Driven Fort Cab",
+    relatedPackageLink: "/service/taxi"
+  },
+  {
+    id: "chittorgarh-fort-travel-guide",
+    title: "Chittorgarh Fort Travel Guide: Gates, Monuments & Route Map",
+    category: "Chittorgarh Travel Guide",
+    summary: "Navigate all 7 historic gates and major palaces inside Chittorgarh Fort in the right sequence without missing hidden viewpoints.",
+    content: `Built atop a 180-meter hill, Chittorgarh Fort is entered through seven sequential stone pols (gates): Padan Pol, Bhairon Pol, Hanuman Pol, Ganesh Pol, Jorla Pol, Laxman Pol, and Ram Pol.
+
+### Recommended Sightseeing Sequence
+1. **Rana Kumbha Palace** (near Ram Pol)
+2. **Vijay Stambha & Samidheshwar Temple**
+3. **Gaumukh Reservoir**
+4. **Rani Padmini Palace**
+5. **Kirti Stambha & Kalika Mata Temple**
+
+- [Book Authorized Local Guide](/service/guide)
+- [Hire Fort Sightseeing Taxi](/service/taxi)
+
+**Book your Fort walk on WhatsApp:** +91 75974 51057.`,
+    author: "Mewari Heritage Desk",
+    date: "May 18, 2026",
+    readTime: "5 min read",
+    image: "/assets/images/fort_generated.webp",
+    tags: ["Chittorgarh Fort Guide", "7 Gates", "Sightseeing Sequence"],
+    relatedPackage: "Complete Fort Guided Tour",
+    relatedPackageLink: "/service/guide"
+  },
+  {
+    id: "chittorgarh-fort-one-day-itinerary",
+    title: "Chittorgarh Fort One-Day Itinerary: Morning to Sunset Plan",
+    category: "Travel Itineraries",
+    summary: "Hour-by-hour plan covering Chittorgarh Fort’s top monuments, museum, authentic lunch, and evening Sound & Light Show.",
+    content: `With one full day in Chittorgarh, you can explore the citadel without rushing.
+
+### Hour-by-Hour Plan
+- **9:00 AM – 12:30 PM:** Guided tour of Kumbha Palace, Vijay Stambha, Gaumukh, Padmini Palace, and Kirti Stambh.
+- **1:00 PM – 2:30 PM:** Lunch break in Chittorgarh city.
+- **3:30 PM – 5:30 PM:** Fateh Prakash Palace Museum & sunset viewpoint.
+- **Evening:** Sound & Light Show inside the fort.
+
+- [View 1-Day Tour Package](/chittorgarh-1-day-tour)
+- [Book Taxi + Guide Combo](/service/taxi)
+
+**Customize on WhatsApp:** +91 75974 51057.`,
+    author: "Itinerary Planner Desk",
+    date: "May 20, 2026",
+    readTime: "4 min read",
+    image: "/home-banner/fort-1.jpg",
+    tags: ["One Day Itinerary", "Chittorgarh Fort", "Sunset View"],
+    relatedPackage: "1-Day Chittorgarh Heritage Tour",
+    relatedPackageLink: "/chittorgarh-1-day-tour"
+  },
+  {
+    id: "vijay-stambh-chittorgarh-guide",
+    title: "Vijay Stambh Chittorgarh Guide: History, Architecture & Sculptures",
+    category: "Historical Places",
+    summary: "Discover why Maharana Kumbha built the 9-story Tower of Victory in 1448 and what makes its sandstone carvings extraordinary.",
+    content: `Standing 37.19 meters (122 feet) tall, **Vijay Stambh** is the most iconic emblem of Chittorgarh Fort. Constructed between 1440 and 1448 by Maharana Kumbha, it commemorates Mewar’s victory over the combined armies of Malwa and Gujarat.
+
+### Architectural Highlights
+- **9 Distinct Storeys:** Covered inside and out with sculptures of Hindu deities, seasons, weapons, and musical instruments.
+- **Craftsmanship:** Built under the supervision of architect Jaita and his sons Napa, Puja, and Poma.
+
+- [Book Local Historian Guide](/service/guide)
+- [Explore All Fort Attractions](/attractions)
+
+**Book a guided walk on WhatsApp:** +91 75974 51057.`,
+    author: "Mewari Heritage Desk",
+    date: "May 22, 2026",
+    readTime: "4 min read",
+    image: "/assets/images/vijay-stambh-new.webp",
+    tags: ["Vijay Stambh", "Tower of Victory", "Maharana Kumbha"],
+    relatedPackage: "Fort Monument Guided Walk",
+    relatedPackageLink: "/service/guide"
+  },
+  {
+    id: "kirti-stambh-chittorgarh-guide",
+    title: "Kirti Stambh Chittorgarh Guide: 12th-Century Jain Tower of Fame",
+    category: "Historical Places",
+    summary: "Learn the story behind Chittorgarh’s 22-meter Kirti Stambh dedicated to Lord Adinath and its intricate Solanki-style carvings.",
+    content: `Predating Vijay Stambh by nearly two centuries, **Kirti Stambh** (Tower of Fame) is a 22-meter-tall seven-story monument built by a Jain merchant, Jeeja Bhagerwala, in the 12th–13th century.
+
+### What to Observe
+- Dedicated to **Adinath**, the first Jain Tirthankara, whose carved figures adorn the pillar.
+- Located beside an ancient Jain temple complex on the eastern edge of the fort.
+
+- [Hire Govt-Approved Guide](/service/guide)
+- [Explore Chittorgarh Attractions](/attractions)
+
+**Message on WhatsApp:** +91 75974 51057.`,
+    author: "Mewari Heritage Desk",
+    date: "May 24, 2026",
+    readTime: "3 min read",
+    image: "/assets/images/Kirti Stambh.webp",
+    tags: ["Kirti Stambh", "Jain Heritage", "Chittorgarh Fort"],
+    relatedPackage: "Heritage Fort Walk",
+    relatedPackageLink: "/service/guide"
+  },
+  {
+    id: "padmini-palace-chittorgarh",
+    title: "Padmini Palace Chittorgarh: Lotus Pool & Royal Mewar History",
+    category: "Historical Places",
+    summary: "Explore the serene white-stucco Padmini Palace surrounded by lotus waters and understand the real historical context behind the legend.",
+    content: `Situated in the southern section of Chittorgarh Fort beside a large lotus pond, **Rani Padmini Palace** features a graceful three-story lakeside pavilion (*Jal Mahal*) and main residential courtyard.
+
+### Why Visit with a Verified Guide?
+An authorized Mewari historian separates cinematic myths from recorded Rajasthani chronicles, explaining the 1303 siege and the courage of Rani Padmini.
+
+- [Book Authorized Fort Guide](/service/guide)
+- [Book AC Cab for Fort Tour](/service/taxi)
+
+**Book on WhatsApp:** +91 75974 51057.`,
+    author: "Mewari Heritage Desk",
+    date: "May 26, 2026",
+    readTime: "4 min read",
+    image: "/assets/images/padmini-palace-new.webp",
+    tags: ["Padmini Palace", "Rani Padmini", "Chittorgarh Fort"],
+    relatedPackage: "Padmini Palace & Citadel Tour",
+    relatedPackageLink: "/service/guide"
+  },
+  {
+    id: "kumbha-palace-chittorgarh",
+    title: "Rana Kumbha Palace Chittorgarh: Birthplace of Udai Singh",
+    category: "Historical Places",
+    summary: "Walk through the oldest royal palace ruins in Chittorgarh Fort, associated with Maharana Kumbha, Panna Dai, and Meera Bai.",
+    content: `Located right after entering Ram Pol, **Rana Kumbha Palace** is the largest and most historically layered residential complex inside Chittorgarh Fort.
+
+### Key Stories Connected Here
+- **Birthplace of Maharana Udai Singh** (founder of Udaipur) and the heroic sacrifice of **Panna Dai**.
+- **Meera Bai’s Devotion:** Connected to the neighboring Meera Mandir complex.
+- **Evening Sound & Light Show** takes place against these historic palace walls.
+
+- [Book Local Historian Guide](/service/guide)
+- [Check Fort Timings & Tickets](/chittorgarh-fort-timings-tickets)
+
+**Message on WhatsApp:** +91 75974 51057.`,
+    author: "Mewari Heritage Desk",
+    date: "May 28, 2026",
+    readTime: "4 min read",
+    image: "/assets/images/kumbha-palace-new.webp",
+    tags: ["Kumbha Palace", "Panna Dai", "Mewar History"],
+    relatedPackage: "Royal Fort & Palaces Tour",
+    relatedPackageLink: "/service/guide"
+  },
+  {
+    id: "samidheshwar-temple-chittorgarh",
+    title: "Samidheshwar Mahadev Temple & Gaumukh Reservoir Guide",
+    category: "Historical Places",
+    summary: "Visit the 11th-century Samidheshwar Shiva Temple beside Vijay Stambh and descend to the sacred Gaumukh spring.",
+    content: `Standing just steps away from Vijay Stambh, **Samidheshwar Temple** was originally built by Paramara King Bhoja in the 11th century and restored by Maharana Mokal in 1428.
+
+### Highlights
+- **Trimurti Shiva Sculpture:** Inside the sanctum stands a striking three-faced Shiva carving.
+- **Gaumukh Kund:** Just behind the temple, spring water flows continuously from a carved cow’s mouth into an emerald cliffside tank.
+
+- [Explore Chittorgarh Attractions](/attractions)
+- [Book Fort Guide](/service/guide)
+
+**Book on WhatsApp:** +91 75974 51057.`,
+    author: "Mewari Heritage Desk",
+    date: "May 30, 2026",
+    readTime: "3 min read",
+    image: "/assets/images/gaumukh-reservoir4.webp",
+    tags: ["Samidheshwar Temple", "Gaumukh Reservoir", "Chittorgarh"],
+    relatedPackage: "Temples & Fort Sightseeing",
+    relatedPackageLink: "/service/guide"
+  },
+  {
+    id: "meera-temple-chittorgarh",
+    title: "Meera Temple Chittorgarh: Sacred Bhakti Heritage Inside the Fort",
+    category: "Historical Places",
+    summary: "Explore the serene Krishna temple where mystic saint-poetess Meera Bai worshipped, right beside Kumbha Shyam Temple.",
+    content: `Inside the quiet temple courtyard near Rana Kumbha Palace stands the **Meera Temple**, built in the ornate Indo-Aryan style. This sacred space honors Meera Bai, the Rajput princess whose devotional bhajans to Lord Krishna remain celebrated across India.
+
+### Visiting Note
+- Open throughout Fort visiting hours (9:00 AM – 6:00 PM).
+- Modest attire and quiet respect are appreciated inside the sanctum.
+
+- [Book Heritage Fort Tour](/service/guide)
+- [Plan 1-Day Chittorgarh Tour](/chittorgarh-1-day-tour)
+
+**Message on WhatsApp:** +91 75974 51057.`,
+    author: "Spiritual Tourism Desk",
+    date: "June 01, 2026",
+    readTime: "3 min read",
+    image: "/assets/images/spiritual_generated.webp",
+    tags: ["Meera Temple", "Meera Bai", "Bhakti Heritage"],
+    relatedPackage: "Spiritual & Heritage Tour",
+    relatedPackageLink: "/royal-journeys"
+  },
+  {
+    id: "chittorgarh-fort-history-explained",
+    title: "Chittorgarh Fort History Explained: The Three Great Sieges",
+    category: "Historical Places",
+    summary: "A concise, accurate overview of Chittorgarh’s three historic sieges (1303, 1535, and 1567–68) and the legacy of Mewari valor.",
+    content: `Few fortresses in the world symbolize unyielding pride like Chittorgarh. Over centuries, the citadel faced three monumental sieges:
+1. **1303 CE:** Alauddin Khilji vs. Rawal Ratan Singh & Rani Padmini.
+2. **1535 CE:** Bahadur Shah of Gujarat vs. Rani Karnavati & Mewar defenders.
+3. **1567–68 CE:** Mughal Emperor Akbar vs. Jaimal Rathore & Patta Sisodia.
+
+Hearing these accounts on-site with a licensed historian brings every rampart and chhatri to life.
+
+- [Book Authorized Historian Guide](/service/guide)
+- [Explore Royal Journeys](/royal-journeys)
+
+**Book on WhatsApp:** +91 75974 51057.`,
+    author: "Mewari Heritage Desk",
+    date: "June 03, 2026",
+    readTime: "5 min read",
+    image: "/home-banner/fort-3.jpg",
+    tags: ["Chittorgarh History", "Three Sieges", "Mewar Valor"],
+    relatedPackage: "Deep History Fort Expedition",
+    relatedPackageLink: "/service/guide"
+  },
+  {
+    id: "chittorgarh-fort-for-first-timers",
+    title: "Chittorgarh Fort for First-Timers: What Nobody Tells You",
+    category: "Travel Tips",
+    summary: "Practical advice for first-time visitors: footwear, water, monkeys near Gaumukh, luggage in cabs, and avoiding gate touts.",
+    content: `Planning your very first visit to Chittorgarh Fort? Keep these practical local tips in mind:
+- **Don’t try to walk all 700 acres:** Monuments are spread kilometers apart; keep a cab or auto with you.
+- **Carry water & sun protection:** Even in winter, midday sun on the plateau is bright.
+- **Avoid unverified gate touts:** Always ask for a Rajasthan Tourism ID card before hiring a guide.
+
+- [Book Verified Guide (From ₹499)](/service/guide)
+- [Book Fort Cab (From ₹1,199)](/service/taxi)
+
+**Ask anything on WhatsApp:** +91 75974 51057.`,
+    author: "Visit Chittorgarh Concierge",
+    date: "June 05, 2026",
+    readTime: "4 min read",
+    image: "/home-banner/fort-4.jpg",
+    tags: ["First Time Visitors", "Travel Tips", "Chittorgarh Fort"],
+    relatedPackage: "Hassle-Free First-Timer Package",
+    relatedPackageLink: "/service/taxi"
+  },
+  {
+    id: "how-to-hire-a-licensed-guide-chittorgarh",
+    title: "How to Hire a Licensed Tour Guide in Chittorgarh (And Avoid Scams)",
+    category: "Chittorgarh Travel Guide",
+    summary: "Check how to verify State-level vs. District-level Tourism Department ID cards and book an official guide at transparent starting rates.",
+    content: `Not everyone offering guide services near fort entrances holds a valid government license.
+
+### 3-Step Verification Checklist
+1. Ask to see the **Rajasthan Tourism / Ministry of Tourism ID Card**.
+2. Confirm the fee and group size upfront (Starting ₹499 Local Level / ₹799 State Level, up to 4 guests).
+3. Pre-book directly via our verified WhatsApp desk so your guide meets you right at the gate.
+
+- [Book Verified Guide Now](/service/guide)
+
+**Book on WhatsApp:** +91 75974 51057.`,
+    author: "Visit Chittorgarh Concierge",
+    date: "June 07, 2026",
+    readTime: "4 min read",
+    image: "/assets/images/fort_generated.webp",
+    tags: ["Licensed Guide", "Avoid Touts", "Tourism ID"],
+    relatedPackage: "Govt-Approved Tour Guide",
+    relatedPackageLink: "/service/guide"
+  },
+  {
+    id: "chittorgarh-fort-guide-price",
+    title: "Chittorgarh Fort Guide Price List: State vs. Local Level Rates",
+    category: "Chittorgarh Travel Guide",
+    summary: "Transparent breakdown of State-level (₹799+) and Local-level (₹499+) govt-approved tour guide starting rates and foreign language options.",
+    content: `Understanding guide categories helps you pick the right match for your trip:
+- **Local Level (District Tourism Approved):** Starting from **₹499** (full day, up to 4 tourists, Chittorgarh Fort specialist).
+- **State Level (Rajasthan Govt Approved):** Starting from **₹799** (full day, up to 4 tourists, authorized across Rajasthan).
+- **International Languages:** French, German, Spanish, Italian, Japanese, or Hebrew guides carry additional language charges based on availability.
+
+- [View Full Guide Tariff & Details](/service/guide)
+
+**Confirm guide availability on WhatsApp:** +91 75974 51057.`,
+    author: "Mewari Heritage Desk",
+    date: "June 09, 2026",
+    readTime: "3 min read",
+    image: "/assets/images/vijay-stambh-new.webp",
+    tags: ["Guide Price", "Official Rate List", "Chittorgarh"],
+    relatedPackage: "Authorized Guide Booking",
+    relatedPackageLink: "/service/guide"
+  },
+  {
+    id: "is-a-guide-worth-it-at-chittorgarh-fort",
+    title: "Is a Tour Guide Worth It at Chittorgarh Fort?",
+    category: "Chittorgarh Travel Guide",
+    summary: "Why Chittorgarh Fort feels like silent ruins without a storyteller—and unforgettable heritage with a knowledgeable local guide.",
+    content: `Unlike palaces with audio kiosks at every room, Chittorgarh Fort is an expansive 700-acre living ruin. Without a guide, visitors often take a quick photo at Vijay Stambh and leave in 45 minutes, missing 90% of the history.
+
+With a verified local historian (starting at just ₹499), you uncover hidden inscriptions, secret escape routes, temple symbolism, and authentic Mewari legends.
+
+- [Book Your Fort Guide](/service/guide)
+
+**Message on WhatsApp:** +91 75974 51057.`,
+    author: "Mewari Heritage Desk",
+    date: "June 11, 2026",
+    readTime: "3 min read",
+    image: "/assets/images/padmini-palace-new.webp",
+    tags: ["Tour Guide Worth It", "Chittorgarh Fort", "History"],
+    relatedPackage: "Storytelling Fort Walk",
+    relatedPackageLink: "/service/guide"
+  },
+  {
+    id: "chittorgarh-fort-guided-tour-english-hindi",
+    title: "Chittorgarh Fort Guided Tour in English, Hindi & Foreign Languages",
+    category: "Chittorgarh Travel Guide",
+    summary: "Book fluent English, Hindi, French, German, Spanish, Italian, Japanese, or Hebrew certified guides for Chittorgarh Fort.",
+    content: `Whether you are a domestic family preferring Hindi/Mewari storytelling or an international traveler seeking fluent English, French, German, Spanish, Italian, Japanese, or Hebrew narration, we arrange verified guides tailored to your language.
+
+- [Check Language Guide Availability](/service/guide)
+- [Plan Complete Rajasthan Trip](/rajasthan-travel-services)
+
+**Reserve your language guide on WhatsApp:** +91 75974 51057.`,
+    author: "Multilingual Concierge",
+    date: "June 13, 2026",
+    readTime: "3 min read",
+    image: "/home-banner/fort-1.jpg",
+    tags: ["English Guide", "Hindi Guide", "Foreign Language Guide"],
+    relatedPackage: "Multilingual Certified Guide",
+    relatedPackageLink: "/service/guide"
+  },
+  {
+    id: "chittorgarh-fort-half-day-tour",
+    title: "Chittorgarh Fort Half-Day Tour: 3–4 Hour Express Sightseeing",
+    category: "Travel Itineraries",
+    summary: "Short on time between Udaipur and Jaipur? Complete Chittorgarh Fort’s top 5 highlights in 3–4 hours with a private cab & guide.",
+    content: `Even if you only have half a day in Chittorgarh, a synchronized cab + guide tour covers all flagship monuments smoothly:
+- **Stop 1:** Rana Kumbha Palace & Meera Temple
+- **Stop 2:** Vijay Stambha & Samidheshwar Temple
+- **Stop 3:** Gaumukh Reservoir
+- **Stop 4:** Rani Padmini Palace
+- **Stop 5:** Kirti Stambh
+
+- [Book 3-Hour Fort Sedan (From ₹1,199)](/service/taxi)
+- [Book Fort Specialist Guide (From ₹499)](/service/guide)
+
+**Book express tour on WhatsApp:** +91 75974 51057.`,
+    author: "Itinerary Planner Desk",
+    date: "June 15, 2026",
+    readTime: "3 min read",
+    image: "/home-banner/fort-2.jpg",
+    tags: ["Half Day Tour", "Express Sightseeing", "Chittorgarh Fort"],
+    relatedPackage: "Half-Day Fort Express Tour",
+    relatedPackageLink: "/service/taxi"
+  },
+  {
+    id: "chittorgarh-group-tour-package",
+    title: "Chittorgarh Group Tour Package: Innova, Tempo Traveller & Guides",
+    category: "Travel Itineraries",
+    summary: "Travelling with a corporate team, college batch, or large joint family? Arrange coordinated Tempo Travellers, stays, and guides.",
+    content: `Large groups need spacious transport, synchronized monument entry, and clear group pricing. We arrange 7-seater Innova Crystas, 12–17 seater Tempo Travellers, multiple certified guides, and group dining/stays in Chittorgarh and across Rajasthan.
+
+- [Explore Group & Family Packages](/royal-journeys)
+- [Request Group Quote](/rajasthan-travel-services)
+
+**Get group pricing on WhatsApp:** +91 75974 51057.`,
+    author: "Group Travel Desk",
+    date: "June 17, 2026",
+    readTime: "3 min read",
+    image: "/home-banner/fort-3.jpg",
+    tags: ["Group Tour", "Tempo Traveller", "Corporate Travel"],
+    relatedPackage: "Group & Tempo Traveller Package",
+    relatedPackageLink: "/rajasthan-travel-services"
+  },
+  {
+    id: "customised-chittorgarh-tour-itinerary",
+    title: "Customised Chittorgarh Tour Itinerary: Build Your Own Trip",
+    category: "Travel Itineraries",
+    summary: "Combine Chittorgarh Fort, Sanwariya Ji, Bassi Sanctuary, Menal Waterfall, or Udaipur/Jaipur drops in one tailor-made plan.",
+    content: `Every traveler has a different pace—some love deep temple history, others want photography stops, highway drops, or authentic Rajasthani food. Tell us your origin, dates, and interests, and we design a zero-rush custom itinerary.
+
+- [Plan Your Rajasthan & Chittorgarh Trip](/rajasthan-travel-services)
+- [Contact Custom Planner](/contact)
+
+**Share your dates on WhatsApp:** +91 75974 51057.`,
+    author: "Itinerary Planner Desk",
+    date: "June 19, 2026",
+    readTime: "3 min read",
+    image: "/home-banner/fort-4.jpg",
+    tags: ["Custom Itinerary", "Tailor Made Tour", "Chittorgarh"],
+    relatedPackage: "Custom Chittorgarh Itinerary",
+    relatedPackageLink: "/rajasthan-travel-services"
+  },
+  {
+    id: "one-day-in-chittorgarh-itinerary",
+    title: "One Day in Chittorgarh Itinerary: Fort, Temples & Local Food",
+    category: "Travel Itineraries",
+    summary: "A balanced 1-day local itinerary blending morning Fort exploration, afternoon Dal Baati Churma, and evening Sanwariya Ji or Light Show.",
+    content: `Spend one memorable day in Chittorgarh without feeling hurried:
+- **Morning:** Chittorgarh Fort with a certified local historian.
+- **Afternoon:** Traditional Mewari lunch (Dal Baati Churma & Ker Sangri).
+- **Evening:** Either the Fort Sound & Light Show or a peaceful drive to Sanwariya Seth Temple.
+
+- [Explore 1-Day Tour Details](/chittorgarh-1-day-tour)
+- [Explore Mewari Flavors](/flavors)
+
+**Message on WhatsApp:** +91 75974 51057.`,
+    author: "Itinerary Planner Desk",
+    date: "June 21, 2026",
+    readTime: "4 min read",
+    image: "/assets/images/fort_generated.webp",
+    tags: ["1 Day in Chittorgarh", "Local Food", "Itinerary"],
+    relatedPackage: "1-Day Chittorgarh Complete Tour",
+    relatedPackageLink: "/chittorgarh-1-day-tour"
+  },
+  {
+    id: "two-days-udaipur-and-chittorgarh",
+    title: "Two Days Udaipur & Chittorgarh Heritage Circuit Plan",
+    category: "Travel Itineraries",
+    summary: "How to combine Lake City Udaipur with Chittorgarh Fort, Kumbhalgarh, or Sanwariya Ji in a smooth 2-day Rajasthan getaway.",
+    content: `A 2-day Udaipur + Chittorgarh circuit is ideal for weekend travelers:
+- **Day 1:** Udaipur City Palace, Lake Pichola, and sunset viewpoints.
+- **Day 2:** Drive to Chittorgarh Fort, enjoy a guided heritage tour + Mewari lunch, and visit Sanwariya Ji on return or continue toward Jaipur/Ajmer.
+
+- [View 2-Day Chittorgarh Tour](/chittorgarh-2-days-tour)
+- [Explore Rajasthan Travel Services](/rajasthan-travel-services)
+
+**Plan on WhatsApp:** +91 75974 51057.`,
+    author: "Rajasthan Route Desk",
+    date: "June 23, 2026",
+    readTime: "4 min read",
+    image: "/home-banner/udaipur-1.jpg",
+    tags: ["2 Days Tour", "Udaipur and Chittorgarh", "Weekend Trip"],
+    relatedPackage: "Udaipur + Chittorgarh 2-Day Circuit",
+    relatedPackageLink: "/chittorgarh-2-days-tour"
+  },
+  {
+    id: "chittorgarh-in-one-day-or-two",
+    title: "Chittorgarh in One Day or Two? How Many Days Do You Need?",
+    category: "Travel Tips",
+    summary: "Should you do a same-day stopover or stay overnight in Chittorgarh? Compare both options based on your travel style.",
+    content: `**Choose 1 Day** if you are transiting between Udaipur and Jaipur and want to cover the main Fort highlights in 3–4 hours.
+**Choose 2 Days** if you want to watch the evening Sound & Light Show, explore Menal Waterfall or Bassi Wildlife Sanctuary, and visit Sanwariya Seth Temple calmly.
+
+- [Compare 1-Day & 2-Day Tours](/chittorgarh-1-day-tour)
+- [Explore Overnight Stays](/stays)
+
+**Ask our planner on WhatsApp:** +91 75974 51057.`,
+    author: "Itinerary Planner Desk",
+    date: "June 25, 2026",
+    readTime: "3 min read",
+    image: "/home-banner/fort-1.jpg",
+    tags: ["How Many Days", "Chittorgarh Trip Planning", "Travel Guide"],
+    relatedPackage: "2-Day Heritage & Temple Tour",
+    relatedPackageLink: "/chittorgarh-2-days-tour"
+  },
+  {
+    id: "things-to-do-near-chittorgarh",
+    title: "Top 7 Things to Do Near Chittorgarh Beyond the Main Fort",
+    category: "Rajasthan Tourism",
+    summary: "Discover Sanwariya Seth Temple, Menal Waterfall, Bassi Wildlife Sanctuary, Sitamata Sanctuary, Nagari, and Baroli Temples.",
+    content: `Chittorgarh offers far more than its hilltop fort:
+1. **Shri Sanwariya Seth Temple (Mandaphiya)** — 40 km
+2. **Menal Waterfall & Mahanaleshwar Temple** — 80 km
+3. **Bassi Wildlife Sanctuary** — 25 km
+4. **Sitamata Wildlife Sanctuary** — 65 km
+5. **Nagari Ancient Ruins** — 15 km
+6. **Baroli Temples (Rawatbhata)** — 100 km
+7. **Kumbhalgarh / Udaipur Extensions**
+
+- [Explore All Places to Visit](/places-to-visit)
+- [Book Sightseeing Cab](/service/taxi)
+
+**Plan your side-trip on WhatsApp:** +91 75974 51057.`,
+    author: "Mewari Heritage Desk",
+    date: "June 27, 2026",
+    readTime: "4 min read",
+    image: "/home-banner/sanwariya-1.jpg",
+    tags: ["Things to Do Near Chittorgarh", "Menal", "Sanwariya Ji"],
+    relatedPackage: "Chittorgarh & Surroundings Tour",
+    relatedPackageLink: "/places-to-visit"
+  },
+  {
+    id: "chittorgarh-food-guide",
+    title: "Chittorgarh Food Guide: Authentic Dal Baati Churma & Local Sweets",
+    category: "Local Food & Culture",
+    summary: "Where and what to eat in Chittorgarh—pure desi ghee Dal Baati Churma, Ker Sangri, Gatte ki Sabzi, Pyaaz Kachori, and Mewari thalis.",
+    content: `A heritage day in Chittorgarh is incomplete without savoring traditional Mewari cuisine prepared with pure desi ghee and local spices.
+
+### Must-Try Dishes
+- **Dal Baati Churma:** Charcoal-baked wheat baatis soaked in ghee with panchmel dal and sweet churma.
+- **Ker Sangri & Gatte ki Sabzi:** Classic desert delicacies.
+- **Morning Pyaaz Kachori & Mirchi Vada:** Best enjoyed hot with tamarind chutney.
+
+- [Explore Flavors of Chittorgarh](/flavors)
+- [Book Fort Tour + Lunch Stop](/service/taxi)
+
+**Ask for hygienic restaurant stops on WhatsApp:** +91 75974 51057.`,
+    author: "Culinary Heritage Desk",
+    date: "June 29, 2026",
+    readTime: "4 min read",
+    image: "/assets/images/nature_generated.webp",
+    tags: ["Chittorgarh Food", "Dal Baati Churma", "Mewari Cuisine"],
+    relatedPackage: "Heritage Tour & Authentic Dining",
+    relatedPackageLink: "/flavors"
+  },
+  {
+    id: "best-time-to-visit-chittorgarh",
+    title: "Best Time to Visit Chittorgarh: Season-by-Season Weather Guide",
+    category: "Travel Tips",
+    summary: "Month-by-month weather guide for Chittorgarh Fort—comparing winter (Oct–Mar), monsoon greenery (Jul–Sep), and summer mornings.",
+    content: `Knowing the local climate helps you pick the best clothes and sightseeing hours:
+- **October to March (Peak Season):** Pleasant 12°C–26°C days—ideal for full-day Fort exploration.
+- **July to September (Monsoon):** Lush green Aravalli hills, full Gaumukh reservoir, and roaring Menal Waterfall.
+- **April to June (Summer):** Tour early between 8:00 AM and 11:30 AM inside an AC cab.
+
+- [Book AC Cab for Comfort](/service/taxi)
+- [Plan Your Visit](/rajasthan-travel-services)
+
+**Message on WhatsApp:** +91 75974 51057.`,
+    author: "Visit Chittorgarh Concierge",
+    date: "July 01, 2026",
+    readTime: "3 min read",
+    image: "/home-banner/fort-1.jpg",
+    tags: ["Best Time to Visit", "Chittorgarh Weather", "Seasonal Guide"],
+    relatedPackage: "All-Season AC Cab & Guide",
+    relatedPackageLink: "/service/taxi"
+  },
+  {
+    id: "chittorgarh-in-monsoon",
+    title: "Chittorgarh in Monsoon: Green Fort Cliffs & Menal Waterfalls",
+    category: "Rajasthan Tourism",
+    summary: "Why July–September is the hidden photography season in Chittorgarh—emerald fort ramparts, lotus ponds, and Menal gorge cascades.",
+    content: `During monsoon showers, Chittorgarh Fort transforms from golden sandstone into a lush emerald plateau. Mist drifts across the ramparts, the Padmini lotus pool brims with water, and nearby **Menal Waterfall** roars down a 150-foot gorge.
+
+- [Explore Monsoon Sightseeing Cabs](/service/taxi)
+- [Check 2-Day Nature & Fort Plan](/chittorgarh-2-days-tour)
+
+**Plan a monsoon trip on WhatsApp:** +91 75974 51057.`,
+    author: "Rajasthan Route Desk",
+    date: "July 03, 2026",
+    readTime: "3 min read",
+    image: "/assets/images/nature_generated.webp",
+    tags: ["Chittorgarh in Monsoon", "Menal Waterfall", "Photography"],
+    relatedPackage: "Monsoon Fort & Menal Excursion",
+    relatedPackageLink: "/service/taxi"
+  },
+  {
+    id: "chittorgarh-travel-checklist",
+    title: "Chittorgarh Travel Checklist: Things to Carry & Pre-Trip Prep",
+    category: "Travel Tips",
+    summary: "Essential packing and booking checklist before leaving for Chittorgarh: ID proofs, footwear, sun protection, and confirmed cab/guide.",
+    content: `Run through this quick checklist before starting your Chittorgarh trip:
+1. **Valid Photo ID** (Aadhaar/Passport for ASI tickets & hotel check-in)
+2. **Comfortable Walking Shoes** (stone courtyards & temple steps)
+3. **Sunglasses, Cap & Sunscreen**
+4. **Confirmed Private Cab & Govt-Approved Guide** (avoid gate hassles)
+5. **Camera / Power Bank**
+
+- [Book Cab & Guide Before Arrival](/service/taxi)
+- [Explore Handpicked Stays](/stays)
+
+**Confirm your trip on WhatsApp:** +91 75974 51057.`,
+    author: "Visit Chittorgarh Concierge",
+    date: "July 05, 2026",
+    readTime: "3 min read",
+    image: "/home-banner/fort-2.jpg",
+    tags: ["Travel Checklist", "Packing Tips", "Chittorgarh"],
+    relatedPackage: "Pre-Booked Chittorgarh Concierge",
+    relatedPackageLink: "/service/taxi"
   }
 ];
