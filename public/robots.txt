@@ -1,5 +1,5 @@
 # robots.txt — www.visitchittorgarh.in
-# Official Visit Chittorgarh Tourism Portal
+# Visit Chittorgarh Tourism Portal
 
 User-agent: *
 Allow: /

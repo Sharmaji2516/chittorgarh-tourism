@@ -50,6 +50,7 @@ const StatePageTemplate = ({ page }) => {
         title={page.seoTitle}
         description={page.metaDescription}
         canonical={`/${page.slug}`}
+        englishOnly={true}
         ogImage="/Fort.webp"
         ogImageAlt={`Chittorgarh Fort tourism travel guide for visitors from ${page.state}`}
         schema={schemas}

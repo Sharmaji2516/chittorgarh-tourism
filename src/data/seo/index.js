@@ -105,7 +105,7 @@ export const getRelatedLinksForPage = (page) => {
 export const CORE_SITE_ROUTES = [
   {
     path: '/',
-    title: 'Visit Chittorgarh | Official Rajasthan Heritage, Fort & Tourism Portal',
+    title: 'Chittorgarh Taxi, Tour Guides & Fort Tours | Visit Chittorgarh',
     description: "Plan your visit to Chittorgarh Fort — India's largest UNESCO citadel. Book verified Mewari guides, sanitized private cabs from Udaipur, heritage hotel stays & authentic tour packages.",
     changefreq: 'daily',
     priority: '1.0',
@@ -259,7 +259,7 @@ export const CORE_SITE_ROUTES = [
   },
   {
     path: '/about',
-    title: 'About Visit Chittorgarh | Local Concierge, Guides & Heritage Mission',
+    title: 'About Visit Chittorgarh | Local Concierge & Heritage Mission',
     description: 'Learn how Visit Chittorgarh empowers authorized Mewari historians, clean transport & heritage preservation.',
     changefreq: 'monthly',
     priority: '0.85',
@@ -273,8 +273,8 @@ export const CORE_SITE_ROUTES = [
   },
   {
     path: '/mission-services',
-    title: 'About Visit Chittorgarh | Local Concierge, Guides & Heritage Mission',
-    description: 'Learn how Visit Chittorgarh empowers authorized Mewari historians, clean transport & heritage preservation.',
+    title: 'Heritage Tourism Mission & Local Services | Visit Chittorgarh',
+    description: 'Discover how Visit Chittorgarh supports verified local guides, ethical heritage tours, and transparent travel services across Mewar.',
     changefreq: 'monthly',
     priority: '0.80',
   },

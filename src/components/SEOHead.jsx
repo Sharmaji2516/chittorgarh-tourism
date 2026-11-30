@@ -25,6 +25,7 @@ const SEOHead = ({
   ogType = 'website',
   locale,
   noIndex = false,
+  englishOnly = false,
   schema = null,
 }) => {
   const { lang } = useLanguage();
@@ -34,8 +35,10 @@ const SEOHead = ({
   // Derive clean canonical path without language prefix
   const cleanPath = stripLanguagePrefix(canonical || '/');
 
-  // Self-referencing canonical for current language
-  const selfLocalizedPath = getLocalizedPath(cleanPath, currentLang);
+  // Self-referencing canonical for translated pages; English canonical for English-only SEO pages
+  const selfLocalizedPath = englishOnly
+    ? (cleanPath === '' ? '/' : cleanPath)
+    : getLocalizedPath(cleanPath, currentLang);
   const canonicalUrl = normalizeCanonicalUrl(selfLocalizedPath);
 
   const resolvedOgImage = normalizeImageUrl(ogImage);

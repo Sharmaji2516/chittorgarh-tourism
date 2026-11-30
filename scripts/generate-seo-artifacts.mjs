@@ -322,10 +322,28 @@ const validateSitemap = (xml, entries) => {
       throw new Error(`Noindex URL leaked into sitemap: ${loc}`);
     }
   }
+  const seenTitles = new Map();
+  const seenDescs = new Map();
+  for (const e of entries) {
+    if (!e.title || !e.title.trim()) {
+      throw new Error(`Missing SEO title for route: ${e.path}`);
+    }
+    if (!e.description || !e.description.trim()) {
+      throw new Error(`Missing SEO description for route: ${e.path}`);
+    }
+    if (seenTitles.has(e.title)) {
+      throw new Error(`Duplicate SEO title detected ("${e.title}") on ${e.path} and ${seenTitles.get(e.title)}`);
+    }
+    seenTitles.set(e.title, e.path);
+    if (seenDescs.has(e.description)) {
+      throw new Error(`Duplicate SEO description detected on ${e.path} and ${seenDescs.get(e.description)}`);
+    }
+    seenDescs.set(e.description, e.path);
+  }
 };
 
 const generateRobotsTxt = () => `# robots.txt — www.visitchittorgarh.in
-# Official Visit Chittorgarh Tourism Portal
+# Visit Chittorgarh Tourism Portal
 
 User-agent: *
 Allow: /
@@ -375,8 +393,14 @@ const main = () => {
   const templateHtml = fs.readFileSync(baseHtmlPath, 'utf8');
 
   // SPA fallback for static hosts (Vercel, Netlify, GitHub Pages) on unhandled subroute refresh
-  fs.writeFileSync(path.join(DIST_DIR, '404.html'), templateHtml, 'utf8');
-  fs.writeFileSync(path.join(PUBLIC_DIR, '404.html'), templateHtml, 'utf8');
+  const notFoundHtml = templateHtml
+    .replace(/<title>[\s\S]*?<\/title>/i, '<title>Page Not Found (404) | Visit Chittorgarh</title>')
+    .replace(
+      /<meta\s+name="robots"\s+content="[^"]*"\s*\/?>/i,
+      '<meta name="robots" content="noindex, nofollow" />'
+    );
+  fs.writeFileSync(path.join(DIST_DIR, '404.html'), notFoundHtml, 'utf8');
+  fs.writeFileSync(path.join(PUBLIC_DIR, '404.html'), notFoundHtml, 'utf8');
 
   let prerenderCount = 0;
   for (const entry of entries) {

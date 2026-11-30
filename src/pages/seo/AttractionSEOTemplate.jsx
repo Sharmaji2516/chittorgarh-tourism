@@ -57,6 +57,7 @@ const AttractionSEOTemplate = ({ page }) => {
         title={page.seoTitle}
         description={page.metaDescription}
         canonical={`/${page.slug}`}
+        englishOnly={true}
         ogImage={page.heroImage}
         ogImageAlt={page.imageAlt}
         schema={schemas}

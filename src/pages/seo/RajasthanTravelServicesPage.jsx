@@ -262,8 +262,8 @@ const RajasthanTravelServicesPage = () => {
       <SEOHead
         title={ui.seoTitle}
         description={ui.seoDescription}
-        canonicalPath={canonicalPath}
-        schemas={schemas}
+        canonical={canonicalPath}
+        schema={schemas}
       />
 
       {/* ─── 1. Premium Royal Hero ───────────────────────────────────── */}

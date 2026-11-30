@@ -52,6 +52,7 @@ const CountryPageTemplate = ({ page }) => {
         title={page.seoTitle}
         description={page.metaDescription}
         canonical={`/${page.slug}`}
+        englishOnly={true}
         ogImage="/Fort.webp"
         ogImageAlt={`Chittorgarh Fort international travel guide for visitors from ${page.country}`}
         locale="en_US"
