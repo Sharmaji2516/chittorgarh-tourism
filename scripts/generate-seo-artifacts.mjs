@@ -79,6 +79,20 @@ const buildDynamicSchemas = (page) => {
       url,
       image,
     });
+  } else if (page.type === 'serviceLanding') {
+    schemas.push({
+      '@context': 'https://schema.org',
+      '@type': 'Service',
+      name: page.h1 || page.name,
+      description: page.metaDescription,
+      url,
+      provider: {
+        '@type': 'TravelAgency',
+        name: 'Visit Chittorgarh',
+        telephone: '+91-75974-51057',
+      },
+      areaServed: 'Chittorgarh, Rajasthan, India',
+    });
   } else {
     schemas.push({
       '@context': 'https://schema.org',

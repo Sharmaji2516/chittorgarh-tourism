@@ -3,6 +3,7 @@ import { TOUR_PACKAGES_SEO, EXISTING_PACKAGE_PAGES } from './tourPackages.js';
 import { CITY_ROUTES_SEO } from './cityRoutes.js';
 import { STATE_PAGES_SEO } from './statePages.js';
 import { COUNTRY_PAGES_SEO } from './countryPages.js';
+import { SERVICE_LANDING_PAGES_SEO } from './serviceLandingPages.js';
 
 export {
   ATTRACTIONS_SEO,
@@ -11,6 +12,7 @@ export {
   CITY_ROUTES_SEO,
   STATE_PAGES_SEO,
   COUNTRY_PAGES_SEO,
+  SERVICE_LANDING_PAGES_SEO,
 };
 
 /**
@@ -22,6 +24,7 @@ export const ALL_DYNAMIC_SEO_PAGES = [
   ...CITY_ROUTES_SEO.map((item) => ({ type: 'cityRoute', ...item })),
   ...STATE_PAGES_SEO.map((item) => ({ type: 'state', ...item })),
   ...COUNTRY_PAGES_SEO.map((item) => ({ type: 'country', ...item })),
+  ...SERVICE_LANDING_PAGES_SEO,
 ];
 
 /**

@@ -6,6 +6,7 @@ import StatePageTemplate from './StatePageTemplate';
 import CountryPageTemplate from './CountryPageTemplate';
 import AttractionSEOTemplate from './AttractionSEOTemplate';
 import PackageSEOTemplate from './PackageSEOTemplate';
+import ServiceLandingPage from './ServiceLandingPage';
 import NotFoundPage from '../NotFoundPage';
 
 /**
@@ -31,6 +32,8 @@ const SEODynamicPage = () => {
       return <AttractionSEOTemplate page={page} />;
     case 'package':
       return <PackageSEOTemplate page={page} />;
+    case 'serviceLanding':
+      return <ServiceLandingPage page={page} />;
     default:
       return <NotFoundPage />;
   }

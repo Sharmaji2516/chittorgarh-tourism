@@ -3,6 +3,7 @@ import { useParams, useLocation, NavLink } from 'react-router-dom';
 import { useLanguage } from '../context/LanguageContext';
 import { ShieldCheck, Compass, MessageCircle, Phone, CheckCircle2, ArrowRight, Car, Map, Hotel, Utensils, Coffee, Camera, Globe, Languages, Award, Sparkles, Star, Clock, Droplets, Users, Info, ShoppingBag, HeartHandshake, BadgeCheck, ThumbsUp } from 'lucide-react';
 import SEOHead from '../components/SEOHead';
+import HowBookingWorks from '../components/HowBookingWorks';
 import { trackWhatsAppClick, trackPhoneCallClick } from '../utils/analytics';
 import { getLocalizedPath } from '../config/languages';
 import { SERVICE_EXTRAS_TRANSLATIONS } from '../data/serviceExtrasTranslations';
@@ -91,10 +92,10 @@ const ServiceDetailsPage = () => {
             question: pageT.taxiWhy || "Why Book Our Private Cab Fleet?",
             badge: "Sanitized AC Private Chauffeur Fleet • Doorstep Transfers",
             startingPrice: "Starting From ₹999",
-            startingNote: "*Rates may vary based on route, vehicle model & family size",
+            startingNote: "*Starting Price – Tolls & Parking Extra (as applicable). Rates vary by route & vehicle.",
             valuePillars: [
                 { title: "Mineral Water Included", subtitle: "Complimentary Bottles in Every Cab", icon: Droplets },
-                { title: "Tolls & Parking Accounted", subtitle: "100% Transparent Fleet Quotation", icon: ShieldCheck },
+                { title: "Tolls & Parking Extra (as applicable)", subtitle: "Transparent Starting Fleet Quote", icon: ShieldCheck },
                 { title: "Punctual Doorstep Pickup", subtitle: "Hotel, Airport & Railway Station", icon: Clock },
                 { title: "700-Acre Fort Circuit", subtitle: "Doorstep drop to all 7 citadel gates", icon: Car }
             ],
@@ -103,7 +104,7 @@ const ServiceDetailsPage = () => {
                 "Complimentary Packaged Mineral Water Bottles provided in every vehicle",
                 "Includes full internal driving between all 700-acre fort monuments",
                 "Punctual airport pickup from Udaipur (UDR) & Chittorgarh Railway Station",
-                "100% transparent quotation with toll taxes (NH27) & parking accounted for"
+                "Transparent quotation — tolls (NH27) & parking extra as applicable"
             ],
             vehicleCategories: [
                 {
@@ -114,7 +115,7 @@ const ServiceDetailsPage = () => {
                     features: [
                         "Complimentary Packaged Mineral Water Bottles",
                         "Chilled Air Conditioning & Clean Sanitized Interior",
-                        "NH27 Highway Tolls & Fort Parking Accounted",
+                        "NH27 Highway Tolls & Fort Parking Extra (as applicable)",
                         "Punctual Doorstep Hotel / Airport Pickup"
                     ]
                 },
@@ -168,17 +169,17 @@ const ServiceDetailsPage = () => {
             title: pageT.guideTitle || guideT.heading || "Authorized Private Tour Guide in Chittorgarh Fort",
             desc: pageT.guideDesc || guideT.desc || "Unlock the epic history of Mewar with certified local historians who narrate the true legends of Rani Padmini, Maharana Kumbha, and the historic sieges with deep scholarly reverence. Certified guides available in English, French (Français), German (Deutsch), Spanish & Hindi.",
             question: pageT.guideWhy || "What Makes Our Historians Exceptional?",
-            badge: "Rajasthan Tourism (RTDC) Certified Historians",
+            badge: "District Tourism Approved / Local Guide",
             startingPrice: "Starting From ₹799",
             startingNote: "*Rates may vary based on group size & foreign language selection",
             valuePillars: [
-                { title: "Govt. Certified", subtitle: "RTDC & Ministry Licensed", icon: Award },
+                { title: "Local Guide Expertise", subtitle: "District Tourism Approved / Local Guide", icon: Award },
                 { title: "Multilingual Scholars", subtitle: "English, French, German & Hindi", icon: Globe },
                 { title: "Zero Touts / Scams", subtitle: "No Forced Commission Shopping", icon: ShieldCheck },
                 { title: "Mineral Water Included", subtitle: "Complimentary Sealed Bottles", icon: Droplets }
             ],
             features: guideT.features || [
-                "Govt. authorized and certified by Rajasthan Tourism (RTDC) & Ministry of Tourism",
+                "Knowledgeable Local Guides (District Tourism Approved options available where verified)",
                 "Foreign language specialists: English, French (Français), German (Deutsch), Spanish & Hindi",
                 "100% Protection from touts, gate scammers, and commercial commission shopping traps",
                 "Leisurely custom pace suited for families, seniors, photographers & children"
@@ -224,7 +225,7 @@ const ServiceDetailsPage = () => {
                     price: "Starting From ₹2,500 (~$30 USD)",
                     target: "French / German / Spanish / Italian",
                     highlights: [
-                        "Ministry of Tourism Licensed Language Expert",
+                        "Experienced Foreign-Language Local Guide",
                         "Native/Fluent Foreign Language Narration",
                         "Western Courtesies & Dietary Assistance",
                         "Hotel & Chauffeur Coordination",
@@ -759,6 +760,9 @@ const ServiceDetailsPage = () => {
                             </div>
                         </div>
 
+                        {/* How Booking Works + Taxi & Guide Combo */}
+                        <HowBookingWorks source="service_guide" showCombo={true} />
+
                         {/* Important: Verify Your Tourist Guide */}
                         <div className="rounded-3xl p-8 sm:p-12 bg-gradient-to-br from-[#25231F] via-[#322C24] to-[#1C1A17] text-white border-2 border-[#C49A32] shadow-2xl relative overflow-hidden">
                             <div className="max-w-3xl mx-auto text-center relative z-10">
@@ -1194,6 +1198,9 @@ const ServiceDetailsPage = () => {
                                 })}
                             </div>
                         </div>
+
+                        {/* How Booking Works + Taxi & Guide Combo */}
+                        <HowBookingWorks source="service_taxi" showCombo={true} />
 
                         {/* 5. Customer Trust & Service Promise */}
                         <div className="rounded-3xl p-8 sm:p-12 bg-gradient-to-br from-[#25231F] via-[#322C24] to-[#1C1A17] text-white border-2 border-[#C49A32] shadow-2xl relative overflow-hidden">

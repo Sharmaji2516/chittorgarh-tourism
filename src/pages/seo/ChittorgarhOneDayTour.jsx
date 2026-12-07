@@ -1,7 +1,8 @@
 import React from 'react';
 import { Clock, ShieldCheck, CheckCircle2, MessageCircle, Compass, MapPin, Calendar, HelpCircle, ArrowRight } from 'lucide-react';
 import SEOHead from '../../components/SEOHead';
-import { trackWhatsAppClick } from '../../utils/analytics';
+import HowBookingWorks from '../../components/HowBookingWorks';
+import { trackWhatsAppClick, trackPhoneCallClick } from '../../utils/analytics';
 
 const ChittorgarhOneDayTour = () => {
   const triggerPlanTrip = () => {
@@ -147,10 +148,10 @@ const ChittorgarhOneDayTour = () => {
               <CheckCircle2 className="w-5 h-5 text-emerald-600" /> Package Inclusions
             </h3>
             <ul className="text-xs text-[#25231F]/80 space-y-2">
-              <li>✓ Dedicated Certified Tour Historian (English/Hindi)</li>
+              <li>✓ District Tourism Approved / Local Guide (English/Hindi)</li>
               <li>✓ Private Sanitized AC Vehicle for Full Fort Circuit</li>
               <li>✓ Chittorgarh Railway Station / Hotel Pickup & Drop</li>
-              <li>✓ Parking, Toll & Fuel Surcharges Included</li>
+              <li>✓ Starting Price – Tolls &amp; Parking Extra (as applicable)</li>
             </ul>
           </div>
           <div className="bg-white rounded-3xl p-6 border border-[#EFE7D9] shadow-heritage">
@@ -165,6 +166,9 @@ const ChittorgarhOneDayTour = () => {
             </ul>
           </div>
         </div>
+
+        {/* 4-Step How Booking Works + Taxi & Guide Combo */}
+        <HowBookingWorks source="chittorgarh_one_day_tour" showCombo={true} />
       </div>
     </div>
   );
