@@ -14,6 +14,7 @@ import {
   STATE_PAGES_SEO,
   COUNTRY_PAGES_SEO,
 } from '../../data/seo';
+import { POPULAR_SEARCH_KEYWORDS } from '../../data/seo/popularSearchKeywords';
 
 const RAJASTHAN_ROUTES = CITY_ROUTES_SEO.filter((r) => r.group === 'rajasthan' || r.group === 'reverse');
 const INDIA_ROUTES = CITY_ROUTES_SEO.filter((r) => r.group === 'india');
@@ -23,6 +24,7 @@ const ALL_PACKAGES = [...EXISTING_PACKAGE_PAGES, ...TOUR_PACKAGES_SEO];
 const SEODirectoryPage = () => {
   const { t, lang } = useLanguage();
   const [query, setQuery] = useState('');
+  const [selectedKwCategory, setSelectedKwCategory] = useState('All');
 
   const pageT = t?.directoryPage || {};
 
@@ -44,8 +46,22 @@ const SEODirectoryPage = () => {
       hubs: filterList(HUB_ROUTES, (i) => `${i.origin} ${i.destination}`),
       states: filterList(STATE_PAGES_SEO, (i) => i.state),
       countries: filterList(COUNTRY_PAGES_SEO, (i) => `${i.country} ${i.region}`),
+      keywords: POPULAR_SEARCH_KEYWORDS.filter((item) => {
+        const matchesCat =
+          selectedKwCategory === 'All' || item.category === selectedKwCategory;
+        const matchesQuery =
+          !q ||
+          item.keyword.toLowerCase().includes(q) ||
+          item.category.toLowerCase().includes(q);
+        return matchesCat && matchesQuery;
+      }),
     };
-  }, [query]);
+  }, [query, selectedKwCategory]);
+
+  const keywordCategories = useMemo(
+    () => ['All', ...Array.from(new Set(POPULAR_SEARCH_KEYWORDS.map((k) => k.category)))],
+    []
+  );
 
   const directorySchema = {
     '@context': 'https://schema.org',
@@ -257,6 +273,54 @@ const SEODirectoryPage = () => {
               </div>
             </section>
           )}
+
+          {/* Popular Travel & Booking Searches (548 Keywords) */}
+          <section className="bg-white rounded-3xl p-6 sm:p-8 border border-[#EFE7D9] shadow-sm">
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-5">
+              <div>
+                <h2 className="text-2xl font-serif font-bold text-[#25231F] flex items-center gap-2">
+                  <Search className="w-5 h-5 text-[#A65F3D]" /> Popular Travel, Taxi &amp; Tour Searches ({matches.keywords.length})
+                </h2>
+                <p className="text-xs sm:text-sm text-[#25231F]/70 mt-1">
+                  Click any search topic below to open the dedicated taxi, tour guide, route, or Hindi travel guide page.
+                </p>
+              </div>
+            </div>
+
+            <div className="flex flex-wrap gap-2 mb-5">
+              {keywordCategories.map((cat) => (
+                <button
+                  key={cat}
+                  type="button"
+                  onClick={() => setSelectedKwCategory(cat)}
+                  className={`px-3 py-1.5 rounded-full text-xs font-semibold transition-colors ${
+                    selectedKwCategory === cat
+                      ? 'bg-[#25231F] text-[#F8F5EF]'
+                      : 'bg-[#F8F5EF] text-[#25231F]/80 border border-[#EFE7D9] hover:border-[#C49A32]'
+                  }`}
+                >
+                  {cat}
+                </button>
+              ))}
+            </div>
+
+            {matches.keywords.length > 0 ? (
+              <div className="flex flex-wrap gap-2">
+                {matches.keywords.map((item, idx) => (
+                  <NavLink
+                    key={`${item.keyword}-${idx}`}
+                    to={getLocalizedPath(item.path, lang)}
+                    className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-[#F8F5EF] hover:bg-[#EFE7D9] border border-[#EFE7D9] hover:border-[#C49A32] text-xs font-medium text-[#25231F] transition-colors"
+                  >
+                    <span>{item.keyword}</span>
+                    <ArrowRight className="w-3 h-3 text-[#C49A32] shrink-0" />
+                  </NavLink>
+                ))}
+              </div>
+            ) : (
+              <p className="text-sm text-[#25231F]/60">No matching search topics found.</p>
+            )}
+          </section>
         </div>
       </div>
     </div>

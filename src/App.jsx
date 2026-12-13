@@ -38,6 +38,7 @@ const PlacesToVisitPage = lazy(() => import('./pages/seo/PlacesToVisitPage'));
 const ChittorgarhTravelGuidePage = lazy(() => import('./pages/seo/ChittorgarhTravelGuidePage'));
 const PushkarTravelGuidePage = lazy(() => import('./pages/seo/PushkarTravelGuidePage'));
 const RajasthanTravelServicesPage = lazy(() => import('./pages/seo/RajasthanTravelServicesPage'));
+const TravelPartnerPage = lazy(() => import('./pages/seo/TravelPartnerPage'));
 const SEODirectoryPage = lazy(() => import('./pages/seo/SEODirectoryPage'));
 const SEODynamicPage = lazy(() => import('./pages/seo/SEODynamicPage'));
 
@@ -212,6 +213,10 @@ const MainContent = () => {
       {
         path: 'rajasthan-travel-services',
         element: <RajasthanTravelServicesPage />,
+      },
+      {
+        path: 'travel-partner',
+        element: <TravelPartnerPage />,
       },
       { path: 'destinations-and-routes', element: <SEODirectoryPage /> },
 

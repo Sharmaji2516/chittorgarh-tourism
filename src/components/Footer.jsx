@@ -170,6 +170,14 @@ const Footer = () => {
               </li>
               <li>
                 <NavLink
+                  to={getHref('/travel-partner')}
+                  className="hover:text-[#C49A32] transition-colors"
+                >
+                  {lang === 'hi' ? 'बी2बी ट्रैवल पार्टनर व ग्रुप टूर' : 'B2B Travel Partner & Group Tours'}
+                </NavLink>
+              </li>
+              <li>
+                <NavLink
                   to={getHref('/flavors')}
                   className="hover:text-[#C49A32] transition-colors"
                 >

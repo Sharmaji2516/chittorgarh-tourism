@@ -156,6 +156,13 @@ export const CORE_SITE_ROUTES = [
     priority: '0.95',
   },
   {
+    path: '/travel-partner',
+    title: 'Travel Partner & Group Tours in Chittorgarh | Visit Chittorgarh',
+    description: 'Looking for Chittorgarh group tours, school trips, family tours or B2B travel partnerships? Get transportation, guides, hotels and complete local tourism arrangements with Visit Chittorgarh.',
+    changefreq: 'weekly',
+    priority: '0.95',
+  },
+  {
     path: '/royal-journeys',
     title: 'Chittorgarh Tour Packages | Curated Mewar Heritage Itineraries',
     description: 'Browse curated 1-day, 2-day, and 3-day Chittorgarh Fort & Rajasthan heritage tour packages with authorized guides and private AC cabs.',
