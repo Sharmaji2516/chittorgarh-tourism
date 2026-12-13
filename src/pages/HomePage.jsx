@@ -1205,6 +1205,40 @@ const HomePage = () => {
           </a>
         </div>
       </section>
+
+      {/* SECTION 9: B2B Travel Partner, Schools & Group Tours Banner */}
+      <section className="pb-14 sm:pb-20 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="bg-white rounded-3xl border border-[#EFE7D9] shadow-heritage p-6 sm:p-10 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+          <div className="max-w-2xl">
+            <span className="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-[0.2em] text-[#A65F3D] bg-[#EFE7D9] px-3.5 py-1.5 rounded-full mb-3">
+              <HeartHandshake className="w-3.5 h-3.5" /> B2B Ground Handling &amp; Group Tours
+            </span>
+            <h2 className="text-2xl sm:text-3xl font-serif font-black text-[#25231F]">
+              Travel Agencies, Schools, Colleges &amp; Large Groups?
+            </h2>
+            <p className="text-xs sm:text-sm text-[#25231F]/75 mt-2 leading-relaxed">
+              Partner with Visit Chittorgarh for complete local ground handling — tourist buses, Tempo Travellers, District Tourism Approved / Local Guides, group hotel coordination, and customized B2B quotations (10 to 100+ persons, subject to advance booking).
+            </p>
+          </div>
+          <div className="flex flex-wrap items-center gap-3 shrink-0">
+            <NavLink
+              to={getLocalizedPath('/travel-partner', lang)}
+              className="px-6 py-3.5 bg-[#25231F] hover:bg-[#3B3731] text-[#F8F5EF] rounded-xl text-xs sm:text-sm font-bold uppercase tracking-wider inline-flex items-center gap-2 transition-colors shadow-sm"
+            >
+              Travel Partner &amp; Group Quotes
+              <ArrowRight className="w-4 h-4 text-[#DFBA5A]" />
+            </NavLink>
+            <a
+              href="/visit-chittorgarh-company-profile.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-5 py-3.5 bg-[#F8F5EF] hover:bg-[#EFE7D9] text-[#25231F] border border-[#EFE7D9] rounded-xl text-xs sm:text-sm font-bold transition-colors"
+            >
+              Company Profile PDF
+            </a>
+          </div>
+        </div>
+      </section>
     </div>
   );
 };
