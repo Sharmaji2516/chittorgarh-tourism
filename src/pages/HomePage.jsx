@@ -307,8 +307,8 @@ const HomePage = () => {
             </span>
           </div>
 
-          <div className="p-6 sm:p-8 lg:p-10 space-y-5 bg-gradient-to-br from-[#FFFDF9] via-white to-[#FFF8E7]/50">
-              <div>
+          <div className="p-6 sm:p-8 lg:p-10 space-y-5 bg-gradient-to-br from-[#FFFDF9] via-white to-[#FFF8E7]/50 text-center">
+              <div className="max-w-3xl mx-auto">
                 <h2 className="text-2xl sm:text-3xl lg:text-4xl font-serif font-black text-[#25231F] leading-tight">
                   {safetyT.headline}
                 </h2>
@@ -317,15 +317,15 @@ const HomePage = () => {
                 </p>
               </div>
 
-              <div className="space-y-3 text-xs sm:text-sm text-[#25231F]/85 leading-relaxed">
+              <div className="space-y-3 text-xs sm:text-sm text-[#25231F]/85 leading-relaxed max-w-3xl mx-auto">
                 <p>{safetyT.p1}</p>
-                <p className="p-3.5 rounded-xl bg-[#FFF8E7] border-l-4 border-[#C49A32] font-medium text-[#25231F]">
+                <p className="p-3.5 rounded-xl bg-[#FFF8E7] border border-[#C49A32]/60 font-medium text-[#25231F]">
                   {safetyT.p2}
                 </p>
               </div>
 
-              <div className="rounded-2xl bg-[#F8F5EF] border border-[#C49A32]/35 p-4 sm:p-5 space-y-3 shadow-inner">
-                <h3 className="text-xs font-black uppercase tracking-[0.18em] text-[#25231F] flex items-center gap-2">
+              <div className="rounded-2xl bg-[#F8F5EF] border border-[#C49A32]/35 p-4 sm:p-5 space-y-3 shadow-inner text-left">
+                <h3 className="text-xs font-black uppercase tracking-[0.18em] text-[#25231F] flex items-center justify-center gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-700" />
                   {safetyT.commitTitle}
                 </h3>
@@ -337,7 +337,7 @@ const HomePage = () => {
                     </li>
                   ))}
                 </ul>
-                <p className="text-xs font-black text-[#A65F3D] pt-1">
+                <p className="text-xs font-black text-[#A65F3D] pt-1 text-center">
                   {safetyT.closing}
                 </p>
               </div>
