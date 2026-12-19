@@ -309,5 +309,12 @@ export const CORE_SITE_ROUTES = [
     changefreq: 'monthly',
     priority: '0.55',
   },
+  {
+    path: '/tourist-safety',
+    title: 'Tourist Safety in Chittorgarh | Visit Chittorgarh',
+    description: 'Planning to visit Chittorgarh Fort? Learn about tourist safety, forced shopping awareness, transparent travel services and how to report tourism-related concerns with Visit Chittorgarh.',
+    changefreq: 'weekly',
+    priority: '0.90',
+  },
 ];
 

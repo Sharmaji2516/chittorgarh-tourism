@@ -4,6 +4,7 @@ import { useLanguage } from '../context/LanguageContext';
 import { ShieldCheck, Compass, MessageCircle, Phone, CheckCircle2, ArrowRight, Car, Map, Hotel, Utensils, Coffee, Camera, Globe, Languages, Award, Sparkles, Star, Clock, Droplets, Users, Info, ShoppingBag, HeartHandshake, BadgeCheck, ThumbsUp } from 'lucide-react';
 import SEOHead from '../components/SEOHead';
 import HowBookingWorks from '../components/HowBookingWorks';
+import TouristSafetyBadge from '../components/TouristSafetyBadge';
 import { trackWhatsAppClick, trackPhoneCallClick } from '../utils/analytics';
 import { getLocalizedPath } from '../config/languages';
 import { SERVICE_EXTRAS_TRANSLATIONS } from '../data/serviceExtrasTranslations';
@@ -1345,6 +1346,10 @@ const ServiceDetailsPage = () => {
                             <Phone className="w-4 h-4" /> Call +91 75974 51057
                         </a>
                     </div>
+                </div>
+
+                <div className="mt-8">
+                    <TouristSafetyBadge />
                 </div>
             </div>
         </div>

@@ -130,6 +130,62 @@ const MissionServicesPage = () => {
                     </div>
                 </div>
 
+                {/* PART OF THE CHITTORTECH BUSINESS GROUP */}
+                <div className="bg-white rounded-3xl p-8 sm:p-10 border border-[#C49A32]/35 shadow-sm mb-16">
+                    <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 mb-6">
+                        <div className="flex items-center gap-4">
+                            <img
+                                src="/chittortech_logo.webp"
+                                alt="ChittorTech Parent Company Official Logo"
+                                loading="lazy"
+                                className="w-14 h-14 rounded-2xl object-contain bg-[#F8F5EF] p-2 border border-[#EFE7D9] shrink-0"
+                            />
+                            <div>
+                                <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#A65F3D] block">
+                                    PART OF THE CHITTORTECH BUSINESS GROUP
+                                </span>
+                                <h2 className="text-2xl font-serif font-bold text-[#25231F]">
+                                    VISIT CHITTORGARH — A Subsidiary of ChittorTech
+                                </h2>
+                            </div>
+                        </div>
+                        <NavLink
+                            to={getLocalizedPath('/tourist-safety', lang)}
+                            className="px-4 py-2 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-900 text-xs font-bold uppercase tracking-wider hover:border-[#C49A32] transition-colors shrink-0"
+                        >
+                            Tourist Safety Initiative →
+                        </NavLink>
+                    </div>
+
+                    <div className="space-y-3 text-sm text-[#25231F]/80 leading-relaxed max-w-4xl">
+                        <p>
+                            Visit Chittorgarh is a tourism venture of <strong>ChittorTech</strong>, a business group focused on technology, innovation, business development and regional opportunities. Through Visit Chittorgarh, we aim to promote Rajasthan&apos;s heritage and responsible tourism.
+                        </p>
+                        <p>
+                            Our wider business group also includes <strong>Rajasthan Organics</strong> (A Brand from the ChittorTech Business Group), dedicated to authentic Rajasthani homemade pickles, amla products and amla murabba, moringa powder, traditional spices and regional food products. Together, our ventures represent our commitment to customer trust, quality, innovation and the promotion of Rajasthan.
+                        </p>
+                    </div>
+
+                    <div className="flex flex-wrap gap-3 mt-5">
+                        <a
+                            href="https://chittortech.in/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="px-4 py-2.5 rounded-xl bg-[#25231F] hover:bg-[#3B3731] text-white text-xs font-bold transition-colors"
+                        >
+                            Visit Parent Company: chittortech.in ↗
+                        </a>
+                        <a
+                            href="https://www.rajasthanorganics.in/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="px-4 py-2.5 rounded-xl bg-[#F8F5EF] hover:bg-[#EFE7D9] border border-[#EFE7D9] text-[#25231F] text-xs font-bold transition-colors"
+                        >
+                            Group Brand: rajasthanorganics.in ↗
+                        </a>
+                    </div>
+                </div>
+
                 {/* Services Grid */}
                 <div className="mb-16">
                     <h2 className="text-2xl sm:text-3xl font-serif font-bold text-[#25231F] mb-8 text-center">

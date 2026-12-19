@@ -23,6 +23,7 @@ const ContactPage = lazy(() => import('./pages/ContactPage'));
 const TermsPage = lazy(() => import('./pages/TermsPage'));
 const ServiceDetailsPage = lazy(() => import('./pages/ServiceDetailsPage'));
 const BlogPage = lazy(() => import('./pages/BlogPage'));
+const TouristSafetyPage = lazy(() => import('./pages/TouristSafetyPage'));
 const NotFoundPage = lazy(() => import('./pages/NotFoundPage'));
 
 // SEO Dedicated Landing Pages
@@ -217,6 +218,10 @@ const MainContent = () => {
       {
         path: 'travel-partner',
         element: <TravelPartnerPage />,
+      },
+      {
+        path: 'tourist-safety',
+        element: <TouristSafetyPage />,
       },
       { path: 'destinations-and-routes', element: <SEODirectoryPage /> },
 

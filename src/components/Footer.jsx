@@ -13,6 +13,7 @@ import { useLanguage } from '../context/LanguageContext';
 import { trackWhatsAppClick, trackPhoneCallClick } from '../utils/analytics';
 import { getLocalizedPath, SUPPORTED_LANGUAGES } from '../config/languages';
 import { cn } from '../utils/cn';
+import TouristSafetyBadge from './TouristSafetyBadge';
 
 const VERIFIED_PHONE = '+91 75974 51057';
 const VERIFIED_WA_LINK =
@@ -388,6 +389,53 @@ const Footer = () => {
           </div>
         </div>
 
+        {/* Compact Tourist Safety Badge */}
+        <div className="pt-8 pb-4">
+          <TouristSafetyBadge dark={true} />
+        </div>
+
+        {/* ChittorTech Parent Group Identity */}
+        <div className="py-5 px-5 rounded-2xl bg-white/5 border border-white/10 text-xs text-[#F8F5EF]/80 flex flex-col lg:flex-row items-center justify-between gap-4 text-center lg:text-left">
+          <div className="flex flex-col sm:flex-row items-center gap-3">
+            <img
+              src="/chittortech_logo.webp"
+              alt="ChittorTech Parent Company Logo"
+              loading="lazy"
+              className="w-9 h-9 rounded-lg object-contain bg-white/90 p-1 shrink-0"
+            />
+            <div>
+              <p className="font-semibold text-white">
+                Visit Chittorgarh — <span className="text-[#DFBA5A]">A Subsidiary of ChittorTech</span>
+              </p>
+              <p className="text-[11px] text-[#F8F5EF]/70">
+                Promoting Rajasthan&apos;s Heritage Through Responsible Tourism. ChittorTech – Parent Company (Technology | Innovation | Business Development).
+              </p>
+            </div>
+          </div>
+
+          <div className="flex flex-wrap items-center justify-center gap-3 text-[11px] shrink-0">
+            <span className="text-[#F8F5EF]/70">
+              Other Group Brand: <strong className="text-white">Rajasthan Organics</strong> (Authentic Rajasthani Food Products)
+            </span>
+            <a
+              href="https://chittortech.in/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-[#C49A32] text-white font-semibold transition-colors"
+            >
+              ChittorTech
+            </a>
+            <a
+              href="https://www.rajasthanorganics.in/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-[#C49A32] text-white font-semibold transition-colors"
+            >
+              Rajasthan Organics
+            </a>
+          </div>
+        </div>
+
         {/* Bottom Bar — Clean Visit Chittorgarh Copyright & Quick Links */}
         <div className="pt-6 sm:pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#F8F5EF]/65">
           <p className="text-center sm:text-left">
@@ -402,6 +450,13 @@ const Footer = () => {
               className="hover:text-[#C49A32] transition-colors"
             >
               About Us
+            </NavLink>
+            <span className="text-white/25">•</span>
+            <NavLink
+              to={getHref('/tourist-safety')}
+              className="hover:text-[#C49A32] transition-colors"
+            >
+              Tourist Safety
             </NavLink>
             <span className="text-white/25">•</span>
             <NavLink

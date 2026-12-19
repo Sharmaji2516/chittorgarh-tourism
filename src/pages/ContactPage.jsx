@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { Phone, MessageCircle, Mail, Clock, ShieldCheck, Send, ShieldCheck as CheckIcon } from 'lucide-react';
 import SEOHead from '../components/SEOHead';
 import WhatsAppConfirmation from '../components/WhatsAppConfirmation';
+import TouristSafetyBadge from '../components/TouristSafetyBadge';
 import { trackWhatsAppClick, trackPhoneCallClick } from '../utils/analytics';
 import { useLanguage } from '../context/LanguageContext';
 import { getLocalizedPath } from '../config/languages';
@@ -317,6 +318,35 @@ const ContactPage = () => {
                   <li key={idx}>{item}</li>
                 ))}
               </ul>
+            </div>
+
+            <div className="bg-white rounded-2xl p-5 border border-[#EFE7D9] text-xs text-[#25231F]/80 space-y-2">
+              <p className="font-bold text-[#25231F]">
+                Visit Chittorgarh — A Subsidiary of{' '}
+                <a
+                  href="https://chittortech.in/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-[#A65F3D] underline underline-offset-2"
+                >
+                  ChittorTech
+                </a>
+              </p>
+              <p>
+                Group Brand:{' '}
+                <a
+                  href="https://www.rajasthanorganics.in/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-semibold text-[#25231F] hover:text-[#A65F3D] underline underline-offset-2"
+                >
+                  Rajasthan Organics
+                </a>{' '}
+                (Authentic Rajasthani Food Products).
+              </p>
+              <div className="pt-1 flex justify-start">
+                <TouristSafetyBadge />
+              </div>
             </div>
           </div>
         </div>

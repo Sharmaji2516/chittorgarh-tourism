@@ -21,6 +21,9 @@ import {
   ChevronDown,
   CreditCard,
   Luggage,
+  Ban,
+  Scale,
+  AlertCircle,
 } from 'lucide-react';
 
 import Hero from '../components/Hero';
@@ -28,6 +31,7 @@ import SEOHead from '../components/SEOHead';
 import { useLanguage } from '../context/LanguageContext';
 import { trackWhatsAppClick, trackPhoneCallClick } from '../utils/analytics';
 import { getLocalizedPath } from '../config/languages';
+import { getSafetyHomeContent } from '../data/touristSafetyHomeContent';
 
 const VERIFIED_WA_LINK =
   'https://wa.me/917597451057?text=Namaste!%20I%20am%20inquiring%20about%20Chittorgarh%20Fort%20Tour%20and%20Taxi%20from%20VisitChittorgarh.in';
@@ -170,6 +174,7 @@ const HomePage = () => {
   const guideT = t.guide || {};
   const taxiT = t.taxi || {};
   const testimonialsT = t.testimonials || {};
+  const safetyT = getSafetyHomeContent(lang);
 
   const triggerPlanTrip = (focusedDetail = null) => {
     if (focusedDetail && focusedDetail.itemName) {
@@ -285,6 +290,130 @@ const HomePage = () => {
                 *Terms &amp; Conditions apply. Exact reward is decided by our team, but something special is assured from us to you.
               </p>
             </div>
+          </div>
+        </div>
+
+        {/* IMPORTANT TRAVELLER SAFETY NOTICE — Highlighted Royal Design */}
+        <div className="mt-7 rounded-3xl bg-white border-2 border-[#C49A32] shadow-2xl overflow-hidden">
+          {/* Highlighted Dark Heritage Top Strip */}
+          <div className="bg-gradient-to-r from-[#1C1A17] via-[#2B241D] to-[#1C1A17] px-6 py-4 sm:px-10 sm:py-5 border-b border-[#C49A32]/50 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div className="flex items-center gap-2.5">
+              <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-emerald-500/20 border border-emerald-400/50 text-emerald-300 text-[10px] sm:text-[11px] font-black uppercase tracking-[0.2em]">
+                <ShieldCheck className="w-4 h-4 text-emerald-400" /> {safetyT.badge}
+              </span>
+            </div>
+            <span className="text-[11px] sm:text-xs font-extrabold uppercase tracking-[0.18em] text-[#E5C378]">
+              {safetyT.slogan}
+            </span>
+          </div>
+
+          <div className="p-6 sm:p-8 lg:p-10 space-y-5 bg-gradient-to-br from-[#FFFDF9] via-white to-[#FFF8E7]/50">
+              <div>
+                <h2 className="text-2xl sm:text-3xl lg:text-4xl font-serif font-black text-[#25231F] leading-tight">
+                  {safetyT.headline}
+                </h2>
+                <p className="text-sm sm:text-base font-bold text-[#A65F3D] mt-2">
+                  {safetyT.subheadline}
+                </p>
+              </div>
+
+              <div className="space-y-3 text-xs sm:text-sm text-[#25231F]/85 leading-relaxed">
+                <p>{safetyT.p1}</p>
+                <p className="p-3.5 rounded-xl bg-[#FFF8E7] border-l-4 border-[#C49A32] font-medium text-[#25231F]">
+                  {safetyT.p2}
+                </p>
+              </div>
+
+              <div className="rounded-2xl bg-[#F8F5EF] border border-[#C49A32]/35 p-4 sm:p-5 space-y-3 shadow-inner">
+                <h3 className="text-xs font-black uppercase tracking-[0.18em] text-[#25231F] flex items-center gap-2">
+                  <CheckCircle2 className="w-4 h-4 text-emerald-700" />
+                  {safetyT.commitTitle}
+                </h3>
+                <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-[#25231F]/90">
+                  {safetyT.commitments.map((item, idx) => (
+                    <li key={idx} className="flex items-start gap-2 bg-white/80 px-3 py-2 rounded-lg border border-[#EFE7D9]">
+                      <CheckCircle2 className="w-3.5 h-3.5 text-emerald-700 shrink-0 mt-0.5" />
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
+                <p className="text-xs font-black text-[#A65F3D] pt-1">
+                  {safetyT.closing}
+                </p>
+              </div>
+
+              <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
+                <NavLink
+                  to={getLocalizedPath('/tourist-safety', lang)}
+                  className="px-5 py-3.5 bg-[#25231F] hover:bg-[#3B3731] text-white rounded-xl text-xs font-black uppercase tracking-wider inline-flex items-center gap-2 transition-all shadow-md"
+                >
+                  <ShieldCheck className="w-4 h-4 text-[#DFBA5A]" />
+                  {safetyT.ctaExplore}
+                </NavLink>
+                <NavLink
+                  to={`${getLocalizedPath('/tourist-safety', lang)}#report-concern`}
+                  className="px-5 py-3.5 bg-[#FFF8E7] hover:bg-[#EFE7D9] text-[#25231F] border-2 border-[#C49A32] rounded-xl text-xs font-black uppercase tracking-wider inline-flex items-center gap-2 transition-all"
+                >
+                  <AlertCircle className="w-4 h-4 text-[#A65F3D]" />
+                  {safetyT.ctaReport}
+                </NavLink>
+                <a
+                  href={VERIFIED_WA_LINK}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => trackWhatsAppClick('home_safety_notice_wa')}
+                  className="px-5 py-3.5 bg-emerald-600 hover:bg-emerald-500 text-white rounded-xl text-xs font-black uppercase tracking-wider inline-flex items-center gap-2 transition-all shadow-md"
+                >
+                  <MessageCircle className="w-4 h-4" />
+                  {safetyT.ctaSupport}
+                </a>
+              </div>
+          </div>
+        </div>
+
+        {/* YOUR SAFETY IS OUR PRIORITY — 6 Cards */}
+        <div className="mt-8 rounded-3xl bg-gradient-to-b from-[#EFE7D9]/70 to-[#F8F5EF] border border-[#C49A32]/35 p-6 sm:p-10 shadow-sm">
+          <div className="text-center max-w-2xl mx-auto mb-8">
+            <span className="text-[11px] font-bold uppercase tracking-[0.22em] text-emerald-900 bg-emerald-100/80 border border-emerald-300 px-4 py-1.5 rounded-full inline-block mb-3">
+              {safetyT.cardsBadge}
+            </span>
+            <h2 className="text-2xl sm:text-3xl font-serif font-black text-[#25231F]">
+              {safetyT.cardsTitle}
+            </h2>
+            <p className="text-xs sm:text-sm text-[#25231F]/80 mt-2">
+              {safetyT.cardsSubtitle}
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+            {safetyT.cards.map((card, idx) => {
+              const icons = [Ban, Scale, UserCheck, Landmark, MessageCircle, ShieldCheck];
+              const Icon = icons[idx] || ShieldCheck;
+              return (
+                <div
+                  key={card.title}
+                  className="bg-white rounded-2xl p-6 border border-[#EFE7D9] shadow-sm hover:border-[#C49A32] hover:shadow-md transition-all space-y-2.5"
+                >
+                  <div className="w-10 h-10 rounded-xl bg-emerald-50 border border-emerald-200 flex items-center justify-center text-emerald-700">
+                    <Icon className="w-5 h-5" />
+                  </div>
+                  <h3 className="text-xs sm:text-sm font-black uppercase tracking-wider text-[#25231F]">
+                    {card.title}
+                  </h3>
+                  <p className="text-xs text-[#25231F]/75 leading-relaxed">{card.desc}</p>
+                </div>
+              );
+            })}
+          </div>
+
+          <div className="mt-7 text-center">
+            <NavLink
+              to={getLocalizedPath('/tourist-safety', lang)}
+              className="inline-flex items-center gap-2 px-6 py-3.5 bg-[#25231F] hover:bg-[#3B3731] text-white rounded-xl text-xs font-black uppercase tracking-wider shadow-md transition-colors"
+            >
+              {safetyT.cardsCta}
+              <ArrowRight className="w-4 h-4 text-[#DFBA5A]" />
+            </NavLink>
           </div>
         </div>
       </section>

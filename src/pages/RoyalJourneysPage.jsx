@@ -3,6 +3,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { ShieldCheck, ArrowRight, Car, Hotel, Map, History, Utensils, Coffee, Camera, Compass, MessageCircle, Clock, CheckCircle2, Sparkles, Star } from 'lucide-react';
 import { NavLink } from 'react-router-dom';
 import SEOHead from '../components/SEOHead';
+import TouristSafetyBadge from '../components/TouristSafetyBadge';
 import { trackWhatsAppClick } from '../utils/analytics';
 import { useLanguage } from '../context/LanguageContext';
 import { getLocalizedPath } from '../config/languages';
@@ -360,6 +361,10 @@ const RoyalJourneysPage = () => {
                         <Compass className="w-4 h-4" />
                         {pageT.customBtn || "Plan Custom Itinerary"}
                     </button>
+                </div>
+
+                <div className="mt-8">
+                    <TouristSafetyBadge />
                 </div>
             </div>
         </div>

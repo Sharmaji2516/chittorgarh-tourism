@@ -3,6 +3,7 @@ import { NavLink } from 'react-router-dom';
 import { Search, MapPin, Globe, Landmark, Compass, Train, ArrowRight } from 'lucide-react';
 import SEOHead from '../../components/seo/SEOHead';
 import Breadcrumbs from '../../components/seo/Breadcrumbs';
+import TouristSafetyBadge from '../../components/TouristSafetyBadge';
 import { SITE_URL, buildBreadcrumbSchema } from '../../utils/seoHelpers';
 import { useLanguage } from '../../context/LanguageContext';
 import { getLocalizedPath } from '../../config/languages';
@@ -321,6 +322,10 @@ const SEODirectoryPage = () => {
               <p className="text-sm text-[#25231F]/60">No matching search topics found.</p>
             )}
           </section>
+
+          <div className="pt-2">
+            <TouristSafetyBadge />
+          </div>
         </div>
       </div>
     </div>

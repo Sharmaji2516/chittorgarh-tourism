@@ -1,4 +1,5 @@
 import React, { useState, useMemo } from 'react';
+import TouristSafetyBadge from '../components/TouristSafetyBadge';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useLocation } from 'react-router-dom';
 import {
@@ -764,6 +765,10 @@ const StaysPage = () => {
           </motion.div>
         )}
       </AnimatePresence>
+
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-4 pb-8">
+        <TouristSafetyBadge />
+      </div>
     </div>
   );
 };
