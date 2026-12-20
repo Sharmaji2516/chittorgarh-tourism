@@ -111,7 +111,6 @@ const Navbar = () => {
     { name: t.nav?.stays || 'Stays', href: '/stays' },
     { name: t.nav?.touristSafety || 'Tourist Safety', href: '/tourist-safety', hideOnCompact: true },
     { name: t.nav?.travelPartner || 'Travel Partner', href: '/travel-partner', hideOnCompact: true },
-    { name: t.nav?.rajasthanServices || 'Rajasthan Services', href: '/rajasthan-travel-services', hideOnCompact: true },
     { name: t.nav?.blog || 'Blog', href: '/blog', hideOnCompact: true },
     { name: t.nav?.about || 'About', href: '/about', hideOnCompact: true },
     { name: t.nav?.contact || 'Contact', href: '/contact', hideOnCompact: true },
