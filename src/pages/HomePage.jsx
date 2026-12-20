@@ -28,6 +28,7 @@ import {
 
 import Hero from '../components/Hero';
 import SEOHead from '../components/SEOHead';
+import QuickCallbackForm from '../components/QuickCallbackForm';
 import { useLanguage } from '../context/LanguageContext';
 import { trackWhatsAppClick, trackPhoneCallClick } from '../utils/analytics';
 import { getLocalizedPath } from '../config/languages';
@@ -1335,7 +1336,50 @@ const HomePage = () => {
         </div>
       </section>
 
-      {/* SECTION 9: B2B Travel Partner, Schools & Group Tours Banner */}
+      {/* SECTION 9: Explore Rajasthan & Pan-India Expansion */}
+      <section className="pb-12 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+        <div className="bg-white rounded-3xl border border-[#EFE7D9] shadow-sm p-6 sm:p-10 text-center space-y-5">
+          <span className="inline-block px-4 py-1.5 rounded-full bg-[#EFE7D9] text-[#A65F3D] text-[11px] font-black uppercase tracking-[0.2em]">
+            Discover Heritage • Experience Rajasthan • Explore India
+          </span>
+          <h2 className="text-2xl sm:text-3xl font-serif font-black text-[#25231F]">
+            Explore Rajasthan &amp; Pan-India Tour Packages
+          </h2>
+          <p className="text-xs sm:text-sm text-[#25231F]/75 max-w-2xl mx-auto">
+            Starting from our primary hub in Chittorgarh, explore 16 Rajasthan destinations and customized domestic holidays across Kashmir, Manali, Ladakh, Kerala, Goa, Sikkim &amp; Ujjain.
+          </p>
+          <div className="flex flex-wrap justify-center gap-3 pt-1">
+            <NavLink
+              to={getLocalizedPath('/rajasthan-tour-packages', lang)}
+              className="px-5 py-3 bg-[#25231F] hover:bg-[#3B3731] text-white rounded-xl text-xs font-black uppercase tracking-wider inline-flex items-center gap-2"
+            >
+              Explore Rajasthan Tours <ArrowRight className="w-4 h-4 text-[#DFBA5A]" />
+            </NavLink>
+            <NavLink
+              to={getLocalizedPath('/india-tour-packages', lang)}
+              className="px-5 py-3 bg-[#FFF8E7] hover:bg-[#EFE7D9] text-[#25231F] border border-[#C49A32] rounded-xl text-xs font-black uppercase tracking-wider inline-flex items-center gap-2"
+            >
+              Explore India Packages <ArrowRight className="w-4 h-4 text-[#A65F3D]" />
+            </NavLink>
+            <NavLink
+              to={getLocalizedPath('/pilgrimage-tours', lang)}
+              className="px-4 py-3 bg-[#F8F5EF] hover:bg-[#EFE7D9] text-[#25231F] border border-[#EFE7D9] rounded-xl text-xs font-bold"
+            >
+              Pilgrimage Tours
+            </NavLink>
+            <NavLink
+              to={getLocalizedPath('/family-honeymoon-tours', lang)}
+              className="px-4 py-3 bg-[#F8F5EF] hover:bg-[#EFE7D9] text-[#25231F] border border-[#EFE7D9] rounded-xl text-xs font-bold"
+            >
+              Family &amp; Honeymoon
+            </NavLink>
+          </div>
+        </div>
+
+        <QuickCallbackForm sourcePage="/" />
+      </section>
+
+      {/* SECTION 10: B2B Travel Partner, Schools & Group Tours Banner */}
       <section className="pb-14 sm:pb-20 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="bg-white rounded-3xl border border-[#EFE7D9] shadow-heritage p-6 sm:p-10 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
           <div className="max-w-2xl">

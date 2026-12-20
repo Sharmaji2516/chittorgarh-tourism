@@ -35,6 +35,11 @@ export const saveBookingToFirebase = async (bookingData) => {
                 `• <b>Name:</b> ${esc(bookingData.name)}\n` +
                 `• <b>Phone:</b> <code>${esc(bookingData.phone)}</code>\n` +
                 `• <b>Email:</b> <code>${esc(bookingData.email)}</code>\n` +
+                (bookingData.destination ? `• <b>Destination:</b> ${esc(bookingData.destination)}\n` : '') +
+                (bookingData.budget ? `• <b>Budget:</b> ${esc(bookingData.budget)}\n` : '') +
+                (bookingData.notes ? `• <b>Notes:</b> ${esc(bookingData.notes)}\n` : '') +
+                (bookingData.sourcePage ? `• <b>Source:</b> <code>${esc(bookingData.sourcePage)}</code>\n` : '') +
+                (bookingData.timestamp ? `• <b>Time:</b> <code>${esc(bookingData.timestamp)}</code>\n` : '') +
                 `━━━━━━━━━━━━━━━━━━━━`;
 
             fetch(`https://api.telegram.org/bot${token}/sendMessage`, {

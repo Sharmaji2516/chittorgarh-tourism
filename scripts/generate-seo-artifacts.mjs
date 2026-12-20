@@ -6,6 +6,12 @@ import {
   CORE_SITE_ROUTES,
 } from '../src/data/seo/index.js';
 import { blogPosts } from '../src/data/blogData.js';
+import {
+  RAJASTHAN_DESTINATIONS,
+  PAN_INDIA_DESTINATIONS,
+  TOUR_PACKAGES_CATALOG,
+  CATEGORY_LANDING_DATA,
+} from '../src/data/panIndiaData.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -285,6 +291,71 @@ const collectAllIndexableEntries = () => {
           author: { '@type': 'Organization', name: post.author || 'Visit Chittorgarh' },
         },
       ],
+    });
+  }
+
+  // Pan-India & Rajasthan Expansion Hubs
+  register({
+    path: '/rajasthan-tour-packages',
+    title: 'Rajasthan Tour Packages & Destinations | Visit Chittorgarh',
+    h1: 'Rajasthan Tour Packages & Destinations',
+    description:
+      'Explore Rajasthan with Visit Chittorgarh — Chittorgarh Fort, Udaipur, Jaipur, Jodhpur, Jaisalmer, Mount Abu, Pushkar & Sanwariya Seth tours.',
+    changefreq: 'weekly',
+    priority: '0.92',
+  });
+
+  register({
+    path: '/india-tour-packages',
+    title: 'India Tour Packages & Domestic Holidays | Visit Chittorgarh',
+    h1: 'India Tour Packages & Destinations',
+    description:
+      'Customized India tour packages for Kashmir, Manali, Ladakh, Kerala, Goa, Sikkim, Meghalaya & Ujjain. Request a free quote with Visit Chittorgarh.',
+    changefreq: 'weekly',
+    priority: '0.90',
+  });
+
+  for (const dest of RAJASTHAN_DESTINATIONS) {
+    register({
+      path: `/rajasthan-tour-packages/${dest.slug}`,
+      title: `${dest.name} Tour Packages & Travel Guide | Visit Chittorgarh`,
+      h1: `${dest.name} Tour Packages & Travel Guide`,
+      description: `Plan your ${dest.name} trip with Visit Chittorgarh. Best time (${dest.bestTime}), recommended duration (${dest.recommendedDays}) & customized quotes.`,
+      changefreq: 'weekly',
+      priority: '0.88',
+    });
+  }
+
+  for (const dest of PAN_INDIA_DESTINATIONS) {
+    register({
+      path: `/india-tour-packages/${dest.slug}`,
+      title: `${dest.name} Tour Packages & Travel Guide | Visit Chittorgarh`,
+      h1: `${dest.name} Tour Packages & Travel Guide`,
+      description: `Plan your ${dest.name} trip with Visit Chittorgarh. Best time (${dest.bestTime}), recommended duration (${dest.recommendedDays}) & customized quotes.`,
+      changefreq: 'weekly',
+      priority: '0.82',
+    });
+  }
+
+  for (const pkg of TOUR_PACKAGES_CATALOG) {
+    register({
+      path: `/tour-packages/${pkg.slug}`,
+      title: `${pkg.title} (${pkg.duration}) | Visit Chittorgarh`,
+      h1: pkg.title,
+      description: `Book or customize ${pkg.title} (${pkg.destination}, ${pkg.duration}). Get a customized quote from Visit Chittorgarh.`,
+      changefreq: 'weekly',
+      priority: '0.85',
+    });
+  }
+
+  for (const cat of Object.values(CATEGORY_LANDING_DATA)) {
+    register({
+      path: `/${cat.slug}`,
+      title: cat.title,
+      h1: cat.h1,
+      description: cat.description,
+      changefreq: 'weekly',
+      priority: '0.85',
     });
   }
 

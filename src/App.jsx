@@ -24,6 +24,11 @@ const TermsPage = lazy(() => import('./pages/TermsPage'));
 const ServiceDetailsPage = lazy(() => import('./pages/ServiceDetailsPage'));
 const BlogPage = lazy(() => import('./pages/BlogPage'));
 const TouristSafetyPage = lazy(() => import('./pages/TouristSafetyPage'));
+const RajasthanTourPackagesPage = lazy(() => import('./pages/panindia/RajasthanTourPackagesPage'));
+const IndiaTourPackagesPage = lazy(() => import('./pages/panindia/IndiaTourPackagesPage'));
+const IndiaDestinationPage = lazy(() => import('./pages/panindia/IndiaDestinationPage'));
+const TourPackageDetailPage = lazy(() => import('./pages/panindia/TourPackageDetailPage'));
+const CategoryToursPage = lazy(() => import('./pages/panindia/CategoryToursPage'));
 const NotFoundPage = lazy(() => import('./pages/NotFoundPage'));
 
 // SEO Dedicated Landing Pages
@@ -222,6 +227,38 @@ const MainContent = () => {
       {
         path: 'tourist-safety',
         element: <TouristSafetyPage />,
+      },
+      {
+        path: 'rajasthan-tour-packages',
+        element: <RajasthanTourPackagesPage />,
+      },
+      {
+        path: 'rajasthan-tour-packages/:destinationSlug',
+        element: <IndiaDestinationPage />,
+      },
+      {
+        path: 'india-tour-packages',
+        element: <IndiaTourPackagesPage />,
+      },
+      {
+        path: 'india-tour-packages/:destinationSlug',
+        element: <IndiaDestinationPage />,
+      },
+      {
+        path: 'tour-packages/:packageSlug',
+        element: <TourPackageDetailPage />,
+      },
+      {
+        path: 'pilgrimage-tours',
+        element: <CategoryToursPage />,
+      },
+      {
+        path: 'family-honeymoon-tours',
+        element: <CategoryToursPage />,
+      },
+      {
+        path: 'group-corporate-tours',
+        element: <CategoryToursPage />,
       },
       { path: 'destinations-and-routes', element: <SEODirectoryPage /> },
 
