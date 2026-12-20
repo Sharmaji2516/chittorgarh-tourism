@@ -1503,5 +1503,109 @@ With a verified local historian (starting at just ₹499), you uncover hidden in
     ],
     relatedPackage: "Chittorgarh Fort Guided Heritage Tour",
     relatedPackageLink: "/service/guide"
+  },
+  {
+    id: "udaipur-chittorgarh-combo-guide",
+    title: "Best Places to Visit in Udaipur & Chittorgarh Combo Guide",
+    category: "Travel Itineraries",
+    summary: "Plan a seamless Udaipur and Chittorgarh Fort sightseeing combo: City Palace, Lake Pichola, Vijay Stambh, Padmini Palace, and private AC cab transfers.",
+    content: `**Udaipur sightseeing places** pair naturally with Chittorgarh Fort—just ~115 km (2 hours) apart via NH-27. Explore City Palace, Lake Pichola, Jagdish Temple, and Saheliyon Ki Bari in Udaipur, then continue to India's largest citadel in Chittorgarh.
+
+### Recommended Combo Highlights
+- **Udaipur:** City Palace, Lake Pichola sunset boat ride, Sajjangarh Monsoon Palace.
+- **Chittorgarh:** Vijay Stambh, Kirti Stambh, Padmini Palace, Meera Temple, and Sanwariya Seth Temple.
+
+### Internal Booking & Planning Links
+- [Explore Udaipur Tour Packages](/rajasthan-tour-packages/udaipur)
+- [Book Udaipur to Chittorgarh Private AC Taxi](/udaipur-to-chittorgarh-taxi)
+- [Plan Chittorgarh 1-Day Fort Tour](/chittorgarh-1-day-tour)`,
+    author: "Rajasthan Route Desk",
+    date: "December 20, 2026",
+    readTime: "4 min read",
+    image: "/home-banner/fort-2.jpg",
+    tags: ["Udaipur sightseeing places", "Udaipur Chittorgarh Tour", "Rajasthan"],
+    relatedPackage: "Chittorgarh & Udaipur Tour",
+    relatedPackageLink: "/tour-packages/chittorgarh-udaipur-tour"
+  },
+  {
+    id: "jaipur-sightseeing-guide",
+    title: "Jaipur Sightseeing Guide: Forts, Palaces & Private Cabs",
+    category: "Rajasthan Tourism",
+    summary: "Explore Jaipur's top landmarks—Amber Fort, Hawa Mahal, City Palace, and Jantar Mantar—with customized Rajasthan tour itineraries.",
+    content: `**Jaipur tour packages** offer an unforgettable blend of Rajputana architecture and vibrant bazaars. From Amber Fort's hilltop courtyards to Hawa Mahal and Jantar Mantar, the Pink City anchors every classic Rajasthan circuit.
+
+### Top Places to Visit in Jaipur
+- Amber Fort & Nahargarh Fort
+- Hawa Mahal & City Palace
+- Jantar Mantar & Johari Bazaar
+
+### Internal Booking & Planning Links
+- [Explore Jaipur Tour Packages](/rajasthan-tour-packages/jaipur)
+- [Jaipur to Chittorgarh Taxi Service](/jaipur-to-chittorgarh-taxi)
+- [Complete Rajasthan Tour Package](/tour-packages/complete-rajasthan-tour)`,
+    author: "Rajasthan Route Desk",
+    date: "December 20, 2026",
+    readTime: "4 min read",
+    image: "/assets/images/fort_generated.webp",
+    tags: ["Jaipur tour packages", "Jaipur Sightseeing", "Pink City"],
+    relatedPackage: "Jaipur Udaipur Jodhpur Tour",
+    relatedPackageLink: "/tour-packages/jaipur-udaipur-jodhpur-tour"
+  },
+  {
+    id: "jaisalmer-desert-safari-guide",
+    title: "Jaisalmer Desert Safari & Golden Fort Travel Guide",
+    category: "Rajasthan Tourism",
+    summary: "Plan your Jaisalmer trip: Sonar Qila (Golden Fort), Patwon Ki Haveli, Gadisar Lake, and Sam Sand Dunes desert camp experiences.",
+    content: `**Jaisalmer tour packages** bring you to the heart of the Thar Desert. Walk through the living sandstone lanes of Jaisalmer Fort (Sonar Qila), admire Patwon Ki Haveli, and enjoy sunset views at Sam Sand Dunes.
+
+### Internal Booking & Planning Links
+- [Explore Jaisalmer Tour Packages](/rajasthan-tour-packages/jaisalmer)
+- [View Jaisalmer Desert Tour Itinerary](/tour-packages/jaisalmer-desert-tour)
+- [Explore All Rajasthan Destinations](/rajasthan-tour-packages)`,
+    author: "Rajasthan Route Desk",
+    date: "December 20, 2026",
+    readTime: "4 min read",
+    image: "/home-banner/fort-1.jpg",
+    tags: ["Jaisalmer tour packages", "Sam Sand Dunes", "Thar Desert"],
+    relatedPackage: "Jaisalmer Desert Tour",
+    relatedPackageLink: "/tour-packages/jaisalmer-desert-tour"
+  },
+  {
+    id: "kashmir-family-holiday-guide",
+    title: "Kashmir Family & Honeymoon Planning Guide",
+    category: "Travel Itineraries",
+    summary: "Discover Srinagar Dal Lake houseboats, Gulmarg Gondola, and Pahalgam valleys with customized Kashmir family and honeymoon quotes.",
+    content: `A **Kashmir family holiday package** covers Srinagar's Dal Lake Shikara rides, Mughal Gardens, Gulmarg's alpine meadows, and Pahalgam's scenic Lidder Valley—arranged through Visit Chittorgarh's verified partner network.
+
+### Internal Booking & Planning Links
+- [Explore Kashmir Destination Guide](/india-tour-packages/kashmir)
+- [View Kashmir Family Tour Itinerary](/tour-packages/kashmir-family-tour)
+- [View Kashmir Honeymoon Tour](/tour-packages/kashmir-honeymoon-tour)`,
+    author: "Pan-India Travel Desk",
+    date: "December 20, 2026",
+    readTime: "4 min read",
+    image: "/assets/images/nature_generated.webp",
+    tags: ["Kashmir family holiday package", "Srinagar", "Gulmarg"],
+    relatedPackage: "Kashmir Family Tour",
+    relatedPackageLink: "/tour-packages/kashmir-family-tour"
+  },
+  {
+    id: "kerala-honeymoon-itinerary",
+    title: "Kerala Backwaters & Munnar Itinerary Guide",
+    category: "Travel Itineraries",
+    summary: "Plan a relaxing Kerala holiday across Munnar tea hills, Thekkady spice gardens, and Alleppey backwater houseboats.",
+    content: `A **Kerala tour package** blends misty Western Ghats tea estates in Munnar with tranquil backwater houseboat cruises in Alleppey and heritage walks in Fort Kochi.
+
+### Internal Booking & Planning Links
+- [Explore Kerala Destination Guide](/india-tour-packages/kerala)
+- [View Kerala Family Holiday](/tour-packages/kerala-family-holiday)
+- [View Kerala Honeymoon Package](/tour-packages/kerala-honeymoon-package)`,
+    author: "Pan-India Travel Desk",
+    date: "December 20, 2026",
+    readTime: "4 min read",
+    image: "/assets/images/nature_generated.webp",
+    tags: ["Kerala tour package", "Munnar", "Alleppey"],
+    relatedPackage: "Kerala Honeymoon Package",
+    relatedPackageLink: "/tour-packages/kerala-honeymoon-package"
   }
 ];
