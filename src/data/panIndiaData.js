@@ -252,15 +252,46 @@ export const RAJASTHAN_DESTINATIONS = [
     nearby: ['Chittorgarh Fort', 'Menal'],
     existingPageLink: '/bassi-wildlife-sanctuary',
   },
+  {
+    slug: 'ranthambore',
+    name: 'Ranthambore',
+    region: 'Rajasthan',
+    serviceType: 'Verified Partner-Based Services',
+    tagline: 'Ranthambore National Park, Tiger Safari & Historic Ranthambore Fort',
+    bestTime: 'October to June (Park closed Jul–Sep)',
+    recommendedDays: '2 – 3 Days',
+    image: '/assets/images/nature_generated.webp',
+    overview:
+      'One of India’s premier wildlife reserves in Sawai Madhopur, Ranthambore combines Bengal tiger safari zones with the UNESCO-listed Ranthambore Fort and Padam Talao.',
+    attractions: ['Ranthambore National Park Safari Zones', 'Ranthambore Fort', 'Trinetra Ganesh Temple', 'Padam Talao'],
+    transport: 'Private AC cabs from Jaipur, Kota, and Chittorgarh; Sawai Madhopur Railway Station transfers.',
+    nearby: ['Jaipur (160 km)', 'Kota (110 km)', 'Bundi'],
+  },
+  {
+    slug: 'kumbhalgarh',
+    name: 'Kumbhalgarh',
+    region: 'Rajasthan',
+    serviceType: 'Directly Managed & Partner Network',
+    tagline: 'UNESCO Hill Fort with the Second-Longest Wall in the World',
+    bestTime: 'October to March',
+    recommendedDays: '1 – 2 Days',
+    image: '/home-banner/fort-1.jpg',
+    overview:
+      'Built by Maharana Kumbha in the 15th century, Kumbhalgarh Fort is famous for its 36-km perimeter wall, Badal Mahal, and nearby Kumbhalgarh Wildlife Sanctuary.',
+    attractions: ['Kumbhalgarh Fort (36-km Wall)', 'Badal Mahal', 'Neelkanth Mahadev Temple', 'Kumbhalgarh Wildlife Sanctuary'],
+    transport: 'Private AC cab day trips and round-trip transfers from Chittorgarh, Udaipur, and Ranakpur.',
+    nearby: ['Ranakpur (35 km)', 'Udaipur (85 km)', 'Nathdwara', 'Chittorgarh'],
+    existingPageLink: '/kumbhalgarh-to-chittorgarh',
+  },
 ];
 
 export const PAN_INDIA_DESTINATIONS = [
   // North India
-  { slug: 'kashmir', name: 'Kashmir', zone: 'North India', bestTime: 'March to October (Snow: Dec–Feb)', recommendedDays: '5 – 6 Days', overview: 'Paradise on Earth featuring Dal Lake houseboats, Mughal gardens, Gulmarg meadows, and Pahalgam valleys.' },
+  { slug: 'kashmir', name: 'Kashmir', zone: 'North India', bestTime: 'March to October (Snow: Dec–Feb)', recommendedDays: '5 – 6 Days', overview: 'Paradise on Earth featuring Dal Lake houseboats, Mughal gardens, Gulmarg meadows, and Pahalgam valleys.', attractions: ['Dal Lake Shikara Ride', 'Mughal Gardens (Shalimar & Nishat)', 'Gulmarg Gondola', 'Pahalgam Betaab Valley'], transport: 'Verified partner-based airport pickups from Srinagar and private Innova/Sedan sightseeing.' },
   { slug: 'srinagar', name: 'Srinagar', zone: 'North India', bestTime: 'April to October', recommendedDays: '2 – 3 Days', overview: 'Summer capital of Jammu & Kashmir known for Shikara rides on Dal Lake, Shalimar Bagh, and heritage markets.' },
   { slug: 'gulmarg', name: 'Gulmarg', zone: 'North India', bestTime: 'December to June', recommendedDays: '1 – 2 Days', overview: 'Premier Himalayan meadow and Gondola cable-car destination famous for winter snow and summer golf.' },
   { slug: 'pahalgam', name: 'Pahalgam', zone: 'North India', bestTime: 'April to October', recommendedDays: '2 Days', overview: 'Scenic Lidder Valley base for Betaab Valley, Aru Valley, and pine-forested river walks.' },
-  { slug: 'manali', name: 'Manali', zone: 'North India', bestTime: 'October to June', recommendedDays: '3 – 4 Days', overview: 'Himachal’s beloved mountain town offering Solang Valley, Atal Tunnel, Hadimba Temple, and Old Manali cafes.' },
+  { slug: 'manali', name: 'Manali', zone: 'North India', bestTime: 'October to June', recommendedDays: '3 – 4 Days', overview: 'Himachal’s beloved mountain town offering Solang Valley, Atal Tunnel, Hadimba Temple, and Old Manali cafes.', attractions: ['Solang Valley', 'Atal Tunnel & Sissu', 'Hadimba Devi Temple', 'Old Manali & Mall Road'], transport: 'Verified partner-based cabs from Chandigarh/Delhi and local Himachal sightseeing vehicles.' },
   { slug: 'shimla', name: 'Shimla', zone: 'North India', bestTime: 'March to June & Dec–Feb', recommendedDays: '2 – 3 Days', overview: 'Classic hill station featuring Mall Road, Kufri, Jakhoo Temple, and colonial heritage architecture.' },
   { slug: 'dharamshala', name: 'Dharamshala', zone: 'North India', bestTime: 'March to June & Sep–Nov', recommendedDays: '2 – 3 Days', overview: 'Serene Dhauladhar mountain town and McLeod Ganj Tibetan cultural hub.' },
   { slug: 'ladakh', name: 'Leh Ladakh', zone: 'North India', bestTime: 'May to September', recommendedDays: '6 – 7 Days', overview: 'High-altitude Himalayan wonderland of Pangong Lake, Nubra Valley, Khardung La, and ancient monasteries.' },
@@ -269,7 +300,7 @@ export const PAN_INDIA_DESTINATIONS = [
   { slug: 'mussoorie', name: 'Mussoorie', zone: 'North India', bestTime: 'March to June & Sep–Nov', recommendedDays: '2 – 3 Days', overview: 'Queen of the Hills in Uttarakhand featuring Kempty Falls, Gun Hill, and Camel’s Back Road.' },
 
   // South India
-  { slug: 'kerala', name: 'Kerala', zone: 'South India', bestTime: 'September to March', recommendedDays: '5 – 6 Days', overview: 'God’s Own Country combining Munnar tea hills, Thekkady wildlife, and Alleppey backwater houseboats.' },
+  { slug: 'kerala', name: 'Kerala', zone: 'South India', bestTime: 'September to March', recommendedDays: '5 – 6 Days', overview: 'God’s Own Country combining Munnar tea hills, Thekkady wildlife, and Alleppey backwater houseboats.', attractions: ['Munnar Tea Plantations', 'Alleppey Backwaters', 'Thekkady Periyar', 'Fort Kochi'], transport: 'Verified partner-based AC cabs from Kochi/Trivandrum airports and houseboat transfers.' },
   { slug: 'munnar', name: 'Munnar', zone: 'South India', bestTime: 'September to May', recommendedDays: '2 – 3 Days', overview: 'Lush Western Ghats hill station blanketed in emerald tea plantations and misty viewpoints.' },
   { slug: 'alleppey', name: 'Alleppey', zone: 'South India', bestTime: 'November to February', recommendedDays: '1 – 2 Days', overview: 'Backwater capital of Kerala famous for tranquil houseboat cruises and palm-lined canals.' },
   { slug: 'kochi', name: 'Kochi', zone: 'South India', bestTime: 'October to March', recommendedDays: '1 – 2 Days', overview: 'Historic spice-port city featuring Fort Kochi, Chinese fishing nets, and vibrant heritage streets.' },
@@ -279,7 +310,7 @@ export const PAN_INDIA_DESTINATIONS = [
   { slug: 'kodaikanal', name: 'Kodaikanal', zone: 'South India', bestTime: 'April to June & Sep–Oct', recommendedDays: '2 – 3 Days', overview: 'Princess of Hill Stations offering Kodai Lake, Coaker’s Walk, and pine forest trails.' },
 
   // West India
-  { slug: 'goa', name: 'Goa', zone: 'West India', bestTime: 'November to February', recommendedDays: '3 – 4 Days', overview: 'India’s favourite coastal getaway blending golden beaches, Portuguese heritage churches, and vibrant seafood.' },
+  { slug: 'goa', name: 'Goa', zone: 'West India', bestTime: 'November to February', recommendedDays: '3 – 4 Days', overview: 'India’s favourite coastal getaway blending golden beaches, Portuguese heritage churches, and vibrant seafood.', attractions: ['Baga & Calangute Beaches', 'Fort Aguada', 'Basilica of Bom Jesus (Old Goa)', 'Palolem & Colva Beaches'], transport: 'Verified partner-based airport/station transfers and private sightseeing cabs.' },
   { slug: 'mumbai', name: 'Mumbai', zone: 'West India', bestTime: 'November to February', recommendedDays: '2 – 3 Days', overview: 'India’s financial & entertainment capital featuring Gateway of India, Marine Drive, and Elephanta Caves.' },
   { slug: 'lonavala', name: 'Lonavala', zone: 'West India', bestTime: 'July to February', recommendedDays: '1 – 2 Days', overview: 'Sahyadri hill retreat between Mumbai and Pune known for misty valleys, waterfalls, and forts.' },
   { slug: 'mahabaleshwar', name: 'Mahabaleshwar', zone: 'West India', bestTime: 'October to June', recommendedDays: '2 – 3 Days', overview: 'Scenic Western Ghats plateau famous for strawberry farms, Venna Lake, and panoramic valley points.' },

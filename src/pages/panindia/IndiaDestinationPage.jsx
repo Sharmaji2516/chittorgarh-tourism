@@ -116,6 +116,29 @@ const IndiaDestinationPage = () => {
           </section>
         )}
 
+        {(dest.transport || dest.nearby) && (
+          <section className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            {dest.transport && (
+              <div className="bg-white rounded-3xl p-6 border border-[#EFE7D9] space-y-2">
+                <h2 className="text-lg font-serif font-bold text-[#25231F] flex items-center gap-2">
+                  <Car className="w-5 h-5 text-[#A65F3D]" /> Transport &amp; Connectivity
+                </h2>
+                <p className="text-xs sm:text-sm text-[#25231F]/80 leading-relaxed">{dest.transport}</p>
+              </div>
+            )}
+            {dest.nearby && (
+              <div className="bg-white rounded-3xl p-6 border border-[#EFE7D9] space-y-2">
+                <h2 className="text-lg font-serif font-bold text-[#25231F] flex items-center gap-2">
+                  <MapPin className="w-5 h-5 text-[#A65F3D]" /> Nearby Destinations
+                </h2>
+                <p className="text-xs sm:text-sm text-[#25231F]/80 leading-relaxed">
+                  {dest.nearby.join(' • ')}
+                </p>
+              </div>
+            )}
+          </section>
+        )}
+
         {dest.existingPageLink && (
           <div className="text-center">
             <NavLink

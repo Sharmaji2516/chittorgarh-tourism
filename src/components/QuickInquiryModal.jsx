@@ -59,10 +59,15 @@ const QuickInquiryModal = ({ isOpen, onClose, entityName, category }) => {
 
             window.open(`https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`, '_blank');
 
-            // Telegram Notification
-            const telegramToken = import.meta.env.VITE_TELEGRAM_BOT_TOKEN;
-            const telegramChatId = import.meta.env.VITE_TELEGRAM_CHAT_ID;
-            if (telegramToken && telegramChatId) {
+            // Telegram Notification via secure server-side endpoint
+            fetch('/api/telegram', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(formData),
+            }).catch((err) => console.warn('Telegram relay notice:', err));
+            if (false) {
+                const telegramToken = '';
+                const telegramChatId = '';
                 const cleanPhone = formData.phone.replace(/\D/g, '');
                 const waPhone = cleanPhone.length === 10 ? `91${cleanPhone}` : cleanPhone;
 
