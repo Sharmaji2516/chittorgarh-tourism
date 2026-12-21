@@ -3,6 +3,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { X, Calendar, User, Phone, CheckCircle2, ArrowRight, Loader2, Star, ShieldCheck, MapPin, Car, Hotel, Mail, UtensilsCrossed, Clock } from 'lucide-react';
 import { useBooking } from '../context/BookingContext';
 import { saveBookingToFirebase } from '../lib/firebase';
+import { trackLeadConversion } from '../utils/analytics';
 import { content } from '../data/content';
 
 const BookingModal = ({ isOpen, onClose, pillarTitle }) => {
@@ -69,11 +70,23 @@ const BookingModal = ({ isOpen, onClose, pillarTitle }) => {
             window.open(`https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`, '_blank');
 
             // Telegram Notification via secure server-side endpoint
-            fetch('/api/telegram', {
-                method: 'POST',
-                headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify(bookingData),
-            }).catch((err) => console.warn('Telegram relay notice:', err));
+            try {
+                const tgRes = await fetch('/api/telegram', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(bookingData),
+                });
+                const tgData = await tgRes.json().catch(() => null);
+                if (tgRes.ok && tgData?.ok === true) {
+                    trackLeadConversion('booking_modal', {
+                        phone: bookingData.phone,
+                        serviceName: pillarTitle || 'Custom',
+                        timestamp: new Date().toISOString(),
+                    });
+                }
+            } catch (err) {
+                console.warn('Telegram relay notice:', err);
+            }
             if (false) {
                 const telegramToken = '';
                 const telegramChatId = '';

@@ -1,7 +1,6 @@
 import React, { useState } from 'react';
 import { MessageCircle, PhoneCall, CheckCircle2, ShieldCheck } from 'lucide-react';
-import { saveBookingToFirebase } from '../lib/firebase';
-import { trackWhatsAppClick } from '../utils/analytics';
+import { trackWhatsAppClick, trackLeadConversion } from '../utils/analytics';
 import { INDIAN_STATES_AND_CITIES } from '../data/indianStatesCities';
 
 const STATE_DESTINATIONS_MAP = INDIAN_STATES_AND_CITIES;
@@ -108,7 +107,7 @@ const QuickCallbackForm = ({
       msgLines.join('\n\n')
     )}`;
 
-    await saveBookingToFirebase({
+    const leadPayload = {
       name: form.name.trim(),
       phone: form.phone.trim(),
       pillarTitle: defaultPackage || `Pan-India Quote: ${form.destination.trim()}`,
@@ -119,7 +118,25 @@ const QuickCallbackForm = ({
       notes: form.requirements.trim(),
       sourcePage,
       timestamp,
-    });
+    };
+
+    try {
+      const tgRes = await fetch('/api/telegram', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(leadPayload),
+      });
+      const tgData = await tgRes.json().catch(() => null);
+      if (tgRes.ok && tgData?.ok === true) {
+        trackLeadConversion('quick_callback_form', {
+          phone: leadPayload.phone,
+          serviceName: leadPayload.pillarTitle,
+          timestamp,
+        });
+      }
+    } catch (err) {
+      console.warn('Telegram relay notice (non-fatal):', err);
+    }
 
     trackWhatsAppClick('pan_india_quote_form');
     setSubmittedUrl(waUrl);

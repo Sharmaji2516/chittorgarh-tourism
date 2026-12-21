@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { X, Calendar, User, Phone, CheckCircle2, Loader2, Star, ShieldCheck, Mail } from 'lucide-react';
 import { saveBookingToFirebase } from '../lib/firebase';
+import { trackLeadConversion } from '../utils/analytics';
 import WhatsAppConfirmation from './WhatsAppConfirmation';
 
 const QuickInquiryModal = ({ isOpen, onClose, entityName, category }) => {
@@ -60,11 +61,23 @@ const QuickInquiryModal = ({ isOpen, onClose, entityName, category }) => {
             window.open(`https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`, '_blank');
 
             // Telegram Notification via secure server-side endpoint
-            fetch('/api/telegram', {
-                method: 'POST',
-                headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify(formData),
-            }).catch((err) => console.warn('Telegram relay notice:', err));
+            try {
+                const tgRes = await fetch('/api/telegram', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(formData),
+                });
+                const tgData = await tgRes.json().catch(() => null);
+                if (tgRes.ok && tgData?.ok === true) {
+                    trackLeadConversion('quick_inquiry_modal', {
+                        phone: formData.phone,
+                        serviceName: entityName || category || 'Quick Inquiry',
+                        timestamp: new Date().toISOString(),
+                    });
+                }
+            } catch (err) {
+                console.warn('Telegram relay notice:', err);
+            }
             if (false) {
                 const telegramToken = '';
                 const telegramChatId = '';
