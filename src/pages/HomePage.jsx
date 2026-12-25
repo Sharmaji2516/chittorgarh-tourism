@@ -30,6 +30,7 @@ import Hero from '../components/Hero';
 import SEOHead from '../components/SEOHead';
 import QuickCallbackForm from '../components/QuickCallbackForm';
 import { useLanguage } from '../context/LanguageContext';
+import { WHY_CHOOSE_I18N } from '../data/whyChooseTranslations';
 import { trackWhatsAppClick, trackPhoneCallClick } from '../utils/analytics';
 import { getLocalizedPath } from '../config/languages';
 import { getSafetyHomeContent } from '../data/touristSafetyHomeContent';
@@ -245,54 +246,63 @@ const HomePage = () => {
           </div>
         </div>
 
-        {/* Advance Booking & Full Package Privilege Banner */}
-        <div className="mt-5 rounded-3xl bg-gradient-to-br from-[#FFF8E7] via-[#FDF0D5] to-[#FFFDF8] border-2 border-[#C49A32] p-6 sm:p-8 shadow-xl text-center relative overflow-hidden">
-          <div className="max-w-3xl mx-auto space-y-5 relative z-10">
-            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#25231F] text-[#E5C378] text-[10px] font-black uppercase tracking-[0.2em] shadow-sm">
-              <Sparkles className="w-3.5 h-3.5" /> Exclusive Guest Privilege • From Us to You
-            </div>
-
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              <div className="bg-white/95 rounded-2xl p-5 border border-[#C49A32]/40 shadow-sm flex flex-col items-center text-center">
-                <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#E5C378] to-[#C49A32] text-[#1C1A17] flex items-center justify-center font-black text-sm mb-2.5 shadow-sm">
-                  5%
-                </div>
-                <span className="text-[10px] font-black uppercase tracking-widest text-[#A65F3D] mb-1">
-                  Book Before Arrival
+        {/* Why Choose Visit Chittorgarh */}
+        {(() => {
+          const whyT = WHY_CHOOSE_I18N[lang] || WHY_CHOOSE_I18N.en;
+          return (
+            <div className="mt-6 rounded-3xl bg-white border-2 border-[#C49A32]/50 shadow-xl overflow-hidden" dir={lang === 'ar' || lang === 'he' ? 'rtl' : 'ltr'}>
+              <div className="bg-gradient-to-r from-[#1C1A17] via-[#2B241D] to-[#1C1A17] px-6 py-6 sm:px-10 text-center border-b border-[#C49A32]/40">
+                <span className="inline-block text-[10px] font-black uppercase tracking-[0.25em] text-[#E5C378] bg-white/10 border border-[#C49A32]/40 px-4 py-1 rounded-full mb-3">
+                  {whyT.badge}
                 </span>
-                <p className="text-xs sm:text-sm font-bold text-[#25231F] leading-snug">
-                  Book any service before reaching &amp; get{' '}
-                  <span className="text-[#A65F3D]">up to 5% off</span>.
+                <h2 className="text-2xl sm:text-3xl font-serif font-black text-white">
+                  {whyT.heading}
+                </h2>
+                <p className="text-xs sm:text-sm text-white/80 max-w-3xl mx-auto mt-3 leading-relaxed">
+                  {whyT.intro}
                 </p>
               </div>
 
-              <div className="bg-white/95 rounded-2xl p-5 border border-[#C49A32]/40 shadow-sm flex flex-col items-center text-center">
-                <div className="w-10 h-10 rounded-xl bg-[#25231F] text-[#E5C378] flex items-center justify-center mb-2.5 shadow-sm">
-                  <Award className="w-5 h-5" />
+              <div className="p-6 sm:p-8 lg:p-10 space-y-6">
+                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                  {whyT.points.map((item) => (
+                    <div key={item.num} className="rounded-2xl bg-[#FCFAF6] border border-[#EFE7D9] p-5 hover:border-[#C49A32]/60 transition-colors">
+                      <div className="flex items-center gap-2.5 mb-2">
+                        <span className="w-7 h-7 rounded-lg bg-[#25231F] text-[#E5C378] text-xs font-black flex items-center justify-center shrink-0">
+                          {item.num}
+                        </span>
+                        <h3 className="text-sm font-serif font-black text-[#25231F] leading-snug">
+                          {item.title}
+                        </h3>
+                      </div>
+                      <p className="text-xs text-[#25231F]/80 leading-relaxed">
+                        {item.text}
+                      </p>
+                    </div>
+                  ))}
                 </div>
-                <span className="text-[10px] font-black uppercase tracking-widest text-[#A65F3D] mb-1">
-                  Full Package Gift
-                </span>
-                <p className="text-xs sm:text-sm font-bold text-[#25231F] leading-snug">
-                  Book a full trip with us &amp; get{' '}
-                  <span className="text-[#A65F3D]">up to 5% off or a free meal</span>.
-                </p>
+
+                <div className="rounded-2xl bg-gradient-to-br from-[#FFF8E7] via-[#FDF0D5] to-[#FFFDF8] border border-[#C49A32]/50 p-6 text-center space-y-2">
+                  <h3 className="text-base sm:text-lg font-serif font-black text-[#25231F]">
+                    {whyT.promiseTitle}
+                  </h3>
+                  <p className="text-xs sm:text-sm font-bold text-[#A65F3D] max-w-2xl mx-auto">
+                    {whyT.promiseMain}
+                  </p>
+                  <p className="text-xs text-[#25231F]/80">
+                    {whyT.promiseSub}
+                  </p>
+                  <p className="text-sm font-serif font-black text-[#25231F] pt-1">
+                    {whyT.brandLine}
+                  </p>
+                  <p className="text-[11px] font-bold uppercase tracking-widest text-[#C49A32]">
+                    {whyT.motto}
+                  </p>
+                </div>
               </div>
             </div>
-
-            <div className="pt-1 flex flex-col items-center gap-3">
-              <button
-                onClick={() => triggerPlanTrip()}
-                className="w-full sm:w-auto px-8 py-3.5 bg-gradient-to-r from-[#128C7E] to-[#075E54] hover:brightness-110 text-white font-black rounded-2xl text-xs uppercase tracking-wider inline-flex items-center justify-center gap-2 shadow-lg transition-transform active:scale-95"
-              >
-                <MessageCircle className="w-4 h-4" /> Claim Your Privilege <ArrowRight className="w-4 h-4" />
-              </button>
-              <p className="text-[11px] text-[#25231F]/65 font-medium max-w-xl">
-                *Terms &amp; Conditions apply. Exact reward is decided by our team, but something special is assured from us to you.
-              </p>
-            </div>
-          </div>
-        </div>
+          );
+        })()}
 
         {/* IMPORTANT TRAVELLER SAFETY NOTICE — Highlighted Royal Design */}
         <div className="mt-7 rounded-3xl bg-white border-2 border-[#C49A32] shadow-2xl overflow-hidden">

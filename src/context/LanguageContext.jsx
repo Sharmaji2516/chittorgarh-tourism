@@ -34,16 +34,13 @@ export const LanguageProvider = ({ children }) => {
 
   const [isLangModalOpen, setIsLangModalOpen] = useState(false);
 
-  // 2. Sync language from URL pathname changes
+  // 2. Sync language from URL pathname changes (preserve selected language on unprefixed routes)
   useEffect(() => {
     const pathLang = getLanguageFromPath(location.pathname);
     if (pathLang && isSupportedLanguage(pathLang) && pathLang !== lang) {
       setLang(pathLang);
-    } else if (!pathLang && lang !== 'en' && lang !== 'hi') {
-      // If no prefix and language was an international language (fr, de, etc.), reset to en
-      setLang('en');
     }
-  }, [location.pathname]);
+  }, [location.pathname, lang]);
 
   // 3. Keep document lang, dir and localStorage in sync
   useEffect(() => {

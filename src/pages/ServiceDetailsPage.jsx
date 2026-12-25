@@ -92,7 +92,7 @@ const ServiceDetailsPage = () => {
             desc: pageT.taxiDesc || taxiT.desc || "Punctual, sanitized private cabs for Chittorgarh Fort exploration, Udaipur airport transfers, and customized Rajasthan road trips. Chauffeurs are local, courteous, and highly experienced.",
             question: pageT.taxiWhy || "Why Book Our Private Cab Fleet?",
             badge: "Sanitized AC Private Chauffeur Fleet • Doorstep Transfers",
-            startingPrice: "Starting From ₹999",
+            startingPrice: "Starting From ₹1,699",
             startingNote: "*Starting Price – Tolls & Parking Extra (as applicable). Rates vary by route & vehicle.",
             valuePillars: [
                 { title: "Mineral Water Included", subtitle: "Complimentary Bottles in Every Cab", icon: Droplets },
@@ -962,6 +962,10 @@ const ServiceDetailsPage = () => {
                                             </div>
                                         ))}
 
+                                        <p className="text-[11px] font-medium text-[#A65F3D] bg-[#FCFAF6] px-3.5 py-2 rounded-xl border border-[#C49A32]/30 text-center">
+                                            *Starting rates only — rates may fluctuate based on availability, rush &amp; peak season. For accurate rates, please message us on WhatsApp.
+                                        </p>
+
                                         <div className="mt-4 bg-[#F8F5EF] rounded-2xl p-4 sm:p-5 border border-[#EFE7D9]">
                                             <div className="text-[11px] font-bold uppercase tracking-widest text-[#A65F3D] mb-3 flex items-center gap-1.5">
                                                 <Sparkles className="w-3.5 h-3.5 text-[#C49A32]" /> {taxiEx.sedan.facTitle}
@@ -1053,6 +1057,10 @@ const ServiceDetailsPage = () => {
                                                 </div>
                                             </div>
                                         ))}
+
+                                        <p className="text-[11px] font-medium text-[#A65F3D] bg-[#FCFAF6] px-3.5 py-2 rounded-xl border border-[#C49A32]/30 text-center">
+                                            *Starting rates only — rates may fluctuate based on availability, rush &amp; peak season. For accurate rates, please message us on WhatsApp.
+                                        </p>
 
                                         <div className="mt-4 bg-[#F8F5EF] rounded-2xl p-4 sm:p-5 border border-[#EFE7D9]">
                                             <div className="text-[11px] font-bold uppercase tracking-widest text-[#A65F3D] mb-3 flex items-center gap-1.5">
@@ -1206,73 +1214,6 @@ const ServiceDetailsPage = () => {
                                     </a>
                                 </div>
                             </div>
-                        </div>
-                    </div>
-                )}
-
-                {/* Vehicle Categories (if taxi) - NO PHOTOS, Luxury Cards with Mineral Water & Starting Rate */}
-                {service.vehicleCategories && (
-                    <div className="mb-14">
-                        <div className="text-center max-w-2xl mx-auto mb-8">
-                            <span className="text-xs font-bold uppercase tracking-[0.25em] text-[#C49A32] bg-[#EFE7D9] px-4 py-1 rounded-full inline-block mb-2">
-                                Sanitized Fleet &amp; Transparent Tariff
-                            </span>
-                            <h2 className="text-2xl sm:text-3xl font-serif font-black text-[#25231F]">
-                                {lang === 'hi' ? 'वाहन बेड़ा श्रेणियां और दरें' : lang === 'fr' ? 'Catégories de Véhicules & Tarifs' : lang === 'de' ? 'Fahrzeugkategorien & Tarife' : lang === 'it' ? 'Flotta Veicoli & Tariffe' : lang === 'ja' ? '車両フリートカテゴリ＆料金' : lang === 'es' ? 'Categorías de Vehículos & Tarifas' : lang === 'he' ? 'קטגוריות רכבים ותעריפים' : lang === 'ar' ? 'فئات أسطول السيارات والأسعار' : 'Vehicle Fleet Categories & Rates'}
-                            </h2>
-                            <p className="text-xs sm:text-sm text-[#25231F]/70 mt-1">
-                                Every booking includes complimentary sealed mineral water bottles, chilled AC, and full internal monument transit across all 700 acres.
-                            </p>
-                        </div>
-
-                        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-                            {service.vehicleCategories.map((v, idx) => (
-                                <div key={idx} className="bg-white rounded-3xl p-6 sm:p-7 border border-[#EFE7D9] shadow-heritage hover:border-[#C49A32] transition-all flex flex-col justify-between">
-                                    <div>
-                                        <div className="flex items-center justify-between gap-2 mb-3">
-                                            <span className="text-[10px] font-bold uppercase tracking-wider text-[#A65F3D] bg-[#EFE7D9]/60 px-3 py-1 rounded-full">
-                                                {v.capacity}
-                                            </span>
-                                            <span className="text-[10px] font-bold text-emerald-600 bg-emerald-50 px-2 py-0.5 rounded-full border border-emerald-200">
-                                                Sanitized AC
-                                            </span>
-                                        </div>
-
-                                        <h3 className="text-lg font-serif font-bold text-[#25231F] mb-1 leading-snug">
-                                            {v.name}
-                                        </h3>
-                                        <div className="text-xl font-serif font-black text-[#C49A32] mb-1">
-                                            {v.price}
-                                        </div>
-                                        <p className="text-[11px] text-[#25231F]/60 mb-4 font-medium">
-                                            {v.tag}
-                                        </p>
-
-                                        {/* Complimentary Mineral Water Badge */}
-                                        <div className="flex items-center gap-2 bg-emerald-50 border border-emerald-200 text-emerald-800 text-[11px] font-bold px-3 py-2 rounded-xl mb-4">
-                                            <Droplets className="w-4 h-4 text-emerald-600 shrink-0" />
-                                            <span>Complimentary Mineral Water</span>
-                                        </div>
-
-                                        <div className="space-y-2 bg-[#F8F5EF] p-4 rounded-2xl border border-[#EFE7D9] mb-6">
-                                            {v.features.map((feat, i) => (
-                                                <div key={i} className="flex items-start gap-2 text-xs text-[#25231F]/80">
-                                                    <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 shrink-0 mt-0.5" />
-                                                    <span>{feat}</span>
-                                                </div>
-                                            ))}
-                                        </div>
-                                    </div>
-
-                                    <button
-                                        onClick={handleWhatsApp}
-                                        className="w-full py-3.5 bg-[#128C7E] hover:bg-[#075E54] text-white font-black rounded-xl text-xs uppercase tracking-wider flex items-center justify-center gap-2 shadow-md hover:shadow-lg transition-all active:scale-95"
-                                    >
-                                        <MessageCircle className="w-4 h-4 fill-white text-[#128C7E]" />
-                                        {pageT?.waBtn || pageT?.chatWa || "Book on WhatsApp"}
-                                    </button>
-                                </div>
-                            ))}
                         </div>
                     </div>
                 )}
