@@ -171,7 +171,7 @@ const ServiceDetailsPage = () => {
             desc: pageT.guideDesc || guideT.desc || "Unlock the epic history of Mewar with certified local historians who narrate the true legends of Rani Padmini, Maharana Kumbha, and the historic sieges with deep scholarly reverence. Certified guides available in English, French (Français), German (Deutsch), Spanish & Hindi.",
             question: pageT.guideWhy || "What Makes Our Historians Exceptional?",
             badge: "District Tourism Approved / Local Guide",
-            startingPrice: "Starting From ₹799",
+            startingPrice: "Starting From ₹999",
             startingNote: "*Rates may vary based on group size & foreign language selection",
             valuePillars: [
                 { title: "Local Guide Expertise", subtitle: "District Tourism Approved / Local Guide", icon: Award },
@@ -197,7 +197,7 @@ const ServiceDetailsPage = () => {
                 {
                     title: "Half-Day Citadel Heritage Tour",
                     duration: "3 – 4 Hours",
-                    price: "Starting From ₹799",
+                    price: "Starting From ₹999",
                     target: "English / Hindi Certified Historian",
                     highlights: [
                         "All 7 Historic Fort Gates (Padan Pol to Ram Pol)",
@@ -432,6 +432,7 @@ const ServiceDetailsPage = () => {
                             {service.startingNote && (
                                 <span className="text-[10px] text-white/60 font-medium mt-0.5">{service.startingNote}</span>
                             )}
+                            <span className="text-[10px] text-white/75 font-medium mt-0.5">*Rates may change based on season &amp; rush</span>
                         </div>
                     )}
 
@@ -501,6 +502,9 @@ const ServiceDetailsPage = () => {
                                             </span>
                                             <span className="text-3xl font-serif font-black text-[#25231F] leading-none">
                                                 {guideEx.state.price}
+                                            </span>
+                                            <span className="text-[10px] font-medium text-[#25231F]/60">
+                                                *Rates may change based on season &amp; rush • Entry &amp; other tickets NOT included (charged separately)
                                             </span>
                                         </div>
 
@@ -576,6 +580,9 @@ const ServiceDetailsPage = () => {
                                             <span className="text-3xl font-serif font-black text-[#25231F] leading-none">
                                                 {guideEx.local.price}
                                             </span>
+                                            <span className="text-[10px] font-medium text-[#25231F]/60">
+                                                *Rates may change based on season &amp; rush • Entry &amp; other tickets NOT included (charged separately)
+                                            </span>
                                         </div>
 
                                         <div className="bg-[#F8F5EF] rounded-2xl p-4 border border-[#EFE7D9] space-y-2 text-xs text-[#25231F]/85 text-left">
@@ -644,9 +651,9 @@ const ServiceDetailsPage = () => {
                                         badge: 'Approx. 3 Hrs. • 11 Places',
                                         title: 'VISIT OF CHITTORGARH WITH A GUIDE (Complete Visit)',
                                         rates: [
-                                            { pax: '1 to 5 people', price: '₹1,250/-' },
-                                            { pax: '6 to 15 people', price: '₹1,450/-' },
-                                            { pax: '16 to 35 people', price: '₹1,650/-' },
+                                            { pax: '1 to 5 people', price: '₹1,350/-' },
+                                            { pax: '6 to 15 people', price: '₹1,550/-' },
+                                            { pax: '16 to 35 people', price: '₹1,750/-' },
                                         ],
                                         places: [
                                             'Kumbha Shyam Temple',
@@ -666,9 +673,9 @@ const ServiceDetailsPage = () => {
                                         badge: 'Approx. 2 Hrs. • 7 Places',
                                         title: 'Visit of Chittorgarh Fort — Most Important Places (Short Time Visit)',
                                         rates: [
-                                            { pax: '1 to 5 people', price: '₹850/-' },
-                                            { pax: '6 to 15 people', price: '₹1,050/-' },
-                                            { pax: '16 to 35 people', price: '₹1,250/-' },
+                                            { pax: '1 to 5 people', price: '₹1,050/-' },
+                                            { pax: '6 to 15 people', price: '₹1,250/-' },
+                                            { pax: '16 to 35 people', price: '₹1,450/-' },
                                         ],
                                         places: [
                                             'View Point',
@@ -706,6 +713,9 @@ const ServiceDetailsPage = () => {
                                                         </div>
                                                     ))}
                                                 </div>
+                                                <p className="text-[10px] font-medium text-[#25231F]/60 mt-2">
+                                                    *Rates may change based on season, rush &amp; language preference.
+                                                </p>
                                             </div>
 
                                             <div>
@@ -860,67 +870,6 @@ const ServiceDetailsPage = () => {
                                             ✓ {langItem.note}
                                         </span>
                                     </div>
-                                </div>
-                            ))}
-                        </div>
-                    </div>
-                )}
-
-                {/* Guide Packages (if guide) */}
-                {service.guidePackages && (
-                    <div className="mb-14">
-                        <div className="text-center max-w-2xl mx-auto mb-8">
-                            <span className="text-xs font-bold uppercase tracking-[0.25em] text-[#C49A32] bg-[#EFE7D9] px-4 py-1 rounded-full inline-block mb-2">
-                                Official Tariff Plans
-                            </span>
-                            <h2 className="text-2xl sm:text-3xl font-serif font-black text-[#25231F]">
-                                Curated Citadel Tour Packages &amp; Tariff
-                            </h2>
-                            <p className="text-xs sm:text-sm text-[#25231F]/70 mt-1">
-                                Transparent official rates with complimentary sealed mineral water bottles.
-                            </p>
-                        </div>
-
-                        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                            {service.guidePackages.map((pkg, idx) => (
-                                <div key={idx} className="bg-white rounded-3xl p-6 sm:p-7 border border-[#EFE7D9] shadow-heritage hover:border-[#C49A32] transition-all flex flex-col justify-between">
-                                    <div>
-                                        <div className="flex items-center justify-between gap-2 mb-3">
-                                            <span className="text-[10px] font-bold uppercase tracking-wider text-[#A65F3D] bg-[#EFE7D9]/60 px-3 py-1 rounded-full">
-                                                {pkg.duration}
-                                            </span>
-                                            <span className="text-[10px] font-bold text-emerald-600 bg-emerald-50 px-2 py-0.5 rounded-full border border-emerald-200">
-                                                Verified Guide
-                                            </span>
-                                        </div>
-
-                                        <h3 className="text-xl font-serif font-bold text-[#25231F] mb-1.5 leading-snug">
-                                            {pkg.title}
-                                        </h3>
-                                        <div className="text-lg font-serif font-black text-[#C49A32] mb-1">
-                                            {pkg.price}
-                                        </div>
-                                        <p className="text-xs text-[#25231F]/60 mb-5 font-medium">
-                                            {pkg.target}
-                                        </p>
-
-                                        <div className="space-y-2 bg-[#F8F5EF] p-4 rounded-2xl border border-[#EFE7D9] mb-6">
-                                            {pkg.highlights.map((h, i) => (
-                                                <div key={i} className="flex items-start gap-2 text-xs text-[#25231F]/80">
-                                                    <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 shrink-0 mt-0.5" />
-                                                    <span>{h}</span>
-                                                </div>
-                                            ))}
-                                        </div>
-                                    </div>
-
-                                    <button
-                                        onClick={handleWhatsApp}
-                                        className="w-full py-3.5 bg-[#128C7E] hover:bg-[#075E54] text-white font-black rounded-xl text-xs uppercase tracking-wider flex items-center justify-center gap-2 shadow-md hover:shadow-lg transition-all active:scale-95"
-                                    >
-                                        <MessageCircle className="w-4 h-4 fill-white text-[#128C7E]" />
-                                        {pageT?.waBtn || pageT?.chatWa || "Book on WhatsApp"}
-                                    </button>
                                 </div>
                             ))}
                         </div>
