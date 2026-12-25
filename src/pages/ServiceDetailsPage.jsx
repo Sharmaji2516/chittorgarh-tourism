@@ -18,8 +18,8 @@ const ServiceDetailsPage = () => {
     const activeLang = SERVICE_EXTRAS_TRANSLATIONS[pathLang]
         ? pathLang
         : SERVICE_EXTRAS_TRANSLATIONS[lang]
-        ? lang
-        : 'en';
+            ? lang
+            : 'en';
     const extras = SERVICE_EXTRAS_TRANSLATIONS[activeLang] || SERVICE_EXTRAS_TRANSLATIONS.en;
     const isCurrentRTL = ['he', 'ar'].includes(activeLang);
     const guideEx = extras.guide;
@@ -397,7 +397,7 @@ const ServiceDetailsPage = () => {
                         <Award className="w-4 h-4 text-[#C49A32]" />
                         <span>{service.badge || "Verified Tourism Partner"}</span>
                     </div>
-                    
+
                     <h1 className="text-3xl sm:text-5xl font-serif font-black text-[#25231F] leading-tight mb-4 max-w-3xl mx-auto">
                         {service.title}
                     </h1>
@@ -638,70 +638,92 @@ const ServiceDetailsPage = () => {
                                 </span>
                             </div>
 
-                            <div className="grid grid-cols-1 gap-4 md:hidden">
+                            <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
                                 {[
-                                    { group: `1–4 ${guideEx.thTourists}`, stateFull: '₹1,150', stateHalf: '₹800', localFull: '₹1,000', localHalf: '₹725' },
-                                    { group: `5–15 ${guideEx.thTourists}`, stateFull: '₹1,550', stateHalf: '₹1,150', localFull: '₹1,300', localHalf: '₹875' },
-                                    { group: `16–35 ${guideEx.thTourists}`, stateFull: '₹2,500', stateHalf: '₹1,550', localFull: '₹1,600', localHalf: '₹1,025' },
-                                ].map((row, ri) => (
-                                    <div key={ri} className="rounded-2xl bg-[#FCFAF6] border border-[#EFE7D9] p-4 shadow-sm">
-                                        <div className="flex items-center justify-between mb-3 pb-2 border-b border-[#EFE7D9]">
-                                            <span className="text-sm font-serif font-black text-[#25231F] flex items-center gap-1.5">
-                                                <Users className="w-4 h-4 text-[#C49A32]" /> {row.group}
+                                    {
+                                        badge: 'Approx. 3 Hrs. • 11 Places',
+                                        title: 'VISIT OF CHITTORGARH WITH A GUIDE (Complete Visit)',
+                                        rates: [
+                                            { pax: '1 to 5 people', price: '₹1,250/-' },
+                                            { pax: '6 to 15 people', price: '₹1,450/-' },
+                                            { pax: '16 to 35 people', price: '₹1,650/-' },
+                                        ],
+                                        places: [
+                                            'Kumbha Shyam Temple',
+                                            'Meera Temple (16th Cent.)',
+                                            'Victory Tower (15th Cent.)',
+                                            'Water Reservoir (5th Cent.)',
+                                            'Johar Place (Place of Immolations)',
+                                            'Shiva Temple (11th Cent.) Unique Temple',
+                                            'Palace of Beautiful Queen (13th Cent.)',
+                                            'Suraj Pole (Main Entrance)',
+                                            'Kritistambh (Fame Tower) 12th Cent.',
+                                            'Jain Temple (11th Cent.)',
+                                            'Hastha Kala Kendra (On Tourist Interest)',
+                                        ],
+                                    },
+                                    {
+                                        badge: 'Approx. 2 Hrs. • 7 Places',
+                                        title: 'Visit of Chittorgarh Fort — Most Important Places (Short Time Visit)',
+                                        rates: [
+                                            { pax: '1 to 5 people', price: '₹850/-' },
+                                            { pax: '6 to 15 people', price: '₹1,050/-' },
+                                            { pax: '16 to 35 people', price: '₹1,250/-' },
+                                        ],
+                                        places: [
+                                            'View Point',
+                                            'Victory Tower (15th Cent.)',
+                                            'Johar Place (Place of Immolations)',
+                                            'Shiva Temple (11th Cent.) Unique Temple',
+                                            'Water Reservoir (15th Cent.)',
+                                            'Palace of Beautiful Queen (13th Cent.)',
+                                            'Hastha Kala Kendra (On Tourist Interest)',
+                                        ],
+                                    },
+                                ].map((pkg, pi) => (
+                                    <div key={pi} className="rounded-2xl bg-[#FCFAF6] border border-[#EFE7D9] p-5 flex flex-col justify-between shadow-sm">
+                                        <div>
+                                            <span className="inline-block text-[10px] font-black uppercase tracking-widest text-[#A65F3D] bg-[#EFE7D9]/70 px-3 py-1 rounded-full mb-3">
+                                                {pkg.badge}
                                             </span>
-                                            <span className="text-[10px] font-bold uppercase tracking-wider text-[#A65F3D] bg-[#EFE7D9]/60 px-2.5 py-0.5 rounded-full">
-                                                {guideEx.startingFrom}
-                                            </span>
-                                        </div>
-                                        <div className="grid grid-cols-2 gap-2.5 text-xs">
-                                            <div className="bg-white p-2.5 rounded-xl border border-[#EFE7D9]">
-                                                <span className="text-[10px] text-[#25231F]/60 block">{guideEx.thStateFull}</span>
-                                                <span className="font-serif font-black text-base text-[#25231F]">{row.stateFull}</span>
+                                            <h4 className="text-base sm:text-lg font-serif font-black text-[#25231F] mb-4">
+                                                {pkg.title}
+                                            </h4>
+
+                                            <div className="mb-4">
+                                                <p className="text-[11px] font-bold uppercase tracking-wider text-[#25231F]/60 mb-2">
+                                                    Guide Charges (No. of Pax — Starting Rates)
+                                                </p>
+                                                <div className="space-y-2">
+                                                    {pkg.rates.map((r, ri) => (
+                                                        <div key={ri} className="flex items-center justify-between bg-white px-3.5 py-2.5 rounded-xl border border-[#EFE7D9]">
+                                                            <span className="text-xs sm:text-sm font-bold text-[#25231F] flex items-center gap-2">
+                                                                <Users className="w-4 h-4 text-[#C49A32]" /> {r.pax}
+                                                            </span>
+                                                            <span className="font-serif font-black text-base text-[#A65F3D]">
+                                                                {r.price}
+                                                            </span>
+                                                        </div>
+                                                    ))}
+                                                </div>
                                             </div>
-                                            <div className="bg-white p-2.5 rounded-xl border border-[#EFE7D9]">
-                                                <span className="text-[10px] text-[#25231F]/60 block">{guideEx.thStateHalf}</span>
-                                                <span className="font-serif font-black text-base text-[#25231F]">{row.stateHalf}</span>
-                                            </div>
-                                            <div className="bg-white p-2.5 rounded-xl border border-[#EFE7D9]">
-                                                <span className="text-[10px] text-[#25231F]/60 block">{guideEx.thLocalFull}</span>
-                                                <span className="font-serif font-black text-base text-[#A65F3D]">{row.localFull}</span>
-                                            </div>
-                                            <div className="bg-white p-2.5 rounded-xl border border-[#EFE7D9]">
-                                                <span className="text-[10px] text-[#25231F]/60 block">{guideEx.thLocalHalf}</span>
-                                                <span className="font-serif font-black text-base text-[#A65F3D]">{row.localHalf}</span>
+
+                                            <div>
+                                                <p className="text-[11px] font-bold uppercase tracking-wider text-[#25231F]/60 mb-2">
+                                                    Places of Interest ({pkg.places.length} Places)
+                                                </p>
+                                                <ul className="grid grid-cols-1 sm:grid-cols-2 gap-1.5 text-xs text-[#25231F]/85">
+                                                    {pkg.places.map((place, pli) => (
+                                                        <li key={pli} className="flex items-start gap-1.5">
+                                                            <span className="w-1.5 h-1.5 rounded-full bg-[#C49A32] shrink-0 mt-1.5" />
+                                                            <span>{place}</span>
+                                                        </li>
+                                                    ))}
+                                                </ul>
                                             </div>
                                         </div>
                                     </div>
                                 ))}
-                            </div>
-
-                            <div className="hidden md:block overflow-x-auto">
-                                <table className="w-full text-xs text-left" dir={isCurrentRTL ? 'rtl' : 'ltr'}>
-                                    <thead>
-                                        <tr className="bg-[#25231F] text-white uppercase tracking-wider text-[11px]">
-                                            <th className="py-3.5 px-4 rounded-tl-xl">{guideEx.thTourists}</th>
-                                            <th className="py-3.5 px-4">{guideEx.thStateFull}</th>
-                                            <th className="py-3.5 px-4">{guideEx.thStateHalf}</th>
-                                            <th className="py-3.5 px-4">{guideEx.thLocalFull}</th>
-                                            <th className="py-3.5 px-4 rounded-tr-xl">{guideEx.thLocalHalf}</th>
-                                        </tr>
-                                    </thead>
-                                    <tbody className="divide-y divide-[#EFE7D9]">
-                                        {[
-                                            { group: '1–4', stateFull: '₹1,150', stateHalf: '₹800', localFull: '₹1,000', localHalf: '₹725' },
-                                            { group: '5–15', stateFull: '₹1,550', stateHalf: '₹1,150', localFull: '₹1,300', localHalf: '₹875' },
-                                            { group: '16–35', stateFull: '₹2,500', stateHalf: '₹1,550', localFull: '₹1,600', localHalf: '₹1,025' },
-                                        ].map((row, ri) => (
-                                            <tr key={ri} className="hover:bg-[#F8F5EF]/80 transition-colors">
-                                                <td className="py-4 px-4 font-bold text-sm text-[#25231F]">{row.group}</td>
-                                                <td className="py-4 px-4 font-serif font-black text-base text-[#25231F]">{row.stateFull}</td>
-                                                <td className="py-4 px-4 font-serif font-bold text-sm text-[#25231F]/85">{row.stateHalf}</td>
-                                                <td className="py-4 px-4 font-serif font-black text-base text-[#A65F3D]">{row.localFull}</td>
-                                                <td className="py-4 px-4 font-serif font-bold text-sm text-[#A65F3D]/90">{row.localHalf}</td>
-                                            </tr>
-                                        ))}
-                                    </tbody>
-                                </table>
                             </div>
 
                             {/* Language Extra Charges Highlight Strip */}
