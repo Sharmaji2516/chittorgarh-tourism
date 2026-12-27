@@ -1,0 +1,1104 @@
+﻿<!DOCTYPE html>
+<html lang="hi">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>विज़िट चित्तौड़गढ़ — B2B ट्रैवल पार्टनर सहयोग (हिंदी)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap"
+    rel="stylesheet" />
+  <style>
+    :root {
+      --royal-dark: #14110f;
+      --royal-maroon: #4a1219;
+      --royal-gold: #c8963e;
+      --royal-gold-light: #e7c57b;
+      --royal-cream: #fbf7ef;
+      --card-bg: #ffffff;
+      --text-main: #221c16;
+      --text-muted: #5c5247;
+      --border-soft: #e6dac3;
+      --emerald: #0f5c41;
+      --emerald-bg: #eef9f4;
+      --emerald-border: #b8e2d0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Noto Sans Devanagari', 'Plus Jakarta Sans', sans-serif;
+      background: linear-gradient(135deg, #efe7d8 0%, #e1d4be 100%);
+      color: var(--text-main);
+      padding: 18px 14px 40px;
+      line-height: 1.55;
+    }
+
+    .toolbar {
+      max-width: 980px;
+      margin: 0 auto 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .cover-switcher {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      background: #fff;
+      border: 1px solid var(--border-soft);
+      padding: 5px;
+      border-radius: 999px;
+      box-shadow: 0 4px 12px rgba(20, 17, 15, 0.08);
+    }
+
+    .cover-btn {
+      border: none;
+      background: transparent;
+      padding: 6px 13px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--text-muted);
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .cover-btn.active {
+      background: linear-gradient(135deg, var(--royal-maroon), #2c0b10);
+      color: var(--royal-gold-light);
+    }
+
+    .toolbar-right {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .switch-link {
+      text-decoration: none;
+      background: #fff;
+      color: var(--royal-maroon);
+      border: 1px solid var(--border-soft);
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .print-btn {
+      border: none;
+      background: linear-gradient(135deg, #1b1612, #32271e);
+      color: var(--royal-gold-light);
+      padding: 8px 18px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 12.5px;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .sheet {
+      max-width: 980px;
+      margin: 0 auto;
+      background: var(--royal-cream);
+      border-radius: 20px;
+      overflow: hidden;
+      border: 1.5px solid var(--royal-gold);
+      box-shadow: 0 24px 60px rgba(20, 17, 15, 0.18);
+    }
+
+    .hero {
+      background:
+        radial-gradient(circle at 82% 18%, rgba(200, 150, 62, 0.30), transparent 46%),
+        radial-gradient(circle at 14% 85%, rgba(200, 150, 62, 0.18), transparent 40%),
+        linear-gradient(145deg, #1d1410 0%, #3d1218 52%, #19130f 100%);
+      color: #fff;
+      padding: 36px 36px 30px;
+      border-bottom: 4px solid var(--royal-gold);
+      text-align: center;
+    }
+
+    .hero-logo {
+      width: 82px;
+      height: 82px;
+      border-radius: 16px;
+      object-fit: cover;
+      border: 2px solid var(--royal-gold-light);
+      background: #fff;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+      margin-bottom: 12px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(231, 197, 123, 0.16);
+      border: 1px solid rgba(231, 197, 123, 0.55);
+      color: var(--royal-gold-light);
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 5px 14px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    .hero-title {
+      font-size: 30px;
+      font-weight: 800;
+      line-height: 1.25;
+      color: #fff;
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    .hero-sub {
+      font-size: 14.5px;
+      color: var(--royal-gold-light);
+      font-weight: 600;
+      margin: 10px auto 12px;
+      max-width: 780px;
+    }
+
+    .hero-desc {
+      font-size: 13px;
+      color: rgba(255, 248, 236, 0.9);
+      max-width: 780px;
+      margin: 0 auto 18px;
+      line-height: 1.62;
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    .stat {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(231, 197, 123, 0.35);
+      border-radius: 12px;
+      padding: 10px 8px;
+    }
+
+    .stat strong {
+      display: block;
+      font-size: 15.5px;
+      color: var(--royal-gold-light);
+    }
+
+    .stat span {
+      font-size: 11.2px;
+      color: rgba(255, 248, 236, 0.85);
+    }
+
+    .content {
+      padding: 26px 32px 24px;
+    }
+
+    .sec-head {
+      text-align: center;
+      margin: 24px 0 14px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--border-soft);
+      break-after: avoid;
+    }
+
+    .sec-head:first-child {
+      margin-top: 0;
+    }
+
+    .sec-kicker {
+      font-size: 11px;
+      font-weight: 800;
+      color: var(--royal-gold);
+      margin-bottom: 3px;
+    }
+
+    .sec-title {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--royal-maroon);
+    }
+
+    .sec-desc {
+      font-size: 12.4px;
+      color: var(--text-muted);
+      max-width: 800px;
+      margin: 4px auto 0;
+    }
+
+    .priority-panel {
+      background: linear-gradient(180deg, #fff9f5 0%, #fff 100%);
+      border: 1.5px solid #e3b8ad;
+      border-top: 4px solid var(--royal-maroon);
+      border-radius: 16px;
+      padding: 20px 24px;
+      margin-bottom: 18px;
+      break-inside: avoid;
+    }
+
+    .priority-panel h2 {
+      font-size: 21px;
+      color: var(--royal-maroon);
+      text-align: center;
+      margin-bottom: 6px;
+      font-weight: 800;
+    }
+
+    .priority-sub {
+      font-size: 13.2px;
+      font-weight: 700;
+      color: #7d251b;
+      text-align: center;
+      max-width: 780px;
+      margin: 0 auto 12px;
+    }
+
+    .priority-text {
+      font-size: 12.4px;
+      color: #46322b;
+      max-width: 820px;
+      margin: 0 auto 12px;
+      text-align: center;
+      line-height: 1.62;
+    }
+
+    .solution-box {
+      background: var(--emerald-bg);
+      border: 1px solid var(--emerald-border);
+      border-radius: 12px;
+      padding: 14px 18px;
+      margin-top: 10px;
+    }
+
+    .solution-box h3 {
+      font-size: 13.8px;
+      color: var(--emerald);
+      text-align: center;
+      margin-bottom: 10px;
+      font-weight: 800;
+    }
+
+    .commit-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 6px 16px;
+      font-size: 11.8px;
+      color: #163d2f;
+    }
+
+    .commit-item::before {
+      content: '✓ ';
+      color: var(--emerald);
+      font-weight: 800;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 11px;
+    }
+
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+    }
+
+    .grid-5 {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 9px;
+    }
+
+    .benefit-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border-soft);
+      border-top: 3px solid var(--royal-gold);
+      border-radius: 12px;
+      padding: 14px 14px;
+      box-shadow: 0 5px 14px rgba(34, 28, 22, 0.04);
+      break-inside: avoid;
+    }
+
+    .benefit-icon {
+      display: inline-flex;
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: #fbf3e3;
+      border: 1px solid #ebd5ab;
+      align-items: center;
+      justify-content: center;
+      font-size: 17px;
+      margin-bottom: 8px;
+    }
+
+    .benefit-card h3 {
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--royal-maroon);
+      margin-bottom: 4px;
+    }
+
+    .benefit-card p {
+      font-size: 11.6px;
+      color: var(--text-muted);
+      line-height: 1.48;
+    }
+
+    .govt-panel {
+      background: linear-gradient(90deg, #fff5de 0%, #f8e8c6 50%, #fff5de 100%);
+      border: 1.5px solid var(--royal-gold);
+      border-radius: 14px;
+      padding: 18px 24px;
+      text-align: center;
+      margin-top: 18px;
+      break-inside: avoid;
+    }
+
+    .govt-panel h3 {
+      font-size: 18px;
+      color: var(--royal-maroon);
+      margin-bottom: 6px;
+      font-weight: 800;
+    }
+
+    .govt-panel p {
+      font-size: 12.2px;
+      color: #4a3416;
+      max-width: 780px;
+      margin: 0 auto 8px;
+      line-height: 1.56;
+    }
+
+    .badge-row {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .tag-ok {
+      font-size: 11px;
+      font-weight: 800;
+      color: var(--emerald);
+      background: var(--emerald-bg);
+      border: 1px solid var(--emerald-border);
+      padding: 4px 11px;
+      border-radius: 999px;
+    }
+
+    .svc-chip {
+      background: #fff;
+      border: 1px solid var(--border-soft);
+      border-left: 3px solid var(--royal-gold);
+      border-radius: 9px;
+      padding: 8px 10px;
+      font-size: 11.6px;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .req-chip {
+      background: #fff;
+      border: 1px solid #e4d1ad;
+      border-radius: 9px;
+      padding: 8px 10px;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: #3f2f19;
+      text-align: center;
+    }
+
+    .callout-bar {
+      margin-top: 12px;
+      padding: 11px 16px;
+      background: #f5ecdc;
+      border: 1px solid #e1cb9e;
+      border-radius: 10px;
+      font-size: 12.2px;
+      font-weight: 700;
+      color: var(--royal-maroon);
+      text-align: center;
+    }
+
+    .step-card {
+      background: #fff;
+      border: 1px solid var(--border-soft);
+      border-top: 3px solid var(--royal-maroon);
+      border-radius: 12px;
+      padding: 12px 10px;
+      text-align: center;
+      break-inside: avoid;
+    }
+
+    .step-num {
+      display: inline-flex;
+      width: 26px;
+      height: 26px;
+      border-radius: 999px;
+      background: var(--royal-maroon);
+      color: var(--royal-gold-light);
+      font-weight: 800;
+      font-size: 12px;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 6px;
+    }
+
+    .step-card h4 {
+      font-size: 11.8px;
+      font-weight: 800;
+      color: var(--text-main);
+      margin-bottom: 3px;
+    }
+
+    .step-card p {
+      font-size: 10.8px;
+      color: var(--text-muted);
+      line-height: 1.42;
+    }
+
+    .reputation-box {
+      background: #fff;
+      border: 1.5px solid var(--royal-gold);
+      border-radius: 14px;
+      padding: 18px 24px;
+      text-align: center;
+      break-inside: avoid;
+    }
+
+    .reputation-box h3 {
+      font-size: 17.5px;
+      color: var(--royal-maroon);
+      margin-bottom: 6px;
+      font-weight: 800;
+    }
+
+    .reputation-box p {
+      font-size: 12.4px;
+      color: var(--text-muted);
+      max-width: 800px;
+      margin: 0 auto 6px;
+      line-height: 1.58;
+    }
+
+    .cta-panel {
+      margin-top: 20px;
+      background: linear-gradient(135deg, #2a1014 0%, #4b151d 100%);
+      border: 1.5px solid var(--royal-gold);
+      border-radius: 16px;
+      padding: 24px 24px;
+      text-align: center;
+      color: #fff;
+      break-inside: avoid;
+    }
+
+    .cta-panel h3 {
+      font-size: 21px;
+      color: var(--royal-gold-light);
+      margin-bottom: 6px;
+      font-weight: 800;
+    }
+
+    .cta-panel p {
+      font-size: 12.8px;
+      color: rgba(255, 248, 236, 0.92);
+      max-width: 720px;
+      margin: 0 auto 10px;
+    }
+
+    .cta-tagline {
+      font-size: 12.8px;
+      font-weight: 800;
+      color: var(--royal-gold-light);
+      margin-bottom: 14px;
+    }
+
+    .cta-btns {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .cta-btn {
+      text-decoration: none;
+      font-size: 11.8px;
+      font-weight: 800;
+      padding: 9px 16px;
+      border-radius: 999px;
+      border: 1px solid rgba(231, 197, 123, 0.6);
+      color: var(--royal-gold-light);
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    .cta-btn.wa {
+      background: #1fa855;
+      border-color: #34c76f;
+      color: #fff;
+    }
+
+    .footer {
+      background: var(--royal-dark);
+      color: #f3ead8;
+      padding: 18px 28px;
+      text-align: center;
+      border-top: 3px solid var(--royal-gold);
+    }
+
+    .footer-contact {
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 9px;
+    }
+
+    .footer-contact a {
+      color: var(--royal-gold-light);
+      text-decoration: none;
+    }
+
+    .managed-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(231, 197, 123, 0.35);
+      border-radius: 999px;
+      padding: 5px 14px 5px 8px;
+      font-size: 11.5px;
+    }
+
+    .managed-logo {
+      height: 20px;
+      background: #fff;
+      border-radius: 5px;
+      padding: 2px 5px;
+    }
+
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    @media print {
+      body {
+        background: var(--royal-cream);
+        padding: 0;
+        margin: 0;
+        zoom: 0.96;
+      }
+
+      .toolbar {
+        display: none !important;
+      }
+
+      .sheet {
+        max-width: 100%;
+        border-radius: 0;
+        border: none;
+        box-shadow: none;
+      }
+
+      .hero {
+        padding: 28px 30px 22px;
+      }
+
+      .content {
+        padding: 18px 26px 14px;
+      }
+
+      .sec-head {
+        margin: 12px 0 10px;
+        padding-bottom: 6px;
+        break-after: avoid;
+      }
+
+      .priority-panel {
+        padding: 16px 20px;
+        margin-bottom: 0;
+      }
+
+      .benefit-card {
+        padding: 11px 12px;
+      }
+
+      .benefit-icon {
+        width: 28px;
+        height: 28px;
+        font-size: 14px;
+        margin-bottom: 5px;
+      }
+
+      .govt-panel {
+        margin-top: 0;
+        padding: 14px 20px;
+      }
+
+      .svc-chip {
+        padding: 6px 8px;
+        font-size: 10.8px;
+      }
+
+      .req-chip {
+        padding: 6px 8px;
+        font-size: 10.8px;
+      }
+
+      .callout-bar {
+        margin-top: 10px;
+        padding: 8px 14px;
+      }
+
+      .step-card {
+        padding: 10px 8px;
+      }
+
+      .reputation-box {
+        padding: 14px 20px;
+      }
+
+      .cta-panel {
+        margin-top: 14px;
+        padding: 18px 20px;
+      }
+
+      .footer {
+        padding: 14px 24px;
+      }
+
+      .page-break {
+        page-break-before: always;
+        break-before: page;
+      }
+
+      .grid-2 {
+        grid-template-columns: repeat(2, 1fr) !important;
+      }
+
+      .grid-3 {
+        grid-template-columns: repeat(3, 1fr) !important;
+      }
+
+      .grid-4 {
+        grid-template-columns: repeat(4, 1fr) !important;
+      }
+
+      .grid-5 {
+        grid-template-columns: repeat(5, 1fr) !important;
+      }
+
+      .hero-stats {
+        grid-template-columns: repeat(4, 1fr) !important;
+      }
+
+      .commit-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+      }
+
+      .priority-panel,
+      .benefit-card,
+      .govt-panel,
+      .step-card,
+      .reputation-box,
+      .cta-panel {
+        break-inside: avoid !important;
+      }
+
+      * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+    }
+
+    @media (max-width: 780px) {
+
+      .grid-4,
+      .grid-5,
+      .hero-stats {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .grid-3,
+      .grid-2,
+      .commit-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .content {
+        padding: 18px 16px;
+      }
+
+      .hero {
+        padding: 26px 18px;
+      }
+
+      .hero-title {
+        font-size: 23px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="toolbar">
+    <div
+      style="font-size:12.5px; font-weight:800; color:var(--royal-maroon); background:#fff; border:1px solid var(--border-soft); padding:7px 16px; border-radius:999px;">
+      🤝 एकीकृत B2B पार्टनरशिप ब्रोशर
+    </div>
+    <div class="toolbar-right">
+      <a class="switch-link" href="/visit-chittorgarh-b2b-en.html">🇬🇧 English Version</a>
+      <button class="print-btn" onclick="window.print()">🖨️ PDF डाउनलोड / प्रिंट</button>
+    </div>
+  </div>
+
+  <main class="sheet">
+
+    <!-- HERO -->
+    <header class="hero">
+      <img src="/chittorgarh-tourism-logo.png" alt="विज़िट चित्तौड़गढ़ लोगो" class="hero-logo" />
+      <div><span class="pill" id="cover-pill">🤝 टूर &amp; ट्रैवल एजेंसी • टूर ऑपरेटर • होटल &amp; हॉस्पिटैलिटी •
+          कॉर्पोरेट &amp; ग्रुप टूर</span></div>
+      <h1 class="hero-title" id="cover-title">आपके ग्राहक, आपकी प्रतिष्ठा<br />और हमारी जिम्मेदारी।</h1>
+      <p class="hero-sub" id="cover-sub">अनवेरिफाइड स्थानीय व्यवस्थाओं के भरोसे अपने ग्राहकों का अनुभव जोखिम में न
+        डालें। चित्तौड़गढ़ में बेहतर स्थानीय पर्यटन व्यवस्था के लिए Visit Chittorgarh के साथ जुड़ें।</p>
+      <p class="hero-desc" id="cover-desc">
+        आप अपने बिजनेस और ग्राहकों पर ध्यान दीजिए। चित्तौड़गढ़ में कन्फर्म की गई गाइड, टैक्सी, ऑटो, होटल, खाना और दुर्ग
+        भ्रमण की स्थानीय व्यवस्थाओं का प्रबंधन हमारी समर्पित टीम संभालेगी।
+      </p>
+      <div class="hero-stats">
+        <div class="stat"><strong>1 पार्टनर</strong><span>सिंगल कॉन्टैक्ट डेस्क</span></div>
+        <div class="stat"><strong>कस्टम कोटेशन</strong><span>कोई फिक्स्ड पब्लिक दर नहीं</span></div>
+        <div class="stat"><strong>सत्यापित टीम</strong><span>जिम्मेदार पर्यटन</span></div>
+        <div class="stat"><strong>साझा ग्रोथ</strong><span>आपसी सहमति से कमीशन</span></div>
+      </div>
+    </header>
+
+    <div class="content">
+
+      <!-- SECTION 1: PRIORITY REPUTATION PROTECTION -->
+      <section class="priority-panel">
+        <h2>आपके ग्राहक, आपकी प्रतिष्ठा और हमारी जिम्मेदारी।</h2>
+        <p class="priority-sub">अनवेरिफाइड स्थानीय व्यवस्थाओं के भरोसे अपने ग्राहकों का अनुभव जोखिम में न डालें।</p>
+        <p class="priority-text">
+          जब ट्रैवल एजेंसियां अपने पर्यटकों को चित्तौड़गढ़ भेजती हैं, तो कई बार उन्हें स्थानीय ड्राइवरों, टैक्सी
+          ऑपरेटरों, गाइडों या बिचौलियों पर निर्भर रहना पड़ता है। कुछ मामलों में कमीशन आधारित रेफरल के कारण पर्यटक
+          अनवेरिफाइड सेवा प्रदाताओं तक पहुंच सकते हैं, जहां उन्हें अधिक कीमत, गलत जानकारी या खराब सेवा का सामना करना पड़
+          सकता है। इसका असर ट्रैवल एजेंसी की प्रतिष्ठा, ग्राहक संतुष्टि और ऑनलाइन रिव्यू पर भी पड़ सकता है।
+        </p>
+
+        <div class="solution-box">
+          <h3>हमारा समाधान: बेहतर समन्वित, पारदर्शी और सत्यापित स्थानीय सेवाएं</h3>
+          <div class="commit-grid">
+            <div class="commit-item">हमारी टीम द्वारा समन्वित सत्यापित स्थानीय सेवा प्रदाता।</div>
+            <div class="commit-item">लागू नियमों के अनुसार अधिकृत या सत्यापित टूर गाइड।</div>
+            <div class="commit-item">भरोसेमंद टैक्सी और ऑटो सेवाओं की पूर्व व्यवस्था।</div>
+            <div class="commit-item">तय शुल्क और शामिल सेवाओं की पहले से स्पष्ट जानकारी।</div>
+            <div class="commit-item">तयशुदा टूर में जबरदस्ती शॉपिंग स्टॉप नहीं।</div>
+            <div class="commit-item">सुझावों को प्रभावित करने वाला कोई छिपा कमीशन नहीं।</div>
+            <div class="commit-item">आगमन से प्रस्थान तक समर्पित लोकल कोऑर्डिनेशन टीम।</div>
+            <div class="commit-item">हमारे माध्यम से बुक की गई सेवाओं में शिकायत पर सहायता।</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 2: 10 MAJOR BENEFITS -->
+      <div class="sec-head">
+        <div class="sec-kicker">पार्टनर लाभ</div>
+        <h2 class="sec-title">हमारे बिजनेस पार्टनर बनने पर आपको क्या मिलेगा?</h2>
+        <p class="sec-desc">ट्रैवल एजेंसियों और टूर ऑपरेटर्स के लिए Visit Chittorgarh से जुड़ने के 10 प्रमुख फायदे।</p>
+      </div>
+
+      <div class="grid-2">
+        <div class="benefit-card">
+          <div class="benefit-icon">🌟</div>
+          <h3>1. बेहतर ग्राहक अनुभव</h3>
+          <p>आपके पर्यटकों को समन्वित और पेशेवर रूप से प्रबंधित स्थानीय पर्यटन सेवाएं मिलती हैं।</p>
+        </div>
+        <div class="benefit-card">
+          <div class="benefit-icon">🛡️</div>
+          <h3>2. आपके बिजनेस की प्रतिष्ठा की सुरक्षा</h3>
+          <p>खराब या अनवेरिफाइड स्थानीय व्यवस्थाओं से होने वाले असंतोष का जोखिम कम होता है।</p>
+        </div>
+        <div class="benefit-card">
+          <div class="benefit-icon">🧭</div>
+          <h3>3. समर्पित लोकल मैनेजमेंट</h3>
+          <p>हमारी टीम गाइड, परिवहन, होटल, भोजन और दर्शनीय स्थल का पूरा समन्वय करती है।</p>
+        </div>
+        <div class="benefit-card">
+          <div class="benefit-icon">🤝</div>
+          <h3>4. कमीशन आधारित बिजनेस अवसर</h3>
+          <p>कन्फर्म बुकिंग पर आपसी सहमति से तय कमीशन कमाने का अवसर।</p>
+        </div>
+        <div class="benefit-card">
+          <div class="benefit-icon">📋</div>
+          <h3>5. कस्टमाइज्ड कोटेशन</h3>
+          <p>पर्यटकों की संख्या, तारीख, वाहन और सेवाओं के अनुसार अलग-अलग कोटेशन।</p>
+        </div>
+        <div class="benefit-card">
+          <div class="benefit-icon">✅</div>
+          <h3>6. लोकल मैनेजमेंट की चिंता नहीं</h3>
+          <p>अलग-अलग गाइड, टैक्सी ऑपरेटर, होटल और वेंडर ढूंढने की जरूरत नहीं।</p>
+        </div>
+        <div class="benefit-card">
+          <div class="benefit-icon">🔎</div>
+          <h3>7. पारदर्शी सेवा समन्वय</h3>
+          <p>ग्राहकों को तय सेवाओं और शुल्क की स्पष्ट व ईमानदार जानकारी मिलती है।</p>
+        </div>
+        <div class="benefit-card">
+          <div class="benefit-icon">📈</div>
+          <h3>8. लंबे समय की बिजनेस पार्टनरशिप</h3>
+          <p>Visit Chittorgarh के साथ विश्वसनीय स्थानीय व्यावसायिक संबंध बनाने का अवसर।</p>
+        </div>
+        <div class="benefit-card">
+          <div class="benefit-icon">👥</div>
+          <h3>9. ग्रुप बुकिंग सपोर्ट</h3>
+          <p>परिवार, छोटे समूह या बड़े टूरिस्ट ग्रुप — हर इंक्वायरी के लिए कस्टम व्यवस्था।</p>
+        </div>
+        <div class="benefit-card">
+          <div class="benefit-icon">📞</div>
+          <h3>10. सिंगल पॉइंट ऑफ कॉन्टैक्ट</h3>
+          <p>अनेक स्थानीय प्रदाताओं के बजाय आपकी एजेंसी सिर्फ हमारी मैनेजमेंट टीम से संपर्क करती है।</p>
+        </div>
+      </div>
+
+      <!-- PREMIUM SECTION: WE TREAT YOUR CUSTOMERS LIKE OUR OWN -->
+      <div class="priority-panel"
+        style="border-color:var(--royal-gold); border-top-color:var(--royal-gold); background:linear-gradient(180deg, #fffdf8 0%, #fbf3e3 100%); margin-top:16px;">
+        <h2>आपके ग्राहक सिर्फ हमारे मेहमान नहीं,<br />हमारे अपने ग्राहक हैं।</h2>
+        <p class="priority-text">
+          Visit Chittorgarh में जब आप अपने ग्राहकों को हमारे पास भेजते हैं, तो आप हमारे ऊपर अपने बिजनेस और प्रतिष्ठा का
+          भरोसा करते हैं। हम उन्हें सिर्फ एक बुकिंग के रूप में नहीं, बल्कि अपने खुद के ग्राहकों की तरह सम्मान, अपनापन और
+          बेहतरीन आतिथ्य देते हैं। हम चाहते हैं कि वे खुद कहें:
+        </p>
+        <p class="priority-sub" style="color:var(--royal-maroon); font-size:13.2px; margin-bottom:10px;">
+          "अगर हम दोबारा चित्तौड़गढ़ आएंगे, तो बुकिंग Visit Chittorgarh से ही करवाएंगे!"
+        </p>
+        <div class="solution-box">
+          <h3>पर्यटकों के लिए हमारी विशेष प्रतिबद्धता</h3>
+          <div class="commit-grid">
+            <div class="commit-item">प्रत्येक पर्यटक को व्यक्तिगत ध्यान और सम्मान।</div>
+            <div class="commit-item">आत्मीय स्थानीय स्वागत और बेहतर आतिथ्य।</div>
+            <div class="commit-item">ईमानदार और पारदर्शी बातचीत।</div>
+            <div class="commit-item">जबरदस्ती शॉपिंग का कोई दबाव नहीं।</div>
+            <div class="commit-item">गाइड और परिवहन की उचित व्यवस्था।</div>
+            <div class="commit-item">प्रत्येक ग्राहक के समय, सुविधा और बजट का सम्मान।</div>
+          </div>
+        </div>
+        <p class="priority-text" style="margin:10px auto 0; font-weight:700; color:var(--royal-maroon);">
+          "आपके ग्राहकों को हम अपने ग्राहकों जैसा सम्मान और अनुभव देंगे, क्योंकि आपका भरोसा ही हमारी सबसे बड़ी
+          जिम्मेदारी है।"
+        </p>
+      </div>
+
+      <!-- SECTION 3: GOVERNMENT RECOGNITION -->
+      <div class="govt-panel">
+        <h3>राजस्थान सरकार द्वारा अनुमोदित स्टार्टअप — आपका स्थानीय पर्यटन पार्टनर</h3>
+        <p>
+          Visit Chittorgarh राजस्थान सरकार द्वारा अनुमोदित एक स्टार्टअप है, जो जिम्मेदार पर्यटन, पारदर्शी समन्वय और
+          बेहतर पर्यटक अनुभव के लिए प्रतिबद्ध है। हमारा उद्देश्य एक विश्वसनीय स्थानीय पर्यटन नेटवर्क बनाना और ट्रैवल
+          एजेंसियों को पेशेवर ऑन-ग्राउंड व्यवस्थाओं से सहयोग देना है।
+        </p>
+        <div class="badge-row">
+          <span class="tag-ok">✓ राजस्थान सरकार द्वारा अनुमोदित स्टार्टअप</span>
+          <span class="tag-ok">✓ पारदर्शी समन्वय</span>
+          <span class="tag-ok">✓ जिम्मेदार पर्यटन प्रतिबद्धता</span>
+        </div>
+      </div>
+
+      <!-- SECTION 4: END-TO-END RESPONSIBILITIES -->
+      <div class="sec-head">
+        <div class="sec-kicker">संपूर्ण जिम्मेदारियां</div>
+        <h2 class="sec-title">आप पर्यटक भेजिए। हमारी लोकल टीम पूरा इंतजाम करेगी।</h2>
+        <p class="sec-desc">सभी व्यवस्थाएं उपलब्धता और कन्फर्म बुकिंग की आवश्यकताओं के अनुसार समन्वित की जाती हैं।</p>
+      </div>
+
+      <div class="grid-4">
+        <div class="svc-chip">• पर्यटकों का स्वागत व समन्वय</div>
+        <div class="svc-chip">• सत्यापित / अधिकृत टूर गाइड</div>
+        <div class="svc-chip">• टैक्सी व AC सेडान व्यवस्था</div>
+        <div class="svc-chip">• ऑटो रिक्शा व्यवस्था</div>
+        <div class="svc-chip">• होटल व ठहरने की सहायता</div>
+        <div class="svc-chip">• भोजन व डाइनिंग व्यवस्था</div>
+        <div class="svc-chip">• चित्तौड़गढ़ दुर्ग भ्रमण</div>
+        <div class="svc-chip">• दुर्ग प्रवेश टिकट सहायता</div>
+        <div class="svc-chip">• लाइट एंड साउंड शो टिकट</div>
+        <div class="svc-chip">• सांवरिया जी तीनों मंदिर दर्शन</div>
+        <div class="svc-chip">• स्थानीय परिवहन</div>
+        <div class="svc-chip">• कस्टमाइज्ड ट्रिप प्लानिंग</div>
+        <div class="svc-chip">• ग्रुप टूर मैनेजमेंट</div>
+        <div class="svc-chip">• पर्यटक सहायता व समन्वय</div>
+      </div>
+
+      <!-- SECTION 5: CUSTOM QUOTATION (NO PUBLIC PRICES) -->
+      <div class="sec-head">
+        <div class="sec-kicker">कोई फिक्स्ड पब्लिक B2B दर नहीं</div>
+        <h2 class="sec-title">हर यात्रा अलग है। हर कोटेशन कस्टमाइज्ड है।</h2>
+        <p class="sec-desc">हम समझते हैं कि हर ट्रैवल पार्टनर की जरूरतें अलग होती हैं। नीचे दी गई जानकारी साझा करें —
+          हमारी टीम आपके लिए कस्टमाइज्ड ट्रिप प्लान और कमर्शियल कोटेशन तैयार करेगी।</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="req-chip">👥 पर्यटकों की संख्या (2, 10, 20, 50+)</div>
+        <div class="req-chip">📅 आगमन और प्रस्थान की तारीख</div>
+        <div class="req-chip">🌙 कितने दिन और रात की यात्रा</div>
+        <div class="req-chip">🚗 वाहनों की आवश्यकता</div>
+        <div class="req-chip">🏨 होटल की पसंद</div>
+        <div class="req-chip">🍽️ भोजन की आवश्यकता</div>
+        <div class="req-chip">🧭 गाइड की आवश्यकता</div>
+        <div class="req-chip">🏰 घूमने के स्थान</div>
+        <div class="req-chip">✨ ग्राहक की विशेष जरूरतें</div>
+      </div>
+
+      <div class="callout-bar">
+        कोई फिक्स्ड पब्लिक B2B रेट नहीं। सभी पार्टनर कोटेशन, कमीशन प्रतिशत और व्यावसायिक शर्तें आपसी चर्चा से अलग-अलग तय
+        की जाएंगी।
+      </div>
+
+      <!-- SECTION 6: PARTNER BUSINESS MODEL -->
+      <div class="sec-head">
+        <div class="sec-kicker">सरल सहयोग प्रक्रिया</div>
+        <h2 class="sec-title">आप इंक्वायरी लाएं। हम स्थानीय अनुभव दें। दोनों बिजनेस बढ़ें।</h2>
+      </div>
+
+      <div class="grid-5">
+        <div class="step-card"><span class="step-num">1</span>
+          <h4>इंक्वायरी भेजें</h4>
+          <p>आप वास्तविक ग्राहक इंक्वायरी हमें साझा करें।</p>
+        </div>
+        <div class="step-card"><span class="step-num">2</span>
+          <h4>कस्टम कोटेशन</h4>
+          <p>हम कस्टमाइज्ड ट्रिप प्लान व कोटेशन तैयार करेंगे।</p>
+        </div>
+        <div class="step-card"><span class="step-num">3</span>
+          <h4>शर्तें तय करें</h4>
+          <p>सेवाएं, कीमत और कमीशन आपसी सहमति से तय करें।</p>
+        </div>
+        <div class="step-card"><span class="step-num">4</span>
+          <h4>हम संभालेंगे</h4>
+          <p>हमारी टीम कन्फर्म व्यवस्थाओं का समन्वय करेगी।</p>
+        </div>
+        <div class="step-card"><span class="step-num">5</span>
+          <h4>कमीशन व ग्रोथ</h4>
+          <p>तय शर्तों के अनुसार कमीशन प्राप्त करें।</p>
+        </div>
+      </div>
+
+      <!-- SECTION 7: CUSTOMER REVIEWS & MUTUAL REPUTATION -->
+      <div class="sec-head">
+        <div class="sec-kicker">विश्वास और दीर्घकालिक ब्रांड वैल्यू</div>
+        <h2 class="sec-title">बेहतर अनुभव। खुश ग्राहक। मजबूत व्यावसायिक प्रतिष्ठा।</h2>
+      </div>
+
+      <div class="reputation-box">
+        <p>
+          आपकी ट्रैवल एजेंसी ने अपना ब्रांड और ग्राहक भरोसा बनाने के लिए कड़ी मेहनत की है। जब आपके ग्राहक चित्तौड़गढ़
+          आएं, तो हम उस भरोसे को बनाए रखने में आपकी मदद करना चाहते हैं।
+        </p>
+        <p>
+          बेहतर स्थानीय समन्वय, पारदर्शी संवाद और विश्वसनीय सेवाओं से संतुष्ट ग्राहक आपकी एजेंसी और Visit Chittorgarh
+          दोनों के लिए वास्तविक सकारात्मक रिव्यू, रेफरल और दोबारा बुकिंग में योगदान दे सकते हैं।
+        </p>
+        <p style="color:var(--royal-maroon); font-weight:800; margin-top:6px;">
+          "आपकी प्रतिष्ठा हमारे लिए महत्वपूर्ण है क्योंकि हमारी टीम द्वारा समन्वित सेवाओं के दौरान आपके ग्राहक हमारी
+          जिम्मेदारी हैं।"
+        </p>
+      </div>
+
+      <!-- FINAL CTA -->
+      <div class="cta-panel">
+        <h3>आइए, एक भरोसेमंद बिजनेस पार्टनरशिप की शुरुआत करें!</h3>
+        <p>
+          आप हमें अपने पर्यटकों की इंक्वायरी, यात्रियों की संख्या और ट्रिप की जरूरतें भेजिए। हम आपके लिए कस्टमाइज्ड
+          कोटेशन तैयार करेंगे और कन्फर्म स्थानीय व्यवस्थाओं का पूरा समन्वय करेंगे।
+        </p>
+        <div class="cta-tagline">आपके ग्राहक। आपकी प्रतिष्ठा। चित्तौड़गढ़ में स्थानीय व्यवस्था की जिम्मेदारी हमारी।
+        </div>
+        <div class="cta-btns">
+          <a class="cta-btn wa"
+            href="https://wa.me/917597451057?text=Namaste!%20Hum%20Visit%20Chittorgarh%20ke%20saath%20ek%20bharosemand%20B2B%20Business%20Partnership%20shuru%20karna%20chahte%20hain."
+            target="_blank">💬 WhatsApp पार्टनरशिप टीम</a>
+          <a class="cta-btn"
+            href="https://wa.me/917597451057?text=Namaste!%20Humein%20Chittorgarh%20tour%20ke%20liye%20customised%20B2B%20quotation%20chahiye."
+            target="_blank">कस्टम कोटेशन मांगें</a>
+          <a class="cta-btn" href="https://www.visitchittorgarh.in/" target="_blank">आधिकारिक वेबसाइट देखें</a>
+        </div>
+      </div>
+
+    </div>
+
+    <footer class="footer">
+      <div class="footer-contact">
+        कॉल / व्हाट्सएप: <a href="tel:+917597451057">+91 75974 51057</a> &nbsp;|&nbsp;
+        वेबसाइट: <a href="https://www.visitchittorgarh.in/" target="_blank">www.visitchittorgarh.in</a>
+      </div>
+      <div class="managed-pill">
+        <img src="/chittortech_logo.png" alt="ChittorTech Logo" class="managed-logo" />
+        <span>प्रबंधन एवं संचालन: <strong>ChittorTech</strong></span>
+      </div>
+    </footer>
+
+  </main>
+
+  <script>
+    const covers = {
+      agency: {
+        pill: '🤝 B2B पार्टनरशिप प्रस्ताव • टूर एवं ट्रैवल एजेंसियां',
+        title: 'आपके ग्राहक, आपकी प्रतिष्ठा<br />और हमारी जिम्मेदारी।',
+        sub: 'अनवेरिफाइड स्थानीय व्यवस्थाओं के भरोसे अपने ग्राहकों का अनुभव जोखिम में न डालें। चित्तौड़गढ़ में बेहतर स्थानीय पर्यटन व्यवस्था के लिए Visit Chittorgarh के साथ जुड़ें।',
+        desc: 'आप अपने बिजनेस और ग्राहकों पर ध्यान दीजिए। चित्तौड़गढ़ में कन्फर्म की गई गाइड, टैक्सी, ऑटो, होटल, खाना और दुर्ग भ्रमण की स्थानीय व्यवस्थाओं का प्रबंधन हमारी समर्पित टीम संभालेगी।'
+      },
+      operator: {
+        pill: '🗺️ B2B सहयोग • टूर ऑपरेटर एवं ट्रैवल एजेंट',
+        title: 'आपके राजस्थान पैकेज,<br />हमारी विश्वसनीय ग्राउंड टीम।',
+        sub: 'चित्तौड़गढ़ में पेशेवर स्थानीय व्यवस्थाओं के साथ अपने ब्रांड की प्रतिष्ठा सुरक्षित रखें।',
+        desc: 'हमें अपनी चित्तौड़गढ़ की जरूरतें भेजें — हमारी समर्पित टीम एक ही संपर्क से गाइड, परिवहन, स्टे, भोजन और दर्शनीय स्थल की पूरी व्यवस्था कस्टम कोटेशन के साथ संभालेगी।'
+      },
+      hotel: {
+        pill: '🏨 हॉस्पिटैलिटी पार्टनरशिप • होटल एवं रिसॉर्ट',
+        title: 'अपने मेहमानों को दें बेहतरीन अनुभव,<br />चित्तौड़गढ़ भ्रमण की जिम्मेदारी हमारी।',
+        sub: 'होटल, रिसॉर्ट एवं हेरिटेज प्रॉपर्टीज़ के लिए भरोसेमंद कॉन्सियर्ज सहयोग।',
+        desc: 'अपने मेहमानों को सत्यापित गाइड, टैक्सी, ऑटो रिक्शा, सांवरिया जी दर्शन और लाइट एंड साउंड शो सहायता उपलब्ध कराएं — पारदर्शी संवाद और आपसी सहमति से तय पार्टनरशिप शर्तों के साथ।'
+      },
+      corporate: {
+        pill: '🎓 ग्रुप पार्टनरशिप • कॉर्पोरेट, स्कूल एवं धार्मिक समूह',
+        title: 'बड़े ग्रुप टूर का सुव्यवस्थित प्रबंधन,<br />आगमन से प्रस्थान तक एक ही टीम।',
+        sub: 'परिवार, छोटे समूह और 50+ यात्रियों के लिए कस्टमाइज्ड समन्वय।',
+        desc: 'अपनी यात्री संख्या और यात्रा कार्यक्रम भेजें — हमारी टीम कस्टम कोटेशन के साथ ठहरने, भोजन, परिवहन और गाइड की कन्फर्म व्यवस्था संभालेगी।'
+      }
+    };
+
+    function setCover(key, btn) {
+      document.querySelectorAll('.cover-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const c = covers[key];
+      document.getElementById('cover-pill').textContent = c.pill;
+      document.getElementById('cover-title').innerHTML = c.title;
+      document.getElementById('cover-sub').textContent = c.sub;
+      document.getElementById('cover-desc').textContent = c.desc;
+    }
+  </script>
+</body>
+
+</html>

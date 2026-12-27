@@ -1,0 +1,1311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Visit Chittorgarh — Official Digital Tour Brochure</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --royal-dark: #14110f;
+      --royal-maroon: #4a1219;
+      --royal-gold: #c8963e;
+      --royal-gold-light: #e7c57b;
+      --royal-cream: #fbf7ef;
+      --card-bg: #ffffff;
+      --text-main: #221c16;
+      --text-muted: #5c5247;
+      --border-soft: #e6dac3;
+      --emerald: #0f5c41;
+      --emerald-bg: #eef9f4;
+      --emerald-border: #b8e2d0;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', sans-serif;
+      background: linear-gradient(135deg, #efe7d8 0%, #e4d8c3 100%);
+      color: var(--text-main);
+      padding: 20px 14px 40px;
+      line-height: 1.5;
+    }
+
+    /* Top Control Toolbar */
+    .toolbar {
+      max-width: 960px;
+      margin: 0 auto 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .lang-toggle {
+      display: inline-flex;
+      background: #fff;
+      border: 1px solid var(--border-soft);
+      border-radius: 999px;
+      padding: 4px;
+      box-shadow: 0 4px 12px rgba(20, 17, 15, 0.08);
+    }
+
+    .lang-btn {
+      border: none;
+      background: transparent;
+      padding: 7px 18px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 13px;
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .lang-btn.active {
+      background: linear-gradient(135deg, var(--royal-maroon), #2c0b10);
+      color: var(--royal-gold-light);
+      box-shadow: 0 2px 8px rgba(74, 18, 25, 0.28);
+    }
+
+    .print-btn {
+      border: none;
+      background: linear-gradient(135deg, #1b1612, #32271e);
+      color: var(--royal-gold-light);
+      padding: 9px 20px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 13px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 6px 16px rgba(20, 17, 15, 0.2);
+      transition: transform 0.15s ease;
+    }
+
+    .print-btn:hover { transform: translateY(-1px); }
+
+    /* Main Brochure Sheet */
+    .sheet {
+      max-width: 960px;
+      margin: 0 auto;
+      background: var(--royal-cream);
+      border-radius: 20px;
+      overflow: hidden;
+      border: 1.5px solid var(--royal-gold);
+      box-shadow: 0 24px 60px rgba(20, 17, 15, 0.18);
+    }
+
+    /* Royal Hero Header */
+    .hero {
+      position: relative;
+      background:
+        radial-gradient(circle at 80% 20%, rgba(200, 150, 62, 0.28), transparent 48%),
+        radial-gradient(circle at 12% 85%, rgba(200, 150, 62, 0.18), transparent 40%),
+        linear-gradient(145deg, #1d1410 0%, #3d1218 52%, #19130f 100%);
+      color: #fff;
+      padding: 34px 36px 28px;
+      border-bottom: 4px solid var(--royal-gold);
+      text-align: center;
+    }
+
+    .hero-top {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+
+    .brand-lockup {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .hero-logo {
+      width: 78px;
+      height: 78px;
+      border-radius: 16px;
+      object-fit: cover;
+      border: 2px solid var(--royal-gold-light);
+      background: #fff;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+      flex-shrink: 0;
+    }
+
+    .unesco-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(231, 197, 123, 0.16);
+      border: 1px solid rgba(231, 197, 123, 0.55);
+      color: var(--royal-gold-light);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.9px;
+      text-transform: uppercase;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 7px;
+    }
+
+    .hero-title {
+      font-family: 'Cinzel', 'Noto Sans Devanagari', serif;
+      font-size: 32px;
+      font-weight: 800;
+      letter-spacing: 0.6px;
+      line-height: 1.15;
+      color: #fff;
+    }
+
+    .hero-subtitle {
+      font-family: 'Cinzel', 'Noto Sans Devanagari', serif;
+      font-size: 13.5px;
+      color: var(--royal-gold-light);
+      margin-top: 4px;
+      letter-spacing: 0.5px;
+    }
+
+    .hero-desc {
+      font-size: 13.5px;
+      color: rgba(255, 248, 236, 0.88);
+      max-width: 740px;
+      margin: 0 auto 18px;
+      line-height: 1.55;
+      text-align: center;
+    }
+
+    /* Quick Links Bar */
+    .quick-badges {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .hero-link-pill {
+      text-decoration: none;
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 6px 13px;
+      border-radius: 999px;
+      color: #fff;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+    }
+
+    .hero-link-pill.wa {
+      background: #1fa855;
+      border-color: #34c76f;
+      color: #fff;
+    }
+
+    /* Stats Strip */
+    .stats-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    .stat-box {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(231, 197, 123, 0.35);
+      border-radius: 12px;
+      padding: 11px 10px;
+      text-align: center;
+      backdrop-filter: blur(4px);
+    }
+
+    .stat-val {
+      font-family: 'Cinzel', 'Plus Jakarta Sans', sans-serif;
+      font-size: 19px;
+      font-weight: 800;
+      color: var(--royal-gold-light);
+      line-height: 1.1;
+    }
+
+    .stat-label {
+      font-size: 11px;
+      color: rgba(255, 248, 236, 0.85);
+      margin-top: 3px;
+      font-weight: 600;
+    }
+
+    /* Govt Recognition Banner */
+    .govt-bar {
+      background: linear-gradient(90deg, #fff5de 0%, #f9ebd0 50%, #fff5de 100%);
+      border-bottom: 1px solid #e1cb9e;
+      padding: 12px 32px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      gap: 8px;
+    }
+
+    .govt-text {
+      font-size: 12.5px;
+      color: #3e280d;
+      font-weight: 700;
+    }
+
+    .govt-text span {
+      color: var(--royal-maroon);
+      font-weight: 800;
+    }
+
+    .govt-tags {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .verified-tag {
+      font-size: 11px;
+      font-weight: 800;
+      color: var(--emerald);
+      background: var(--emerald-bg);
+      border: 1px solid var(--emerald-border);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    /* Content Body */
+    .content {
+      padding: 26px 32px 24px;
+    }
+
+    .section-head {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      gap: 10px;
+      margin: 22px 0 12px;
+      padding-bottom: 7px;
+      border-bottom: 2px solid var(--border-soft);
+    }
+
+    .section-head:first-child { margin-top: 0; }
+
+    .sec-num {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: linear-gradient(135deg, var(--royal-maroon), #2b0c10);
+      color: var(--royal-gold-light);
+      font-weight: 800;
+      font-size: 13px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .sec-title {
+      font-family: 'Cinzel', 'Noto Sans Devanagari', serif;
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--royal-maroon);
+      letter-spacing: 0.2px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+    }
+
+    .pkg-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border-soft);
+      border-radius: 14px;
+      padding: 16px 18px;
+      box-shadow: 0 6px 18px rgba(34, 28, 22, 0.05);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .pkg-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 3.5px;
+      background: linear-gradient(90deg, var(--royal-gold), var(--royal-maroon));
+    }
+
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .card-title {
+      font-size: 14.5px;
+      font-weight: 800;
+      color: var(--text-main);
+      line-height: 1.3;
+    }
+
+    .card-sub {
+      font-size: 11.5px;
+      color: var(--text-muted);
+      font-weight: 600;
+      margin-top: 2px;
+    }
+
+    .badge-incl {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 10.5px;
+      font-weight: 800;
+      color: var(--emerald);
+      background: var(--emerald-bg);
+      border: 1px solid var(--emerald-border);
+      padding: 3px 8px;
+      border-radius: 999px;
+      margin-top: 8px;
+    }
+
+    .price-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 6.5px 0;
+      border-bottom: 1px dashed #eadfce;
+      font-size: 12.8px;
+    }
+
+    .price-row:last-of-type { border-bottom: none; }
+
+    .price-val {
+      font-weight: 800;
+      color: var(--royal-maroon);
+      background: #fbf3e3;
+      padding: 2px 9px;
+      border-radius: 6px;
+      border: 1px solid #ebd5ab;
+      white-space: nowrap;
+      font-size: 12.5px;
+    }
+
+    .places-box {
+      margin-top: 10px;
+      padding: 8px 10px;
+      background: #faf6ee;
+      border-radius: 8px;
+      font-size: 11.4px;
+      color: var(--text-muted);
+      line-height: 1.48;
+      border-left: 3px solid var(--royal-gold);
+    }
+
+    .cat-strip {
+      margin-top: 10px;
+      padding: 8px 14px;
+      background: #f5ecdc;
+      border: 1px solid #e4d1ad;
+      border-radius: 10px;
+      font-size: 12.2px;
+      color: var(--text-main);
+      font-weight: 600;
+      text-align: center;
+    }
+
+    /* Info + Payment Terms Boxes */
+    .info-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 14px;
+      margin-top: 18px;
+    }
+
+    .note-box {
+      background: #fff9ec;
+      border: 1px solid #e6cb91;
+      border-left: 4px solid var(--royal-gold);
+      border-radius: 12px;
+      padding: 14px 16px;
+      font-size: 12px;
+      color: #46351a;
+    }
+
+    .payment-box {
+      background: var(--emerald-bg);
+      border: 1px solid var(--emerald-border);
+      border-left: 4px solid var(--emerald);
+      border-radius: 12px;
+      padding: 14px 16px;
+      font-size: 12px;
+      color: #133c2d;
+    }
+
+    .box-title {
+      font-weight: 800;
+      font-size: 13px;
+      margin-bottom: 6px;
+      color: inherit;
+    }
+
+    .box-list {
+      padding-left: 16px;
+      display: grid;
+      gap: 4px;
+      line-height: 1.45;
+    }
+
+    /* CTA Bar */
+    .cta-bar {
+      margin-top: 18px;
+      background: linear-gradient(135deg, #2a1014 0%, #4b151d 100%);
+      border: 1px solid var(--royal-gold);
+      border-radius: 14px;
+      padding: 16px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      gap: 10px;
+      color: #fff;
+    }
+
+    .cta-text strong {
+      display: block;
+      font-size: 14.5px;
+      color: var(--royal-gold-light);
+    }
+
+    .cta-text span {
+      font-size: 12px;
+      color: rgba(255, 248, 236, 0.85);
+    }
+
+    .cta-btn {
+      text-decoration: none;
+      background: #1fa855;
+      color: #fff;
+      font-weight: 800;
+      font-size: 12.8px;
+      padding: 10px 18px;
+      border-radius: 999px;
+      box-shadow: 0 6px 14px rgba(0, 0, 0, 0.25);
+      white-space: nowrap;
+    }
+
+    /* Footer */
+    .footer {
+      background: var(--royal-dark);
+      color: #f3ead8;
+      padding: 18px 32px;
+      text-align: center;
+      border-top: 3px solid var(--royal-gold);
+    }
+
+    .footer-contact {
+      font-size: 13.5px;
+      font-weight: 700;
+      margin-bottom: 10px;
+      letter-spacing: 0.2px;
+    }
+
+    .footer-contact a {
+      color: var(--royal-gold-light);
+      text-decoration: none;
+    }
+
+    .managed-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(231, 197, 123, 0.35);
+      border-radius: 999px;
+      padding: 6px 15px 6px 8px;
+      font-size: 12px;
+      color: #efe5d1;
+    }
+
+    .managed-logo {
+      height: 22px;
+      width: auto;
+      background: #fff;
+      border-radius: 6px;
+      padding: 2px 5px;
+    }
+
+    /* Center-aligned rich sections */
+    .centered-block {
+      margin-top: 22px;
+      text-align: center;
+    }
+
+    .centered-intro {
+      font-size: 12.6px;
+      color: var(--text-muted);
+      max-width: 780px;
+      margin: 0 auto 14px;
+      line-height: 1.55;
+    }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 11px;
+      text-align: center;
+    }
+
+    .why-card {
+      background: #fff;
+      border: 1px solid var(--border-soft);
+      border-radius: 12px;
+      padding: 13px 12px;
+      box-shadow: 0 4px 12px rgba(34, 28, 22, 0.04);
+    }
+
+    .why-card.span-3 {
+      grid-column: 1 / -1;
+      background: #fcf6e9;
+      border-color: #e4cfa3;
+    }
+
+    .why-card h3 {
+      font-size: 12.8px;
+      font-weight: 800;
+      color: var(--royal-maroon);
+      margin-bottom: 4px;
+    }
+
+    .why-card p {
+      font-size: 11.4px;
+      color: var(--text-muted);
+      line-height: 1.45;
+    }
+
+    .promise-box {
+      margin-top: 14px;
+      background: linear-gradient(135deg, #2b1015 0%, #4d161f 100%);
+      color: #fff;
+      border: 1.5px solid var(--royal-gold);
+      border-radius: 14px;
+      padding: 18px 24px;
+      text-align: center;
+    }
+
+    .promise-box h3 {
+      font-family: 'Cinzel', 'Noto Sans Devanagari', serif;
+      font-size: 16px;
+      color: var(--royal-gold-light);
+      margin-bottom: 6px;
+    }
+
+    .promise-box p {
+      font-size: 12.4px;
+      color: rgba(255, 248, 236, 0.92);
+      max-width: 760px;
+      margin: 0 auto 6px;
+      line-height: 1.5;
+    }
+
+    .promise-tag {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--royal-gold-light);
+      margin-top: 8px;
+    }
+
+    .safety-box {
+      margin-top: 20px;
+      background: #fff7f4;
+      border: 1.5px solid #e6b8ac;
+      border-radius: 14px;
+      padding: 18px 22px;
+      text-align: center;
+    }
+
+    .safety-pill {
+      display: inline-block;
+      background: #8f1d1d;
+      color: #fff;
+      font-size: 10.5px;
+      font-weight: 800;
+      letter-spacing: 0.7px;
+      text-transform: uppercase;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+
+    .safety-box h3 {
+      font-family: 'Cinzel', 'Noto Sans Devanagari', serif;
+      font-size: 17px;
+      color: #6b1515;
+      margin-bottom: 4px;
+    }
+
+    .safety-sub {
+      font-size: 11.8px;
+      font-weight: 700;
+      color: #8f1d1d;
+      margin-bottom: 8px;
+    }
+
+    .safety-desc {
+      font-size: 11.8px;
+      color: #4f2a24;
+      max-width: 800px;
+      margin: 0 auto 12px;
+      line-height: 1.5;
+    }
+
+    .commit-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 6px 14px;
+      text-align: left;
+      max-width: 780px;
+      margin: 0 auto 14px;
+      background: #fff;
+      border: 1px solid #f0d0c7;
+      border-radius: 10px;
+      padding: 11px 16px;
+      font-size: 11.5px;
+      color: #3f221e;
+    }
+
+    .commit-item::before {
+      content: '✓ ';
+      color: var(--emerald);
+      font-weight: 800;
+    }
+
+    .safety-links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .safety-btn {
+      text-decoration: none;
+      font-size: 11px;
+      font-weight: 800;
+      padding: 7px 14px;
+      border-radius: 999px;
+      border: 1px solid #8f1d1d;
+      color: #8f1d1d;
+      background: #fff;
+    }
+
+    .safety-btn.primary {
+      background: #1fa855;
+      border-color: #1fa855;
+      color: #fff;
+    }
+
+    .protection-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-top: 12px;
+      text-align: center;
+    }
+
+    .prot-card {
+      background: #fff;
+      border: 1px solid var(--border-soft);
+      border-top: 3px solid var(--emerald);
+      border-radius: 11px;
+      padding: 12px 11px;
+    }
+
+    .prot-card h4 {
+      font-size: 11.6px;
+      font-weight: 800;
+      color: var(--emerald);
+      margin-bottom: 4px;
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+    }
+
+    .prot-card p {
+      font-size: 11.1px;
+      color: var(--text-muted);
+      line-height: 1.42;
+    }
+
+    /* Print Styling — Exact Clean A4 (No Browser Date/URL/Header/Footer) */
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    @media print {
+      body {
+        background: var(--royal-cream);
+        padding: 0;
+        margin: 0;
+        font-size: 92%;
+      }
+      .toolbar { display: none !important; }
+      .sheet {
+        max-width: 100%;
+        width: 100%;
+        border-radius: 0;
+        box-shadow: none;
+        border: none;
+      }
+      .hero { padding: 48px 36px 40px; }
+      .hero-logo { width: 88px; height: 88px; }
+      .govt-bar { padding: 18px 32px; }
+      .content { padding: 18px 28px 14px; }
+      .section-head { margin: 16px 0 10px; padding-bottom: 6px; break-after: avoid; page-break-after: avoid; }
+      .pkg-card { padding: 15px 16px; }
+      .price-row { padding: 7px 0; }
+      .places-box { margin-top: 10px; padding: 9px 11px; }
+      .cat-strip { margin-top: 12px; padding: 9px 14px; }
+      .info-grid { margin-top: 14px; gap: 12px; }
+      .note-box, .payment-box { padding: 11px 14px; }
+      .centered-block { margin-top: 14px; }
+      .why-grid { gap: 9px; }
+      .why-card { padding: 10px 11px; }
+      .promise-box { margin-top: 12px; padding: 13px 20px; }
+      .safety-box { margin-top: 14px; padding: 14px 20px; }
+      .protection-grid { gap: 9px; margin-top: 10px; }
+      .prot-card { padding: 10px 10px; }
+      .cta-bar { margin-top: 14px; padding: 13px 18px; }
+      .footer { padding: 12px 26px; }
+      .page-break { page-break-before: always; break-before: page; }
+      .why-card, .prot-card, .promise-box, .safety-box, .pkg-card, .info-grid, .note-box, .payment-box, .cta-bar {
+        break-inside: avoid !important;
+        page-break-inside: avoid !important;
+      }
+      * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+    }
+
+    @media (max-width: 680px) {
+      .hero { padding: 24px 20px; }
+      .hero-title { font-size: 24px; }
+      .stats-strip { grid-template-columns: repeat(2, 1fr); }
+      .grid-2, .info-grid, .why-grid, .protection-grid, .commit-grid { grid-template-columns: 1fr; }
+      .why-card.span-3 { grid-column: auto; }
+      .content { padding: 20px 18px; }
+      .govt-bar, .footer { padding-left: 18px; padding-right: 18px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Toolbar -->
+  <div class="toolbar">
+    <div class="lang-toggle" role="tablist" aria-label="Language Switcher">
+      <button class="lang-btn active" id="btn-en" onclick="setLanguage('en')">🇬🇧 English</button>
+      <button class="lang-btn" id="btn-hi" onclick="setLanguage('hi')">🇮🇳 हिंदी</button>
+    </div>
+    <button class="print-btn" onclick="window.print()">
+      🖨️ <span data-i18n="printBtn">Download / Print PDF</span>
+    </button>
+  </div>
+
+  <!-- Brochure Sheet -->
+  <main class="sheet">
+
+    <!-- Royal Hero Section -->
+    <header class="hero">
+      <div class="hero-top">
+        <div class="brand-lockup">
+          <img src="/chittorgarh-tourism-logo.png" alt="Visit Chittorgarh Logo" class="hero-logo" />
+          <div>
+            <div class="unesco-pill" data-i18n="unesco">🏛️ UNESCO World Heritage Site • Rajasthan</div>
+            <h1 class="hero-title" data-i18n="brandTitle">Visit Chittorgarh</h1>
+            <p class="hero-subtitle" data-i18n="brandTagline">The Citadel of Valor, Sacrifice &amp; Eternal Glory</p>
+          </div>
+        </div>
+        <div class="quick-badges">
+          <a class="hero-link-pill" href="https://www.visitchittorgarh.in/service/taxi" target="_blank" data-i18n="linkTaxi">🚕 Taxi</a>
+          <a class="hero-link-pill" href="https://www.visitchittorgarh.in/stays" target="_blank" data-i18n="linkStays">🏨 Stays</a>
+          <a class="hero-link-pill wa" href="https://wa.me/917597451057?text=Namaste!%20I%20am%20inquiring%20about%20Chittorgarh%20Fort%20Tour%20and%20Taxi%20from%20VisitChittorgarh.in" target="_blank" data-i18n="linkWa">💬 WhatsApp Us</a>
+        </div>
+      </div>
+
+      <p class="hero-desc" data-i18n="heroDesc">
+        Experience India's largest fort with authorized Mewari historians, curated heritage stays, sanitized private taxi transfers &amp; genuine local hospitality.
+      </p>
+
+      <div class="stats-strip">
+        <div class="stat-box">
+          <div class="stat-val">700+</div>
+          <div class="stat-label" data-i18n="stat1">Acres Citadel</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val">100%</div>
+          <div class="stat-label" data-i18n="stat2">Govt. Guides</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val">24/7</div>
+          <div class="stat-label" data-i18n="stat3">Ground Support</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val">4.9★</div>
+          <div class="stat-label" data-i18n="stat4">Traveler Rating</div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Official Government Recognition Bar -->
+    <div class="govt-bar">
+      <div class="govt-text" data-i18n="govtText">
+        <span>Official Government Recognition:</span> We Are a Rajasthan Government Approved Startup — Authorized Heritage &amp; Travel Concierge
+      </div>
+      <div class="govt-tags">
+        <span class="verified-tag" data-i18n="badgeGovt">✓ Govt. Approved</span>
+        <span class="verified-tag" data-i18n="badgeLocal">✓ Verified Local Desk</span>
+      </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="content">
+
+      <!-- Section 1: Tour Guides -->
+      <div class="section-head">
+        <span class="sec-num">1</span>
+        <h2 class="sec-title" data-i18n="sec1Title">Authorized Tour Guide Packages (Starting ₹999)</h2>
+      </div>
+
+      <div class="grid-2">
+        <div class="pkg-card">
+          <div class="card-header">
+            <div>
+              <div class="card-title" data-i18n="g1Title">Complete Visit</div>
+              <div class="card-sub" data-i18n="g1Sub">Approx. 3 Hrs • 11 Major Places</div>
+            </div>
+          </div>
+          <div class="price-row"><span data-i18n="pax1">1 to 5 Guests</span><span class="price-val">₹1,350/-</span></div>
+          <div class="price-row"><span data-i18n="pax2">6 to 15 Guests</span><span class="price-val">₹1,550/-</span></div>
+          <div class="price-row"><span data-i18n="pax3">16 to 35 Guests</span><span class="price-val">₹1,750/-</span></div>
+          <div class="places-box" data-i18n="g1Places">
+            <strong>Places:</strong> Kumbha Shyam Temple, Meera Temple, Victory Tower, Water Reservoir, Johar Place, Shiva Temple, Padmini Palace, Suraj Pole, Kirti Stambh, Jain Temple, Hastha Kala Kendra.
+          </div>
+        </div>
+
+        <div class="pkg-card">
+          <div class="card-header">
+            <div>
+              <div class="card-title" data-i18n="g2Title">Short Time Visit</div>
+              <div class="card-sub" data-i18n="g2Sub">Approx. 2 Hrs • 7 Important Places</div>
+            </div>
+          </div>
+          <div class="price-row"><span data-i18n="pax1">1 to 5 Guests</span><span class="price-val">₹1,050/-</span></div>
+          <div class="price-row"><span data-i18n="pax2">6 to 15 Guests</span><span class="price-val">₹1,250/-</span></div>
+          <div class="price-row"><span data-i18n="pax3">16 to 35 Guests</span><span class="price-val">₹1,450/-</span></div>
+          <div class="places-box" data-i18n="g2Places">
+            <strong>Places:</strong> View Point, Victory Tower, Johar Place, Shiva Temple, Water Reservoir, Padmini Palace, Hastha Kala Kendra.
+          </div>
+        </div>
+      </div>
+
+      <div class="cat-strip" data-i18n="catRates">
+        Category Starting Rates: Local Level Guide from <strong>₹999</strong> &nbsp;•&nbsp; State Level Guide from <strong>₹1,500</strong>
+      </div>
+
+      <!-- Section 2: Taxi & Auto -->
+      <div class="section-head page-break">
+        <span class="sec-num">2</span>
+        <h2 class="sec-title" data-i18n="sec2Title">AC Sedan Taxi &amp; Auto Rickshaw Services</h2>
+      </div>
+
+      <div class="grid-2">
+        <div class="pkg-card">
+          <div class="card-header">
+            <div>
+              <div class="card-title" data-i18n="taxiTitle">AC Sedan Taxi</div>
+              <div class="card-sub" data-i18n="taxiSub">Starting from ₹1,699</div>
+            </div>
+          </div>
+          <div class="price-row"><span data-i18n="t1">Chittorgarh Fort Visit (3 Hrs)</span><span class="price-val">₹1,699</span></div>
+          <div class="price-row"><span data-i18n="t2">Sanwariya Ji (3 Temples)</span><span class="price-val">₹2,100</span></div>
+          <div class="price-row"><span data-i18n="t3">Full-Day Fort + Sanwariya Ji</span><span class="price-val">₹3,100</span></div>
+          <div class="price-row"><span data-i18n="t4">Udaipur Drop (City / Airport)</span><span class="price-val">₹2,600</span></div>
+          <div class="badge-incl" data-i18n="tollBadge">✓ Toll Taxes &amp; Parking Included at All Places</div>
+        </div>
+
+        <div class="pkg-card">
+          <div class="card-header">
+            <div>
+              <div class="card-title" data-i18n="autoTitle">Auto Rickshaw Services</div>
+              <div class="card-sub" data-i18n="autoSub">Starting from ₹699</div>
+            </div>
+          </div>
+          <div class="price-row"><span data-i18n="a1">Fort Visit (2 Passengers)</span><span class="price-val">₹699</span></div>
+          <div class="price-row"><span data-i18n="a2">Fort Visit (4–6 Passengers)</span><span class="price-val">₹1,099</span></div>
+          <div class="price-row"><span data-i18n="a3">Sanwariya Ji (Max 4 Pax)</span><span class="price-val">₹1,799</span></div>
+          <div class="badge-incl" data-i18n="tollBadge">✓ Toll Taxes &amp; Parking Included at All Places</div>
+        </div>
+      </div>
+
+      <!-- Important Note & Payment Terms -->
+      <div class="info-grid">
+        <div class="note-box">
+          <div class="box-title" data-i18n="noteTitle">⚠️ Important Note</div>
+          <ul class="box-list" data-i18n="noteList">
+            <li>All prices shown above are <strong>starting rates</strong> and may vary depending on season, tourist rush, and availability.</li>
+            <li><strong>Toll taxes and parking at all places are INCLUDED</strong> in all cab, taxi &amp; auto packages.</li>
+            <li>Monument <strong>entry tickets are NOT included</strong> (charged separately).</li>
+            <li>Extra charges apply for language-specific guides (other than Hindi/English).</li>
+            <li><strong>Zero Forced Shopping • 100% Transparent Pricing</strong></li>
+          </ul>
+        </div>
+
+        <div class="payment-box">
+          <div class="box-title" data-i18n="payTitle">💳 Payment Terms</div>
+          <ul class="box-list" data-i18n="payList">
+            <li><strong>25% advance payment</strong> is required for booking confirmation.</li>
+            <li>The remaining <strong>75% must be paid at the end of the trip.</strong></li>
+            <li>Instant booking confirmation sent on WhatsApp after advance receipt.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Section 3: Why Choose Visit Chittorgarh -->
+      <div class="centered-block">
+        <div class="section-head" style="justify-content:center;">
+          <span class="sec-num">3</span>
+          <h2 class="sec-title" data-i18n="whyTitle">Why Choose Visit Chittorgarh?</h2>
+        </div>
+        <p class="centered-intro" data-i18n="whyIntro">
+          <strong>Authentic Experiences • Transparent Pricing • Responsible Tourism</strong><br />
+          At Visit Chittorgarh, tourism is not just about visiting destinations; it is about trust, safety, hospitality and memorable experiences. We are a Rajasthan Government-approved startup committed to authentic and responsible tourism.
+        </p>
+
+        <div class="why-grid">
+          <div class="why-card">
+            <h3 data-i18n="w1t">1. Authentic &amp; Genuine Services</h3>
+            <p data-i18n="w1d">Reliable local guides, trusted transport providers and genuine experiences. We never compromise on quality just to offer the lowest price.</p>
+          </div>
+          <div class="why-card">
+            <h3 data-i18n="w2t">2. Transparent &amp; Fair Pricing</h3>
+            <p data-i18n="w2d">Fair, upfront pricing with zero hidden charges—prioritizing service quality, authenticity and customer satisfaction.</p>
+          </div>
+          <div class="why-card">
+            <h3 data-i18n="w3t">3. Govt.-Authorised Tour Guides</h3>
+            <p data-i18n="w3d">Experienced, patient and respectful guides who explain Chittorgarh's history, culture and heritage with proper hospitality.</p>
+          </div>
+          <div class="why-card">
+            <h3 data-i18n="w4t">4. Safe &amp; Responsible Transport</h3>
+            <p data-i18n="w4d">Professional drivers who follow road safety practices and strictly avoid alcohol consumption while on duty.</p>
+          </div>
+          <div class="why-card">
+            <h3 data-i18n="w5t">5. Complete Tourist Assistance</h3>
+            <p data-i18n="w5d">End-to-end coordination for transport, guides, sightseeing, bookings and travel requirements until your trip ends.</p>
+          </div>
+          <div class="why-card">
+            <h3 data-i18n="w6t">6. Accessibility &amp; Special Care</h3>
+            <p data-i18n="w6d">Suitable arrangements and assistance for senior citizens, families, children and visitors with disabilities (with prior coordination).</p>
+          </div>
+          <div class="why-card span-3">
+            <h3 data-i18n="w7t">7. Customer Satisfaction Comes First</h3>
+            <p data-i18n="w7d">Our goal is not a one-time booking—we want every tourist to leave Chittorgarh with a positive experience, genuine memories and complete trust.</p>
+          </div>
+        </div>
+
+        <div class="promise-box">
+          <h3 data-i18n="promiseTitle">Our Promise to Every Tourist</h3>
+          <p data-i18n="promiseBody">
+            We may not always be the cheapest option, but we always aim to deliver genuine value, authentic services and responsible hospitality. Your safety, dignity, satisfaction and trust matter more to us than a quick profit.
+          </p>
+          <div class="promise-tag" data-i18n="promiseTag">
+            Visit Chittorgarh – Experience the Heritage, Trust the People. • Travel with Confidence. Explore with Trust.
+          </div>
+        </div>
+      </div>
+
+      <!-- Section 4: Important Traveller Safety Notice -->
+      <div class="safety-box">
+        <div class="safety-pill" data-i18n="safetyPill">Important Traveller Safety Notice</div>
+        <h3 data-i18n="safetyTitle">YOUR JOURNEY. YOUR MONEY. YOUR CHOICE.</h3>
+        <div class="safety-sub" data-i18n="safetySub">TRAVEL SAFELY. SHOP FREELY. STAY INFORMED.</div>
+        <p class="safety-desc" data-i18n="safetyDesc">
+          Planning to visit Chittorgarh Fort? Know your rights before you travel. Like other popular tourist destinations, travellers may encounter misleading shopping recommendations, forced shopping pressure or inflated prices (such as sarees, textiles, quilts &amp; handicrafts). Never feel obligated to buy anything simply because a driver or guide recommends a shop.
+        </p>
+        <div class="commit-grid" data-i18n="commitList">
+          <div class="commit-item">No forced shopping stops in our agreed itineraries.</div>
+          <div class="commit-item">No compulsory purchases from recommended shops.</div>
+          <div class="commit-item">No undisclosed shopping commissions influencing recommendations.</div>
+          <div class="commit-item">Clear communication about taxi, guide &amp; package charges.</div>
+          <div class="commit-item">Transparent travel arrangements &amp; respect for your choices.</div>
+          <div class="commit-item">Support if you report concerns about services arranged via us.</div>
+        </div>
+        <div class="safety-links">
+          <a class="safety-btn" href="https://www.visitchittorgarh.in/tourist-safety" target="_blank" data-i18n="sb1">EXPLORE TOURIST SAFETY</a>
+          <a class="safety-btn" href="https://www.visitchittorgarh.in/tourist-safety#report-concern" target="_blank" data-i18n="sb2">REPORT A CONCERN</a>
+          <a class="safety-btn primary" href="https://wa.me/917597451057?text=Namaste!%20I%20am%20inquiring%20about%20Chittorgarh%20Fort%20Tour%20and%20Taxi%20from%20VisitChittorgarh.in" target="_blank" data-i18n="sb3">CONTACT SUPPORT TEAM</a>
+        </div>
+      </div>
+
+      <!-- Section 5: Tourist Protection Initiative -->
+      <div class="centered-block">
+        <div class="section-head" style="justify-content:center;">
+          <span class="sec-num">4</span>
+          <h2 class="sec-title" data-i18n="protTitle">Tourist Protection Initiative — Your Safety Is Our Priority</h2>
+        </div>
+        <p class="centered-intro" data-i18n="protIntro">
+          Every traveller deserves honest information, transparent services and the freedom to enjoy their journey without pressure.
+        </p>
+        <div class="protection-grid">
+          <div class="prot-card"><h4 data-i18n="p1t">No Forced Shopping</h4><p data-i18n="p1d">Your shopping decisions are entirely yours. We never require purchases from particular shops.</p></div>
+          <div class="prot-card"><h4 data-i18n="p2t">Transparent Pricing</h4><p data-i18n="p2d">Know the agreed charges and service inclusions before confirming your journey.</p></div>
+          <div class="prot-card"><h4 data-i18n="p3t">Trusted Arrangements</h4><p data-i18n="p3d">We work with appropriately verified drivers, guides and tourism service providers.</p></div>
+          <div class="prot-card"><h4 data-i18n="p4t">Authentic Experiences</h4><p data-i18n="p4d">Explore historical sites, cultural attractions and local experiences with clear information.</p></div>
+          <div class="prot-card"><h4 data-i18n="p5t">Traveller Assistance</h4><p data-i18n="p5d">Contact our team if you face any concern involving a service arranged via Visit Chittorgarh.</p></div>
+          <div class="prot-card"><h4 data-i18n="p6t">Freedom of Choice</h4><p data-i18n="p6d">Your itinerary, shopping preferences and personal decisions always deserve respect.</p></div>
+        </div>
+      </div>
+
+      <!-- WhatsApp CTA Banner -->
+      <div class="cta-bar">
+        <div class="cta-text">
+          <strong data-i18n="ctaHeading">Plan Your Trip With Our Verified Local Desk</strong>
+          <span data-i18n="ctaSub">Fort Tours • Private Taxi • Govt. Guides • Heritage Stays</span>
+        </div>
+        <a class="cta-btn" href="https://wa.me/917597451057?text=Namaste!%20I%20would%20like%20to%20plan%20a%20tour%20to%20Chittorgarh%20Fort.%20Please%20share%20details." target="_blank" data-i18n="ctaBtn">
+          💬 Inquire on WhatsApp Tour Desk
+        </a>
+      </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-contact">
+        <span data-i18n="callLabel">Call / WhatsApp:</span>
+        <a href="tel:+917597451057">+91 75974 51057</a>
+        &nbsp;|&nbsp;
+        <span data-i18n="webLabel">Website:</span>
+        <a href="https://www.visitchittorgarh.in" target="_blank">www.visitchittorgarh.in</a>
+      </div>
+      <div class="managed-pill">
+        <img src="/chittortech_logo.png" alt="ChittorTech Logo" class="managed-logo" />
+        <span data-i18n="managedBy">Managed &amp; Powered by <strong>ChittorTech</strong></span>
+      </div>
+    </footer>
+
+  </main>
+
+  <script>
+    const translations = {
+      en: {
+        printBtn: 'Download / Print PDF',
+        unesco: '🏛️ UNESCO World Heritage Site • Rajasthan',
+        brandTitle: 'Visit Chittorgarh',
+        brandTagline: 'The Citadel of Valor, Sacrifice & Eternal Glory',
+        linkTaxi: '🚕 Taxi',
+        linkStays: '🏨 Stays',
+        linkWa: '💬 WhatsApp Us',
+        heroDesc: "Experience India's largest fort with authorized Mewari historians, curated heritage stays, sanitized private taxi transfers & genuine local hospitality.",
+        stat1: 'Acres Citadel',
+        stat2: 'Govt. Guides',
+        stat3: 'Ground Support',
+        stat4: 'Traveler Rating',
+        govtText: '<span>Official Government Recognition:</span> We Are a Rajasthan Government Approved Startup — Authorized Heritage &amp; Travel Concierge',
+        badgeGovt: '✓ Govt. Approved',
+        badgeLocal: '✓ Verified Local Desk',
+        sec1Title: 'Authorized Tour Guide Packages (Starting ₹999)',
+        g1Title: 'Complete Visit',
+        g1Sub: 'Approx. 3 Hrs • 11 Major Places',
+        g2Title: 'Short Time Visit',
+        g2Sub: 'Approx. 2 Hrs • 7 Important Places',
+        pax1: '1 to 5 Guests',
+        pax2: '6 to 15 Guests',
+        pax3: '16 to 35 Guests',
+        g1Places: '<strong>Places:</strong> Kumbha Shyam Temple, Meera Temple, Victory Tower, Water Reservoir, Johar Place, Shiva Temple, Padmini Palace, Suraj Pole, Kirti Stambh, Jain Temple, Hastha Kala Kendra.',
+        g2Places: '<strong>Places:</strong> View Point, Victory Tower, Johar Place, Shiva Temple, Water Reservoir, Padmini Palace, Hastha Kala Kendra.',
+        catRates: 'Category Starting Rates: Local Level Guide from <strong>₹999</strong> &nbsp;•&nbsp; State Level Guide from <strong>₹1,500</strong>',
+        sec2Title: 'AC Sedan Taxi & Auto Rickshaw Services',
+        taxiTitle: 'AC Sedan Taxi',
+        taxiSub: 'Starting from ₹1,699',
+        t1: 'Chittorgarh Fort Visit (3 Hrs)',
+        t2: 'Sanwariya Ji (3 Temples)',
+        t3: 'Full-Day Fort + Sanwariya Ji',
+        t4: 'Udaipur Drop (City / Airport)',
+        autoTitle: 'Auto Rickshaw Services',
+        autoSub: 'Starting from ₹699',
+        a1: 'Fort Visit (2 Passengers)',
+        a2: 'Fort Visit (4–6 Passengers)',
+        a3: 'Sanwariya Ji (Max 4 Pax)',
+        tollBadge: '✓ Toll Taxes & Parking Included at All Places',
+        noteTitle: '⚠️ Important Note',
+        noteList: '<li>All prices shown above are <strong>starting rates</strong> and may vary depending on season, tourist rush, and availability.</li><li><strong>Toll taxes and parking at all places are INCLUDED</strong> in all cab, taxi &amp; auto packages.</li><li>Monument <strong>entry tickets are NOT included</strong> (charged separately).</li><li>Extra charges apply for language-specific guides (other than Hindi/English).</li><li><strong>Zero Forced Shopping • 100% Transparent Pricing</strong></li>',
+        payTitle: '💳 Payment Terms',
+        payList: '<li><strong>25% advance payment</strong> is required for booking confirmation.</li><li>The remaining <strong>75% must be paid at the end of the trip.</strong></li><li>Instant booking confirmation sent on WhatsApp after advance receipt.</li>',
+        ctaHeading: 'Plan Your Trip With Our Verified Local Desk',
+        ctaSub: 'Fort Tours • Private Taxi • Govt. Guides • Heritage Stays',
+        ctaBtn: '💬 Inquire on WhatsApp Tour Desk',
+        callLabel: 'Call / WhatsApp:',
+        webLabel: 'Website:',
+        managedBy: 'Managed &amp; Powered by <strong>ChittorTech</strong>',
+        whyTitle: 'Why Choose Visit Chittorgarh?',
+        whyIntro: '<strong>Authentic Experiences • Transparent Pricing • Responsible Tourism</strong><br />At Visit Chittorgarh, tourism is not just about visiting destinations; it is about trust, safety, hospitality and memorable experiences. We are a Rajasthan Government-approved startup committed to authentic and responsible tourism.',
+        w1t: '1. Authentic & Genuine Services',
+        w1d: 'Reliable local guides, trusted transport providers and genuine experiences. We never compromise on quality just to offer the lowest price.',
+        w2t: '2. Transparent & Fair Pricing',
+        w2d: 'Fair, upfront pricing with zero hidden charges—prioritizing service quality, authenticity and customer satisfaction.',
+        w3t: '3. Govt.-Authorised Tour Guides',
+        w3d: "Experienced, patient and respectful guides who explain Chittorgarh's history, culture and heritage with proper hospitality.",
+        w4t: '4. Safe & Responsible Transport',
+        w4d: 'Professional drivers who follow road safety practices and strictly avoid alcohol consumption while on duty.',
+        w5t: '5. Complete Tourist Assistance',
+        w5d: 'End-to-end coordination for transport, guides, sightseeing, bookings and travel requirements until your trip ends.',
+        w6t: '6. Accessibility & Special Care',
+        w6d: 'Suitable arrangements and assistance for senior citizens, families, children and visitors with disabilities (with prior coordination).',
+        w7t: '7. Customer Satisfaction Comes First',
+        w7d: 'Our goal is not a one-time booking—we want every tourist to leave Chittorgarh with a positive experience, genuine memories and complete trust.',
+        promiseTitle: 'Our Promise to Every Tourist',
+        promiseBody: 'We may not always be the cheapest option, but we always aim to deliver genuine value, authentic services and responsible hospitality. Your safety, dignity, satisfaction and trust matter more to us than a quick profit.',
+        promiseTag: 'Visit Chittorgarh – Experience the Heritage, Trust the People. • Travel with Confidence. Explore with Trust.',
+        safetyPill: 'Important Traveller Safety Notice',
+        safetyTitle: 'YOUR JOURNEY. YOUR MONEY. YOUR CHOICE.',
+        safetySub: 'TRAVEL SAFELY. SHOP FREELY. STAY INFORMED.',
+        safetyDesc: 'Planning to visit Chittorgarh Fort? Know your rights before you travel. Like other popular tourist destinations, travellers may encounter misleading shopping recommendations, forced shopping pressure or inflated prices (such as sarees, textiles, quilts & handicrafts). Never feel obligated to buy anything simply because a driver or guide recommends a shop.',
+        commitList: '<div class="commit-item">No forced shopping stops in our agreed itineraries.</div><div class="commit-item">No compulsory purchases from recommended shops.</div><div class="commit-item">No undisclosed shopping commissions influencing recommendations.</div><div class="commit-item">Clear communication about taxi, guide &amp; package charges.</div><div class="commit-item">Transparent travel arrangements &amp; respect for your choices.</div><div class="commit-item">Support if you report concerns about services arranged via us.</div>',
+        sb1: 'EXPLORE TOURIST SAFETY',
+        sb2: 'REPORT A CONCERN',
+        sb3: 'CONTACT SUPPORT TEAM',
+        protTitle: 'Tourist Protection Initiative — Your Safety Is Our Priority',
+        protIntro: 'Every traveller deserves honest information, transparent services and the freedom to enjoy their journey without pressure.',
+        p1t: 'No Forced Shopping',
+        p1d: 'Your shopping decisions are entirely yours. We never require purchases from particular shops.',
+        p2t: 'Transparent Pricing',
+        p2d: 'Know the agreed charges and service inclusions before confirming your journey.',
+        p3t: 'Trusted Arrangements',
+        p3d: 'We work with appropriately verified drivers, guides and tourism service providers.',
+        p4t: 'Authentic Experiences',
+        p4d: 'Explore historical sites, cultural attractions and local experiences with clear information.',
+        p5t: 'Traveller Assistance',
+        p5d: 'Contact our team if you face any concern involving a service arranged via Visit Chittorgarh.',
+        p6t: 'Freedom of Choice',
+        p6d: 'Your itinerary, shopping preferences and personal decisions always deserve respect.'
+      },
+      hi: {
+        printBtn: 'PDF डाउनलोड / प्रिंट करें',
+        unesco: '🏛️ यूनेस्को विश्व धरोहर स्थल • राजस्थान',
+        brandTitle: 'विज़िट चित्तौड़गढ़',
+        brandTagline: 'शौर्य, बलिदान और अमर गौरव का महादुर्ग',
+        linkTaxi: '🚕 टैक्सी',
+        linkStays: '🏨 स्टे (होटल)',
+        linkWa: '💬 व्हाट्सएप करें',
+        heroDesc: 'अधिकृत मेवाड़ी इतिहासकारों, चुनिंदा हेरिटेज स्टे, स्वच्छ निजी टैक्सी और सच्चे स्थानीय आतिथ्य के साथ भारत के सबसे बड़े किले का अनुभव करें।',
+        stat1: 'एकड़ दुर्ग परिसर',
+        stat2: 'सरकारी गाइड',
+        stat3: 'स्थानीय सहायता',
+        stat4: 'यात्री रेटिंग',
+        govtText: '<span>आधिकारिक सरकारी मान्यता:</span> हम राजस्थान सरकार द्वारा स्वीकृत स्टार्टअप हैं — अधिकृत हेरिटेज एवं ट्रैवल कॉन्सियर्ज',
+        badgeGovt: '✓ सरकारी मान्यता प्राप्त',
+        badgeLocal: '✓ सत्यापित लोकल डेस्क',
+        sec1Title: 'अधिकृत टूर गाइड पैकेज (शुरुआती ₹999)',
+        g1Title: 'पूर्ण भ्रमण (Complete Visit)',
+        g1Sub: 'लगभग 3 घंटे • 11 प्रमुख स्थान',
+        g2Title: 'संक्षिप्त भ्रमण (Short Time Visit)',
+        g2Sub: 'लगभग 2 घंटे • 7 महत्वपूर्ण स्थान',
+        pax1: '1 से 5 यात्री',
+        pax2: '6 से 15 यात्री',
+        pax3: '16 से 35 यात्री',
+        g1Places: '<strong>स्थान:</strong> कुम्भा श्याम मंदिर, मीरा मंदिर, विजय स्तंभ, जलाशय, जौहर स्थल, शिव मंदिर, पद्मिनी महल, सूरज पोल, कीर्ति स्तंभ, जैन मंदिर, हस्तकला केंद्र।',
+        g2Places: '<strong>स्थान:</strong> व्यू पॉइंट, विजय स्तंभ, जौहर स्थल, शिव मंदिर, जलाशय, पद्मिनी महल, हस्तकला केंद्र।',
+        catRates: 'श्रेणी शुरुआती दरें: लोकल लेवल गाइड <strong>₹999</strong> से &nbsp;•&nbsp; स्टेट लेवल गाइड <strong>₹1,500</strong> से',
+        sec2Title: 'AC सेडान टैक्सी एवं ऑटो रिक्शा सेवाएं',
+        taxiTitle: 'AC सेडान टैक्सी',
+        taxiSub: 'शुरुआती ₹1,699 से',
+        t1: 'चित्तौड़गढ़ दुर्ग भ्रमण (3 घंटे)',
+        t2: 'सांवरिया जी (तीनों मंदिर दर्शन)',
+        t3: 'पूर्ण-दिवसीय दुर्ग + सांवरिया जी',
+        t4: 'उदयपुर ड्रॉप (शहर / एयरपोर्ट)',
+        autoTitle: 'ऑटो रिक्शा सेवाएं',
+        autoSub: 'शुरुआती ₹699 से',
+        a1: 'दुर्ग भ्रमण (2 यात्री)',
+        a2: 'दुर्ग भ्रमण (4–6 यात्री)',
+        a3: 'सांवरिया जी (अधिकतम 4 यात्री)',
+        tollBadge: '✓ सभी स्थानों पर टोल टैक्स और पार्किंग शामिल',
+        noteTitle: '⚠️ महत्वपूर्ण सूचना',
+        noteList: '<li>ऊपर दी गई सभी दरें <strong>शुरुआती दरें</strong> हैं जो सीज़न, भीड़ और उपलब्धता के अनुसार बदल सकती हैं।</li><li>सभी कैब, टैक्सी एवं ऑटो पैकेज में <strong>टोल टैक्स और सभी स्थानों की पार्किंग शामिल (INCLUDED)</strong> है।</li><li>स्मारक <strong>प्रवेश टिकट शामिल नहीं हैं</strong> (अलग से देय)।</li><li>हिंदी/अंग्रेज़ी के अलावा किसी विशेष भाषा के गाइड के लिए अतिरिक्त शुल्क लागू होगा।</li><li><strong>100% पारदर्शिता • ज़ीरो फ़ोर्स्ड शॉपिंग • भरोसेमंद सेवा</strong></li>',
+        payTitle: '💳 भुगतान शर्तें (Payment Terms)',
+        payList: '<li>बुकिंग कन्फर्मेशन के लिए <strong>25% एडवांस भुगतान</strong> आवश्यक है।</li><li>शेष <strong>75% भुगतान यात्रा समाप्त होने पर</strong> करना होगा।</li><li>एडवांस प्राप्त होते ही WhatsApp पर तुरंत बुकिंग कन्फर्मेशन भेजा जाएगा।</li>',
+        ctaHeading: 'हमारे सत्यापित लोकल डेस्क के साथ अपनी यात्रा प्लान करें',
+        ctaSub: 'दुर्ग भ्रमण • निजी टैक्सी • सरकारी गाइड • हेरिटेज स्टे',
+        ctaBtn: '💬 WhatsApp टूर डेस्क पर पूछताछ करें',
+        callLabel: 'कॉल / व्हाट्सएप:',
+        webLabel: 'वेबसाइट:',
+        managedBy: 'प्रबंधन एवं संचालन: <strong>ChittorTech</strong>',
+        whyTitle: 'विज़िट चित्तौड़गढ़ क्यों चुनें?',
+        whyIntro: '<strong>प्रामाणिक अनुभव • पारदर्शी कीमतें • ज़िम्मेदार पर्यटन</strong><br />विज़िट चित्तौड़गढ़ में हम मानते हैं कि पर्यटन केवल जगहें घूमने का नाम नहीं है; यह विश्वास, सुरक्षा, आतिथ्य और यादगार अनुभव बनाने का नाम है। हम राजस्थान सरकार द्वारा अनुमोदित स्टार्टअप हैं।',
+        w1t: '1. प्रामाणिक एवं विश्वसनीय सेवाएं',
+        w1d: 'विश्वसनीय स्थानीय गाइड, भरोसेमंद ट्रांसपोर्ट और असली पर्यटन अनुभव। सबसे सस्ती कीमत के चक्कर में गुणवत्ता से समझौता नहीं।',
+        w2t: '2. पारदर्शी और उचित कीमतें',
+        w2d: 'निष्पक्ष और बिना किसी छिपे शुल्क वाली दरें—जहां सेवा की गुणवत्ता और ग्राहक संतुष्टि सर्वोपरि है।',
+        w3t: '3. पेशेवर एवं सरकार-अधिकृत गाइड',
+        w3d: 'अनुभवी, धैर्यवान और विनम्र गाइड जो चित्तौड़गढ़ के इतिहास, संस्कृति और विरासत को सही मार्गदर्शन के साथ समझाते हैं।',
+        w4t: '4. सुरक्षित एवं ज़िम्मेदार परिवहन',
+        w4d: 'पेशेवर ड्राइवर जो सड़क सुरक्षा नियमों का पालन करते हैं और ड्यूटी पर शराब से सख्ती से दूर रहते हैं।',
+        w5t: '5. संपूर्ण पर्यटक सहायता',
+        w5d: 'संपर्क करने से लेकर यात्रा पूरी होने तक परिवहन, गाइड, दर्शनीय स्थल और बुकिंग का पूरा समन्वय।',
+        w6t: '6. सुगम्यता एवं विशेष सहायता',
+        w6d: 'पूर्व समन्वय पर वरिष्ठ नागरिकों, परिवारों, बच्चों और दिव्यांग यात्रियों को विशेष सहायता देने का प्रयास।',
+        w7t: '7. ग्राहक संतुष्टि सर्वोपरि',
+        w7d: 'हमारा उद्देश्य केवल एक बार की बुकिंग नहीं, बल्कि हर पर्यटक को सकारात्मक अनुभव, सच्ची यादें और पूरा विश्वास देना है।',
+        promiseTitle: 'हर पर्यटक के लिए हमारा वादा',
+        promiseBody: 'हम हमेशा सबसे सस्ता विकल्प नहीं हो सकते, लेकिन हम हमेशा वास्तविक मूल्य, प्रामाणिक सेवाएं और ज़िम्मेदार आतिथ्य देने का प्रयास करते हैं। आपकी सुरक्षा, सम्मान, संतुष्टि और विश्वास हमारे लिए तुरंत लाभ से अधिक महत्वपूर्ण हैं।',
+        promiseTag: 'विज़िट चित्तौड़गढ़ – विरासत का अनुभव करें, लोगों पर भरोसा करें। • आत्मविश्वास से यात्रा करें। विश्वास के साथ खोजें।',
+        safetyPill: 'महत्वपूर्ण पर्यटक सुरक्षा सूचना',
+        safetyTitle: 'आपकी यात्रा। आपका पैसा। आपकी पसंद।',
+        safetySub: 'सुरक्षित यात्रा करें। स्वतंत्र रूप से खरीदारी करें। जागरूक रहें।',
+        safetyDesc: 'चित्तौड़गढ़ दुर्ग घूमने की योजना बना रहे हैं? यात्रा से पहले अपने अधिकार जानें। ड्राइवर या गाइड की सिफारिश मात्र से किसी भी दुकान से साड़ी, कपड़े, रजाई या हस्तशिल्प खरीदने के लिए दबाव में न आएं।',
+        commitList: '<div class="commit-item">हमारे तयशुदा टूर में कोई जबरदस्ती शॉपिंग स्टॉप नहीं।</div><div class="commit-item">किसी सुझाई गई दुकान से अनिवार्य खरीदारी नहीं।</div><div class="commit-item">हमारी सिफारिशों में कोई छिपा हुआ कमीशन नहीं।</div><div class="commit-item">टैक्सी, गाइड और पैकेज शुल्क की स्पष्ट जानकारी।</div><div class="commit-item">पारदर्शी यात्रा व्यवस्था और आपकी पसंद का सम्मान।</div><div class="commit-item">हमारे माध्यम से बुक की गई सेवा में सहायता का भरोसा।</div>',
+        sb1: 'पर्यटक सुरक्षा देखें',
+        sb2: 'समस्या रिपोर्ट करें',
+        sb3: 'सपोर्ट टीम से संपर्क करें',
+        protTitle: 'पर्यटक सुरक्षा पहल — आपकी सुरक्षा हमारी प्राथमिकता',
+        protIntro: 'हर यात्री ईमानदार जानकारी, पारदर्शी सेवाओं और बिना किसी दबाव के अपनी यात्रा का आनंद लेने का हकदार है।',
+        p1t: 'नो फ़ोर्स्ड शॉपिंग',
+        p1d: 'खरीदारी का निर्णय पूरी तरह आपका है। हम किसी विशेष दुकान से खरीदारी के लिए नहीं कहते।',
+        p2t: 'पारदर्शी कीमतें',
+        p2d: 'यात्रा कन्फर्म करने से पहले तय शुल्क और शामिल सेवाओं की स्पष्ट जानकारी प्राप्त करें।',
+        p3t: 'भरोसेमंद व्यवस्था',
+        p3d: 'हम सत्यापित ड्राइवरों, गाइडों और पर्यटन सेवा प्रदाताओं के साथ काम करते हैं।',
+        p4t: 'प्रामाणिक अनुभव',
+        p4d: 'सही जानकारी के साथ चित्तौड़गढ़ के ऐतिहासिक स्थलों और स्थानीय संस्कृति को देखें।',
+        p5t: 'यात्री सहायता',
+        p5d: 'हमारे माध्यम से बुक की गई किसी सेवा में समस्या आने पर तुरंत हमारी टीम से संपर्क करें।',
+        p6t: 'चुनने की आज़ादी',
+        p6d: 'आपका यात्रा कार्यक्रम, खरीदारी और व्यक्तिगत निर्णय हमेशा सम्मान के योग्य हैं।'
+      }
+    };
+
+    function setLanguage(lang) {
+      document.documentElement.lang = lang;
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.getElementById('btn-hi').classList.toggle('active', lang === 'hi');
+      const dict = translations[lang];
+      document.querySelectorAll('[data-i18n]').forEach((el) => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key] !== undefined) el.innerHTML = dict[key];
+      });
+    }
+  </script>
+</body>
+</html>
