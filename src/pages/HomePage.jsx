@@ -31,6 +31,7 @@ import SEOHead from '../components/SEOHead';
 import QuickCallbackForm from '../components/QuickCallbackForm';
 import { useLanguage } from '../context/LanguageContext';
 import { WHY_CHOOSE_I18N } from '../data/whyChooseTranslations';
+import ZeroHassleFortSection from '../components/ZeroHassleFortSection';
 import { trackWhatsAppClick, trackPhoneCallClick } from '../utils/analytics';
 import { getLocalizedPath } from '../config/languages';
 import { getSafetyHomeContent } from '../data/touristSafetyHomeContent';
@@ -245,6 +246,8 @@ const HomePage = () => {
             </span>
           </div>
         </div>
+
+        <ZeroHassleFortSection />
 
         {/* Why Choose Visit Chittorgarh */}
         {(() => {

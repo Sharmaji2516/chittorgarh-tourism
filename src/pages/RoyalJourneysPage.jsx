@@ -4,19 +4,20 @@ import { ShieldCheck, ArrowRight, Car, Hotel, Map, History, Utensils, Coffee, Ca
 import { NavLink } from 'react-router-dom';
 import SEOHead from '../components/SEOHead';
 import TouristSafetyBadge from '../components/TouristSafetyBadge';
+import { WinterSpecialPackagesSection } from '../components/WinterSpecialPackage';
 import { trackWhatsAppClick } from '../utils/analytics';
 import { useLanguage } from '../context/LanguageContext';
 import { getLocalizedPath } from '../config/languages';
 
 const JOURNEYS_SCHEMA = [
-  {
-    "@context": "https://schema.org",
-    "@type": "TouristTrip",
-    "name": "Chittorgarh Tour Packages & Guided Itineraries",
-    "description": "Curated 1-day, 2-day and 3-day Chittorgarh tour packages with expert local guides, sanitized cabs and heritage experiences.",
-    "url": "https://www.visitchittorgarh.in/royal-journeys",
-    "image": "https://www.visitchittorgarh.in/Fort.webp"
-  }
+    {
+        "@context": "https://schema.org",
+        "@type": "TouristTrip",
+        "name": "Chittorgarh Tour Packages & Guided Itineraries",
+        "description": "Curated 1-day, 2-day and 3-day Chittorgarh tour packages with expert local guides, sanitized cabs and heritage experiences.",
+        "url": "https://www.visitchittorgarh.in/royal-journeys",
+        "image": "https://www.visitchittorgarh.in/Fort.webp"
+    }
 ];
 
 const RoyalJourneysPage = () => {
@@ -157,10 +158,10 @@ const RoyalJourneysPage = () => {
     return (
         <div className="min-h-screen bg-[#F8F5EF] text-[#25231F] pt-28 pb-24">
             <SEOHead
-                title="Chittorgarh Tour Packages & Guided Itineraries | Rajasthan Heritage Tours"
-                description="Curated 1-day, 2-day & 3-day Chittorgarh itineraries and tour packages. Book guided heritage tours, local taxis & custom Rajasthan travel plans."
+                title="Rajasthani Combo | Chittorgarh Fort Tour Packages & Instant Trip Estimate"
+                description="Plan your Chittorgarh Fort trip and get an instant price estimate with our Rajasthani Combo. Choose Tour Guide, Auto Rickshaw, Fort Entry Tickets & Light & Sound Show."
                 canonical={getLocalizedPath('/royal-journeys', lang)}
-                keywords="Chittorgarh tour package, Chittorgarh itinerary, 1 day Chittorgarh tour, 2 day Chittorgarh, Chittorgarh guided tour, Rajasthan tour package"
+                keywords="Rajasthani Combo, Chittorgarh Fort trip cost calculator, Chittorgarh Fort winter special package, Chittorgarh Fort auto and guide booking, Chittorgarh Fort light and sound show tickets, Chittorgarh tour package, Rajasthan tour package"
                 schema={JOURNEYS_SCHEMA}
             />
 
@@ -178,93 +179,15 @@ const RoyalJourneysPage = () => {
                     </p>
                 </div>
 
-                {/* Tab Switcher */}
-                <div className="max-w-md mx-auto mb-10 bg-white p-1.5 rounded-2xl border border-[#EFE7D9] shadow-sm flex gap-2">
-                    <button
-                        onClick={() => setActiveTab('packages')}
-                        className={`flex-1 py-3 rounded-xl text-xs font-bold uppercase tracking-wider transition-all flex items-center justify-center gap-2 ${
-                            activeTab === 'packages'
-                                ? 'bg-[#25231F] text-white shadow-md'
-                                : 'text-[#25231F]/70 hover:text-[#25231F]'
-                        }`}
-                    >
-                        <Compass className="w-3.5 h-3.5 text-[#C49A32]" />
-                        <span>{pageT.tabPackages || "Tour Packages"}</span>
-                    </button>
-                    <button
-                        onClick={() => setActiveTab('services')}
-                        className={`flex-1 py-3 rounded-xl text-xs font-bold uppercase tracking-wider transition-all flex items-center justify-center gap-2 ${
-                            activeTab === 'services'
-                                ? 'bg-[#25231F] text-white shadow-md'
-                                : 'text-[#25231F]/70 hover:text-[#25231F]'
-                        }`}
-                    >
-                        <Sparkles className="w-3.5 h-3.5 text-[#C49A32]" />
-                        <span>{pageT.tabServices || "On-Demand Services"}</span>
-                    </button>
-                </div>
+                {/* Chittorgarh Fort Winter Special Tour Packages (Unified Rajasthani Combo) */}
+                {activeTab === 'packages' && <WinterSpecialPackagesSection />}
 
                 {/* Packages View */}
                 {activeTab === 'packages' ? (
-                    <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
-                        {packages.map((pkg) => (
-                            <div
-                                key={pkg.id}
-                                className="bg-white rounded-3xl border border-[#EFE7D9] overflow-hidden shadow-heritage hover:border-[#C49A32] hover:-translate-y-1 transition-all group flex flex-col justify-between"
-                            >
-                                <div>
-                                    <div className="h-56 relative overflow-hidden bg-[#EFE7D9]">
-                                        <img
-                                            src={pkg.image}
-                                            alt={pkg.name}
-                                            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
-                                        />
-                                        <span className="absolute bottom-3 left-3 bg-[#25231F]/85 backdrop-blur-sm text-white text-[10px] font-bold uppercase tracking-wider px-3 py-1 rounded-full flex items-center gap-1.5">
-                                            <Clock className="w-3.5 h-3.5 text-[#C49A32]" />
-                                            {pkg.duration}
-                                        </span>
-                                    </div>
-
-                                    <div className="p-6 sm:p-8">
-                                        <h3 className="text-xl sm:text-2xl font-serif font-bold text-[#25231F] group-hover:text-[#A65F3D] transition-colors mb-3 leading-snug">
-                                            {pkg.name}
-                                        </h3>
-                                        <p className="text-xs text-[#25231F]/70 leading-relaxed mb-6">
-                                            {pkg.desc}
-                                        </p>
-
-                                        <div className="space-y-2.5 mb-6">
-                                            {(pkg.includes || []).map((inc, i) => (
-                                                <div key={i} className="flex items-center gap-2.5 text-xs text-[#25231F]/80">
-                                                    <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                                                    <span>{inc}</span>
-                                                </div>
-                                            ))}
-                                        </div>
-                                    </div>
-                                </div>
-
-                                <div className="p-6 sm:p-8 pt-0 border-t border-[#EFE7D9]/60 flex flex-col gap-2.5">
-                                    <button
-                                        onClick={() => triggerPlanTrip(pkg)}
-                                        className="w-full py-3.5 bg-[#C49A32] hover:bg-[#b08728] text-white rounded-xl text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-2 shadow-sm transition-transform active:scale-95"
-                                    >
-                                        <Compass className="w-4 h-4" />
-                                        {pageT.inquireBtn || "Inquire & Customize"}
-                                    </button>
-                                    <a
-                                        href={`https://wa.me/917597451057?text=${encodeURIComponent(`Namaste! I would like to inquire about the *${pkg.name}* (${pkg.duration}). Please share details.`)}`}
-                                        target="_blank"
-                                        rel="noopener noreferrer"
-                                        onClick={() => trackWhatsAppClick('package_card_wa', pkg.name)}
-                                        className="w-full py-3 bg-[#F8F5EF] hover:bg-[#EFE7D9] text-[#25231F] rounded-xl text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-2 border border-[#EFE7D9] transition-colors"
-                                    >
-                                        <MessageCircle className="w-4 h-4 text-emerald-600" />
-                                        {pageT.whatsappBtn || "WhatsApp Concierge"}
-                                    </a>
-                                </div>
-                            </div>
-                        ))}
+                    <div className="mb-10 text-center">
+                        <p className="mx-auto max-w-2xl rounded-2xl border border-[#C49A32]/35 bg-white px-5 py-3 text-xs font-medium text-[#25231F]/80 shadow-sm sm:text-sm">
+                            <strong className="text-[#4a1219]">Build Your Own Combo:</strong> Need only a Guide, Auto Rickshaw, Fort Entry Tickets, or Light &amp; Sound Show? Click <strong>Book Now</strong> above to customize any combination instantly inside the booking form.
+                        </p>
                     </div>
                 ) : (
                     /* On-Demand Services Grid (Text-Only Luxury Cards) */

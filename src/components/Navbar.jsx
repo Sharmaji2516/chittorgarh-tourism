@@ -101,9 +101,9 @@ const Navbar = () => {
 
   const navLinks = [
     { name: t.nav?.home || 'Home', href: '/' },
+    { name: t.nav?.packages || 'Packages', href: '/royal-journeys', highlight: true },
     { name: t.nav?.destinations || 'Destinations', href: '/attractions' },
     { name: t.nav?.routes || 'Routes & Guides', href: '/destinations-and-routes' },
-    { name: t.nav?.packages || 'Packages', href: '/royal-journeys' },
     {
       name:
         ({
