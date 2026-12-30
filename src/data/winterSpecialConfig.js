@@ -107,13 +107,18 @@ export function calculateWinterBooking({
     : 0;
 
   const baseSubtotal = guideCharge + autoCharge + ticketCharge;
-  const baseAdvance25 = Math.round(baseSubtotal * WINTER_SPECIAL_CONFIG.advancePercentage);
-  const remainingBalance = baseSubtotal - baseAdvance25;
+  const serviceSubtotal = baseSubtotal + lightAndSoundCharge;
+  // Mandatory Convenience / Platform Fee: Rs. 100 per group of up to 4 travellers (incl. children)
+  const platformFee = persons > 0 ? Math.ceil(persons / 4) * 100 : 0;
+  const totalAmount = serviceSubtotal + platformFee;
 
-  // Light & Sound Show tickets are paid 100% in advance
-  const totalAdvancePayable = baseAdvance25 + lightAndSoundCharge;
-  const totalAmount = baseSubtotal + lightAndSoundCharge;
+  const baseAdvance25 = Math.round(baseSubtotal * WINTER_SPECIAL_CONFIG.advancePercentage);
+  // Light & Sound Show tickets + Platform Fee included in advance payable
+  const totalAdvancePayable = baseAdvance25 + lightAndSoundCharge + platformFee;
+  const remainingBalance = totalAmount - totalAdvancePayable;
   const perPerson = persons > 0 ? Math.round(totalAmount / persons) : 0;
+
+  const hasExtendedAutoNotice = Boolean(services.auto && services.lightAndSound);
 
   return {
     combinationName: getCombinationName(services),
@@ -128,22 +133,39 @@ export function calculateWinterBooking({
     ticketCharge,
     lightAndSoundCharge,
     baseSubtotal,
+    serviceSubtotal,
+    platformFee,
     baseAdvance25,
     totalAdvancePayable,
     remainingBalance,
     totalAmount,
     perPerson,
+    hasExtendedAutoNotice,
   };
 }
 
-export function buildWinterBookingWhatsAppUrl(calc, tourDate, tourTime, extras = []) {
-  const rows = [
+export function buildWinterBookingWhatsAppUrl(
+  calc,
+  tourDate,
+  tourTime,
+  extras = [],
+  contact = {},
+  bookingRef = ''
+) {
+  const rows = [];
+  if (bookingRef) rows.push(`Ref ID      : ${bookingRef}`);
+  rows.push(
     `Package     : ${calc.combinationName}`,
     `Travellers  : ${calc.persons} (${calc.adults15Plus} x 15+, ${calc.children} x <15)`,
-    `Slab        : ${calc.slabLabel}`,
-  ];
+    `Slab        : ${calc.slabLabel}`
+  );
   if (tourDate) rows.push(`Date        : ${tourDate}`);
   if (tourTime) rows.push(`Time        : ${tourTime}`);
+  if (contact.name) rows.push(`Name        : ${contact.name}`);
+  if (contact.phone) rows.push(`Phone       : ${contact.phone}`);
+  if (contact.email) rows.push(`Email       : ${contact.email}`);
+  if (contact.pickup) rows.push(`Pickup      : ${contact.pickup}`);
+  if (contact.notes) rows.push(`Requests    : ${contact.notes}`);
   if (extras && extras.length > 0) {
     rows.push(`Extras      : ${extras.join(', ')} (Separate)`);
   }
@@ -154,7 +176,7 @@ export function buildWinterBookingWhatsAppUrl(calc, tourDate, tourTime, extras =
   }
   if (calc.services.auto) {
     priceRows.push(
-      `Auto (${calc.autosRequired})          : Rs. ${calc.autoCharge.toLocaleString('en-IN')}`
+      `Auto (${calc.autosRequired})          : Rs. ${calc.autoCharge.toLocaleString('en-IN')}${calc.hasExtendedAutoNotice ? ' (Min.)' : ''}`
     );
   }
   if (calc.services.tickets) {
@@ -168,19 +190,31 @@ export function buildWinterBookingWhatsAppUrl(calc, tourDate, tourTime, extras =
     );
   }
 
+  const totalLabel = calc.hasExtendedAutoNotice ? 'EST. MIN. TOTAL   ' : 'TOTAL             ';
+  const footerNotes = [
+    'Indian Nationals Only | Fixed Discounted Rate | Non-Refundable Ticket Policy Accepted.',
+  ];
+  if (calc.hasExtendedAutoNotice) {
+    footerNotes.push(
+      'Note: Additional Auto Rickshaw charges may apply for evening Light & Sound Show waiting/return. Final charge to be confirmed by customer care.'
+    );
+  }
+
   const message = [
     '*VISIT CHITTORGARH - BOOKING REQUEST*',
     '```',
     ...rows,
     '-------------------------------',
     ...priceRows,
+    `Service Subtotal  : Rs. ${calc.serviceSubtotal.toLocaleString('en-IN')}`,
+    `Platform Fee      : Rs. ${calc.platformFee.toLocaleString('en-IN')}`,
     '-------------------------------',
-    `TOTAL             : Rs. ${calc.totalAmount.toLocaleString('en-IN')}`,
+    `${totalLabel}: Rs. ${calc.totalAmount.toLocaleString('en-IN')}`,
     `PER PERSON        : Rs. ${calc.perPerson.toLocaleString('en-IN')}`,
     `ADVANCE NOW       : Rs. ${calc.totalAdvancePayable.toLocaleString('en-IN')}`,
     `BALANCE LATER     : Rs. ${calc.remainingBalance.toLocaleString('en-IN')}`,
     '```',
-    'Indian Nationals Only | Fixed Discounted Rate | Non-Refundable Ticket Policy Accepted.',
+    ...footerNotes,
   ].join('\r\n');
 
   return `https://wa.me/${WINTER_SPECIAL_CONFIG.whatsappNumber}?text=${encodeURIComponent(message)}`;

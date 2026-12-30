@@ -101,7 +101,22 @@ const Navbar = () => {
 
   const navLinks = [
     { name: t.nav?.home || 'Home', href: '/' },
-    { name: t.nav?.packages || 'Packages', href: '/royal-journeys', highlight: true },
+    {
+      name:
+        ({
+          en: 'Chittorgarh Fort Packages',
+          hi: 'चित्तौड़गढ़ दुर्ग पैकेज',
+          fr: 'Forfaits Fort de Chittorgarh',
+          de: 'Chittorgarh Fort Pakete',
+          it: 'Pacchetti Forte di Chittorgarh',
+          es: 'Paquetes Fuerte de Chittorgarh',
+          ja: 'チットールガル城パッケージ',
+          he: 'חבילות מבצר צ׳יטורגאר',
+          ar: 'باقات قلعة تشيتورغار',
+        })[lang] || 'Chittorgarh Fort Packages',
+      href: '/royal-journeys',
+      highlight: true,
+    },
     { name: t.nav?.destinations || 'Destinations', href: '/attractions' },
     { name: t.nav?.routes || 'Routes & Guides', href: '/destinations-and-routes' },
     {

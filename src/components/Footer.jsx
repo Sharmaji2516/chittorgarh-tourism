@@ -10,6 +10,7 @@ import {
   Globe,
 } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
+import { FOOTER_EXTRAS_I18N } from '../data/footerExtrasTranslations';
 import { trackWhatsAppClick, trackPhoneCallClick } from '../utils/analytics';
 import { getLocalizedPath, SUPPORTED_LANGUAGES } from '../config/languages';
 import { cn } from '../utils/cn';
@@ -22,6 +23,7 @@ const VERIFIED_EMAIL = 'visitchittorgarh@gmail.com';
 
 const Footer = () => {
   const { lang, t } = useLanguage();
+  const fe = FOOTER_EXTRAS_I18N[lang] || FOOTER_EXTRAS_I18N.en;
   const location = useLocation();
   const fT = t.footer || {};
   const nT = t.nav || {};
@@ -95,7 +97,7 @@ const Footer = () => {
                   VISIT CHITTORGARH
                 </span>
                 <span className="text-[10px] text-[#C49A32] font-semibold tracking-[0.25em] uppercase">
-                  {lang === 'hi' ? 'धरोहर पर्यटन' : 'Heritage Tourism'}
+                  {fe.heritageTourism}
                 </span>
               </div>
             </div>
@@ -166,7 +168,7 @@ const Footer = () => {
                   to={getHref('/stays')}
                   className="hover:text-[#C49A32] transition-colors"
                 >
-                  {lang === 'hi' ? 'हेरिटेज होटल व स्टे' : 'Heritage Hotels & Stays'}
+                  {fe.stays}
                 </NavLink>
               </li>
               <li>
@@ -174,7 +176,7 @@ const Footer = () => {
                   to={getHref('/travel-partner')}
                   className="hover:text-[#C49A32] transition-colors"
                 >
-                  {lang === 'hi' ? 'बी2बी ट्रैवल पार्टनर व ग्रुप टूर' : 'B2B Travel Partner & Group Tours'}
+                  {fe.b2b}
                 </NavLink>
               </li>
               <li>
@@ -182,9 +184,7 @@ const Footer = () => {
                   to={getHref('/flavors')}
                   className="hover:text-[#C49A32] transition-colors"
                 >
-                  {lang === 'hi'
-                    ? 'प्रामाणिक मेवाड़ी खान-पान'
-                    : 'Authentic Mewari Cuisine'}
+                  {fe.cuisine}
                 </NavLink>
               </li>
               <li>
@@ -192,9 +192,7 @@ const Footer = () => {
                   to={getHref('/vocal-for-local')}
                   className="hover:text-[#C49A32] transition-colors"
                 >
-                  {lang === 'hi'
-                    ? 'स्थानीय हस्तशिल्प व कारीगर'
-                    : 'Vocal for Local Artisans'}
+                  {fe.artisans}
                 </NavLink>
               </li>
             </ul>
@@ -211,7 +209,7 @@ const Footer = () => {
                   to={getHref('/blog')}
                   className="hover:text-[#C49A32] transition-colors"
                 >
-                  Travel Blog &amp; Stories
+                  {fe.blog}
                 </NavLink>
               </li>
               <li>
@@ -219,7 +217,7 @@ const Footer = () => {
                   to={getHref('/how-to-reach')}
                   className="hover:text-[#C49A32] transition-colors"
                 >
-                  How to Reach Chittorgarh
+                  {fe.howToReach}
                 </NavLink>
               </li>
               <li>
@@ -227,7 +225,7 @@ const Footer = () => {
                   to={getHref('/udaipur-to-chittorgarh-taxi')}
                   className="hover:text-[#C49A32] transition-colors"
                 >
-                  Udaipur to Chittorgarh Taxi
+                  {fe.udaipurTaxi}
                 </NavLink>
               </li>
               <li>
@@ -235,7 +233,7 @@ const Footer = () => {
                   to={getHref('/chittorgarh-1-day-tour')}
                   className="hover:text-[#C49A32] transition-colors"
                 >
-                  1-Day Chittorgarh Tour Plan
+                  {fe.oneDayPlan}
                 </NavLink>
               </li>
               <li>
@@ -243,7 +241,7 @@ const Footer = () => {
                   to={getHref('/places-to-visit-in-chittorgarh')}
                   className="hover:text-[#C49A32] transition-colors"
                 >
-                  Places to Visit in Chittorgarh
+                  {fe.placesToVisit}
                 </NavLink>
               </li>
               <li>
@@ -251,7 +249,7 @@ const Footer = () => {
                   to={getHref('/chittorgarh-fort')}
                   className="hover:text-[#C49A32] transition-colors"
                 >
-                  Chittorgarh Fort Complete Guide
+                  {fe.fortGuide}
                 </NavLink>
               </li>
               <li>
@@ -259,7 +257,7 @@ const Footer = () => {
                   to={getHref('/pushkar-travel-guide')}
                   className="hover:text-[#C49A32] transition-colors"
                 >
-                  {lang === 'hi' ? 'पुष्कर यात्रा गाइड (होटल व टैक्सी)' : 'Pushkar Travel Guide (Hotels & Taxi)'}
+                  {fe.pushkar}
                 </NavLink>
               </li>
               <li>
@@ -267,7 +265,7 @@ const Footer = () => {
                   to={getHref('/destinations-and-routes')}
                   className="hover:text-[#C49A32] transition-colors font-semibold text-[#DFBA5A]"
                 >
-                  All City, State &amp; Global Routes →
+                  {fe.allRoutes}
                 </NavLink>
               </li>
               <li>
@@ -283,7 +281,7 @@ const Footer = () => {
                   to={getHref('/feedback')}
                   className="hover:text-[#C49A32] transition-colors"
                 >
-                  Guest Feedback &amp; Reviews
+                  {fe.feedback}
                 </NavLink>
               </li>
             </ul>
@@ -353,12 +351,10 @@ const Footer = () => {
               </div>
               <div>
                 <h3 className="text-sm sm:text-base font-serif font-bold text-white tracking-wide">
-                  {lang === 'hi' ? 'अंतरराष्ट्रीय पर्यटन पोर्टल • 9 वैश्विक भाषाएं' : 'Global Visitor Portal • 9 Languages'}
+                  {fe.globalPortal}
                 </h3>
                 <p className="text-[11px] sm:text-xs text-[#F8F5EF]/65 mt-0.5">
-                  {lang === 'hi'
-                    ? 'चित्तौड़गढ़ हेरिटेज पोर्टल को अपनी पसंदीदा भाषा में एक्सप्लोर करें'
-                    : 'Explore the historic citadel of Chittorgarh in your native language'}
+                  {fe.globalSub}
                 </p>
               </div>
             </div>
@@ -449,7 +445,7 @@ const Footer = () => {
               to={getHref('/about')}
               className="hover:text-[#C49A32] transition-colors"
             >
-              About Us
+              {fe.aboutUs}
             </NavLink>
             <span className="text-white/25">•</span>
             <NavLink
@@ -463,7 +459,7 @@ const Footer = () => {
               to={getHref('/contact')}
               className="hover:text-[#C49A32] transition-colors"
             >
-              Contact Desk
+              {fe.contactDesk}
             </NavLink>
             <span className="text-white/25">•</span>
             <NavLink
@@ -477,7 +473,7 @@ const Footer = () => {
               to={getHref('/destinations-and-routes')}
               className="hover:text-[#C49A32] transition-colors"
             >
-              All Routes
+              {fe.allRoutesShort}
             </NavLink>
             <span className="text-white/25">•</span>
             <NavLink
