@@ -161,6 +161,32 @@ const Navbar = () => {
     { name: t.nav?.contact || 'Contact', href: '/contact', hideOnCompact: true },
   ];
 
+  // Desktop-only header links: exact 8 requested items in exact order
+  const desktopNavLinks = [
+    { name: t.nav?.home || 'Home', href: '/' },
+    {
+      name:
+        ({
+          en: 'Chittorgarh Fort Packages',
+          hi: 'चित्तौड़गढ़ दुर्ग पैकेज',
+          fr: 'Forfaits Fort de Chittorgarh',
+          de: 'Chittorgarh Fort Pakete',
+          it: 'Pacchetti Forte di Chittorgarh',
+          es: 'Paquetes Fuerte de Chittorgarh',
+          ja: 'チットールガル城パッケージ',
+          he: 'חבילות מבצר צ׳יטורגאר',
+          ar: 'باقات قلعة تشيتورغار',
+        })[lang] || 'Chittorgarh Fort Packages',
+      href: '/royal-journeys',
+    },
+    { name: t.nav?.guide || 'Guide', href: '/service/guide' },
+    { name: t.nav?.taxi || 'Taxi', href: '/service/taxi' },
+    { name: t.nav?.stays || 'Stays', href: '/stays' },
+    { name: t.nav?.touristSafety || 'Tourist Safety', href: '/tourist-safety' },
+    { name: t.nav?.about || 'About', href: '/about' },
+    { name: t.nav?.contact || 'Contact', href: '/contact' },
+  ];
+
   const handleAnchorClick = (e, href) => {
     if (href.startsWith('/#')) {
       const anchor = href.replace('/', '');
@@ -200,7 +226,7 @@ const Navbar = () => {
           style={{ width: `${scrollProgress}%` }}
         ></div>
 
-        <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
+        <div className="w-full px-3 sm:px-6 lg:px-6 xl:px-5 2xl:px-10">
           <div className="flex items-center justify-between h-14 sm:h-20 gap-2">
             {/* Left Side: Back Button (on sub-pages) + Logo */}
             <div className="flex items-center gap-2 sm:gap-3 shrink-0 z-10">
@@ -259,9 +285,9 @@ const Navbar = () => {
               </NavLink>
             </div>
 
-            {/* Desktop Menu */}
-            <div className="hidden xl:flex items-center justify-center gap-1 2xl:gap-2 flex-1 min-w-0 max-w-3xl mx-auto px-2">
-              {navLinks.map((link) => {
+            {/* Desktop Menu — Exact 8 Items, Full-Width Fluid, Zero Scrollbar */}
+            <div className="hidden xl:flex items-center justify-center gap-0.5 xl:gap-1 2xl:gap-5 flex-1 min-w-0 mx-2 2xl:mx-4">
+              {desktopNavLinks.map((link) => {
                 if (link.isAnchor) {
                   return (
                     <a
@@ -269,8 +295,7 @@ const Navbar = () => {
                       href={link.href}
                       onClick={(e) => handleAnchorClick(e, link.href)}
                       className={cn(
-                        'px-2 2xl:px-2.5 py-1.5 text-[10.5px] 2xl:text-xs font-semibold uppercase tracking-wider rounded-xl transition-colors whitespace-nowrap',
-                        link.hideOnCompact && 'hidden 2xl:inline-block',
+                        'px-1.5 2xl:px-2.5 py-2 text-[10.5px] xl:text-[11px] 2xl:text-[13px] font-semibold uppercase tracking-wide rounded-xl transition-colors whitespace-nowrap shrink-0',
                         scrolled || !isHome
                           ? 'text-[#25231F]/80 hover:text-[#A65F3D] hover:bg-[#EFE7D9]/50'
                           : 'text-white/85 hover:text-white hover:bg-white/10'
@@ -289,8 +314,7 @@ const Navbar = () => {
                     to={localizedHref}
                     className={({ isActive }) =>
                       cn(
-                        'px-2 2xl:px-2.5 py-1.5 text-[10.5px] 2xl:text-xs font-semibold uppercase tracking-wider rounded-xl transition-colors whitespace-nowrap',
-                        link.hideOnCompact && 'hidden 2xl:inline-block',
+                        'px-1.5 2xl:px-2.5 py-2 text-[10.5px] xl:text-[11px] 2xl:text-[13px] font-semibold uppercase tracking-wide rounded-xl transition-colors whitespace-nowrap shrink-0',
                         isActive
                           ? scrolled || !isHome
                             ? 'text-[#C49A32] font-black bg-[#EFE7D9]'

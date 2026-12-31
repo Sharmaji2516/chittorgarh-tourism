@@ -47,6 +47,7 @@ const RajasthanTravelServicesPage = lazy(() => import('./pages/seo/RajasthanTrav
 const TravelPartnerPage = lazy(() => import('./pages/seo/TravelPartnerPage'));
 const SEODirectoryPage = lazy(() => import('./pages/seo/SEODirectoryPage'));
 const SEODynamicPage = lazy(() => import('./pages/seo/SEODynamicPage'));
+const LocalServiceSEOPage = lazy(() => import('./pages/seo/LocalServiceSEOPage'));
 
 // Google Ads Campaign Landing Page
 const CampaignLandingPage = lazy(() => import('./pages/landing/CampaignLandingPage'));
@@ -261,6 +262,15 @@ const MainContent = () => {
         element: <CategoryToursPage />,
       },
       { path: 'destinations-and-routes', element: <SEODirectoryPage /> },
+
+      // Dedicated Chittorgarh Local Service SEO Landing Pages
+      { path: 'school-educational-trips-chittorgarh', element: <LocalServiceSEOPage slug="school-educational-trips-chittorgarh" /> },
+      { path: 'chittorgarh-family-tour-packages', element: <LocalServiceSEOPage slug="chittorgarh-family-tour-packages" /> },
+      { path: 'chittorgarh-railway-station-taxi', element: <LocalServiceSEOPage slug="chittorgarh-railway-station-taxi" /> },
+      { path: 'chittorgarh-bus-stand-taxi', element: <LocalServiceSEOPage slug="chittorgarh-bus-stand-taxi" /> },
+      { path: 'chittorgarh-fort-auto-rickshaw', element: <LocalServiceSEOPage slug="chittorgarh-fort-auto-rickshaw" /> },
+      { path: 'chittorgarh-to-sanwariya-seth-taxi', element: <LocalServiceSEOPage slug="chittorgarh-to-sanwariya-seth-taxi" /> },
+      { path: 'chittorgarh-to-nathdwara-taxi', element: <LocalServiceSEOPage slug="chittorgarh-to-nathdwara-taxi" /> },
 
       // Paid Landing Pages
       { path: 'landing/:campaignType', element: <CampaignLandingPage /> },

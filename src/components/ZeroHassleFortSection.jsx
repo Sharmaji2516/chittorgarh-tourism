@@ -34,7 +34,7 @@ export default function ZeroHassleFortSection() {
 
   return (
     <section className="bg-[#F8F5EF] py-14 sm:py-20" dir={isRtl ? 'rtl' : 'ltr'}>
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto w-full max-w-[1800px] px-4 sm:px-6 lg:px-10">
         {/* Hero Header (Centered, No Photo, Luxury Card) */}
         <div className="overflow-hidden rounded-3xl border-2 border-[#C49A32]/50 bg-gradient-to-br from-[#1d1410] via-[#4a1219] to-[#19130f] px-6 py-10 text-center text-white shadow-2xl sm:px-12 sm:py-14">
           <div className="mx-auto max-w-3xl">
