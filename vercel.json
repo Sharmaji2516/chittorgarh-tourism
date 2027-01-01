@@ -12,6 +12,16 @@
       ],
       "destination": "https://www.visitchittorgarh.in/$1",
       "statusCode": 301
+    },
+    {
+      "source": "/chittorgarh-taxi-and-guide-package",
+      "destination": "/royal-journeys",
+      "statusCode": 301
+    },
+    {
+      "source": "/:lang(hi|fr|de|it|es|ja|he|ar)/chittorgarh-taxi-and-guide-package",
+      "destination": "/:lang/royal-journeys",
+      "statusCode": 301
     }
   ],
   "rewrites": [

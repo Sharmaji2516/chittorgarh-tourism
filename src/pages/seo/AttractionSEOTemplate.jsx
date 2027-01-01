@@ -6,6 +6,8 @@ import SEOHead from '../../components/seo/SEOHead';
 import Breadcrumbs from '../../components/seo/Breadcrumbs';
 import { SITE_URL, buildBreadcrumbSchema } from '../../utils/seoHelpers';
 import RelatedPages from '../../components/seo/RelatedPages';
+import ContextualBookingBox from '../../components/ContextualBookingBox';
+import InlineBookingTip from '../../components/InlineBookingTip';
 import { getRelatedLinksForPage } from '../../data/seo';
 import { trackWhatsAppClick } from '../../utils/analytics';
 
@@ -198,6 +200,9 @@ const AttractionSEOTemplate = ({ page }) => {
             </div>
           </section>
         )}
+
+        <InlineBookingTip />
+        <ContextualBookingBox source={`attraction_${page.slug || 'fort'}`} />
 
         <RelatedPages links={relatedLinks} title="Nearby Landmarks & Planning Guides" />
       </div>

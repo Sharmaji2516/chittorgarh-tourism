@@ -221,6 +221,40 @@ const HomePage = () => {
       {/* SECTION 1: Premium Hero Section */}
       <Hero />
 
+      {/* Above-the-Fold Quick Booking Strip */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-5 pb-2">
+        <div className="rounded-2xl bg-white border border-[#EFE7D9] shadow-md px-3 py-3 sm:px-5 sm:py-4">
+          <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-2.5">
+            {[
+              { label: lang === 'hi' ? 'टैक्सी बुक करें' : 'Book Taxi', to: '/service/taxi', style: 'bg-[#4a1219] text-amber-100 hover:bg-[#5f1a23]' },
+              { label: lang === 'hi' ? 'ऑटो बुक करें' : 'Book Auto', to: '/chittorgarh-fort-auto-rickshaw', style: 'bg-[#F8F5EF] text-[#25231F] border border-[#C49A32]/40 hover:bg-[#EFE7D9]' },
+              { label: lang === 'hi' ? 'गाइड बुक करें' : 'Book Guide', to: '/service/guide', style: 'bg-[#F8F5EF] text-[#25231F] border border-[#C49A32]/40 hover:bg-[#EFE7D9]' },
+              { label: lang === 'hi' ? 'फोर्ट पैकेज' : 'Fort Packages', to: '/royal-journeys', style: 'bg-amber-400 text-[#2b0b10] hover:bg-amber-300' },
+              { label: lang === 'hi' ? 'सांवरिया सेठ' : 'Sanwariya Seth', to: '/chittorgarh-to-sanwariya-seth-taxi', style: 'bg-[#F8F5EF] text-[#25231F] border border-[#C49A32]/40 hover:bg-[#EFE7D9]' },
+              { label: lang === 'hi' ? 'होटल बुक करें' : 'Book Hotel', to: '/stays', style: 'bg-[#F8F5EF] text-[#25231F] border border-[#C49A32]/40 hover:bg-[#EFE7D9]' },
+            ].map((item) => (
+              <NavLink
+                key={item.to}
+                to={getHref(item.to)}
+                className={`px-3.5 py-2 rounded-xl text-[11px] sm:text-xs font-bold uppercase tracking-wide transition-all active:scale-95 whitespace-nowrap ${item.style}`}
+              >
+                {item.label}
+              </NavLink>
+            ))}
+            <a
+              href={VERIFIED_WA_LINK}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() => trackWhatsAppClick('home_quick_strip')}
+              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-[11px] sm:text-xs font-bold uppercase tracking-wide transition-all active:scale-95 whitespace-nowrap"
+            >
+              <MessageCircle className="w-3.5 h-3.5" />
+              {lang === 'hi' ? 'व्हाट्सएप कोट' : 'WhatsApp Quote'}
+            </a>
+          </div>
+        </div>
+      </section>
+
       {/* Rajasthan Government Approved Startup Recognition Strip */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 pb-8 sm:pb-12">
         <div className="rounded-2xl sm:rounded-3xl bg-gradient-to-r from-[#1C1A17] via-[#2B241D] to-[#1C1A17] border-2 border-[#C49A32]/65 px-5 py-4 sm:px-8 sm:py-5 shadow-xl flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
@@ -322,66 +356,66 @@ const HomePage = () => {
           </div>
 
           <div className="p-6 sm:p-8 lg:p-10 space-y-5 bg-gradient-to-br from-[#FFFDF9] via-white to-[#FFF8E7]/50 text-center">
-              <div className="max-w-3xl mx-auto">
-                <h2 className="text-2xl sm:text-3xl lg:text-4xl font-serif font-black text-[#25231F] leading-tight">
-                  {safetyT.headline}
-                </h2>
-                <p className="text-sm sm:text-base font-bold text-[#A65F3D] mt-2">
-                  {safetyT.subheadline}
-                </p>
-              </div>
+            <div className="max-w-3xl mx-auto">
+              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-serif font-black text-[#25231F] leading-tight">
+                {safetyT.headline}
+              </h2>
+              <p className="text-sm sm:text-base font-bold text-[#A65F3D] mt-2">
+                {safetyT.subheadline}
+              </p>
+            </div>
 
-              <div className="space-y-3 text-xs sm:text-sm text-[#25231F]/85 leading-relaxed max-w-3xl mx-auto">
-                <p>{safetyT.p1}</p>
-                <p className="p-3.5 rounded-xl bg-[#FFF8E7] border border-[#C49A32]/60 font-medium text-[#25231F]">
-                  {safetyT.p2}
-                </p>
-              </div>
+            <div className="space-y-3 text-xs sm:text-sm text-[#25231F]/85 leading-relaxed max-w-3xl mx-auto">
+              <p>{safetyT.p1}</p>
+              <p className="p-3.5 rounded-xl bg-[#FFF8E7] border border-[#C49A32]/60 font-medium text-[#25231F]">
+                {safetyT.p2}
+              </p>
+            </div>
 
-              <div className="rounded-2xl bg-[#F8F5EF] border border-[#C49A32]/35 p-4 sm:p-5 space-y-3 shadow-inner text-left">
-                <h3 className="text-xs font-black uppercase tracking-[0.18em] text-[#25231F] flex items-center justify-center gap-2">
-                  <CheckCircle2 className="w-4 h-4 text-emerald-700" />
-                  {safetyT.commitTitle}
-                </h3>
-                <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-[#25231F]/90">
-                  {safetyT.commitments.map((item, idx) => (
-                    <li key={idx} className="flex items-start gap-2 bg-white/80 px-3 py-2 rounded-lg border border-[#EFE7D9]">
-                      <CheckCircle2 className="w-3.5 h-3.5 text-emerald-700 shrink-0 mt-0.5" />
-                      <span>{item}</span>
-                    </li>
-                  ))}
-                </ul>
-                <p className="text-xs font-black text-[#A65F3D] pt-1 text-center">
-                  {safetyT.closing}
-                </p>
-              </div>
+            <div className="rounded-2xl bg-[#F8F5EF] border border-[#C49A32]/35 p-4 sm:p-5 space-y-3 shadow-inner text-left">
+              <h3 className="text-xs font-black uppercase tracking-[0.18em] text-[#25231F] flex items-center justify-center gap-2">
+                <CheckCircle2 className="w-4 h-4 text-emerald-700" />
+                {safetyT.commitTitle}
+              </h3>
+              <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-[#25231F]/90">
+                {safetyT.commitments.map((item, idx) => (
+                  <li key={idx} className="flex items-start gap-2 bg-white/80 px-3 py-2 rounded-lg border border-[#EFE7D9]">
+                    <CheckCircle2 className="w-3.5 h-3.5 text-emerald-700 shrink-0 mt-0.5" />
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+              <p className="text-xs font-black text-[#A65F3D] pt-1 text-center">
+                {safetyT.closing}
+              </p>
+            </div>
 
-              <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
-                <NavLink
-                  to={getLocalizedPath('/tourist-safety', lang)}
-                  className="px-5 py-3.5 bg-[#25231F] hover:bg-[#3B3731] text-white rounded-xl text-xs font-black uppercase tracking-wider inline-flex items-center gap-2 transition-all shadow-md"
-                >
-                  <ShieldCheck className="w-4 h-4 text-[#DFBA5A]" />
-                  {safetyT.ctaExplore}
-                </NavLink>
-                <NavLink
-                  to={`${getLocalizedPath('/tourist-safety', lang)}#report-concern`}
-                  className="px-5 py-3.5 bg-[#FFF8E7] hover:bg-[#EFE7D9] text-[#25231F] border-2 border-[#C49A32] rounded-xl text-xs font-black uppercase tracking-wider inline-flex items-center gap-2 transition-all"
-                >
-                  <AlertCircle className="w-4 h-4 text-[#A65F3D]" />
-                  {safetyT.ctaReport}
-                </NavLink>
-                <a
-                  href={VERIFIED_WA_LINK}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  onClick={() => trackWhatsAppClick('home_safety_notice_wa')}
-                  className="px-5 py-3.5 bg-emerald-600 hover:bg-emerald-500 text-white rounded-xl text-xs font-black uppercase tracking-wider inline-flex items-center gap-2 transition-all shadow-md"
-                >
-                  <MessageCircle className="w-4 h-4" />
-                  {safetyT.ctaSupport}
-                </a>
-              </div>
+            <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
+              <NavLink
+                to={getLocalizedPath('/tourist-safety', lang)}
+                className="px-5 py-3.5 bg-[#25231F] hover:bg-[#3B3731] text-white rounded-xl text-xs font-black uppercase tracking-wider inline-flex items-center gap-2 transition-all shadow-md"
+              >
+                <ShieldCheck className="w-4 h-4 text-[#DFBA5A]" />
+                {safetyT.ctaExplore}
+              </NavLink>
+              <NavLink
+                to={`${getLocalizedPath('/tourist-safety', lang)}#report-concern`}
+                className="px-5 py-3.5 bg-[#FFF8E7] hover:bg-[#EFE7D9] text-[#25231F] border-2 border-[#C49A32] rounded-xl text-xs font-black uppercase tracking-wider inline-flex items-center gap-2 transition-all"
+              >
+                <AlertCircle className="w-4 h-4 text-[#A65F3D]" />
+                {safetyT.ctaReport}
+              </NavLink>
+              <a
+                href={VERIFIED_WA_LINK}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => trackWhatsAppClick('home_safety_notice_wa')}
+                className="px-5 py-3.5 bg-emerald-600 hover:bg-emerald-500 text-white rounded-xl text-xs font-black uppercase tracking-wider inline-flex items-center gap-2 transition-all shadow-md"
+              >
+                <MessageCircle className="w-4 h-4" />
+                {safetyT.ctaSupport}
+              </a>
+            </div>
           </div>
         </div>
 

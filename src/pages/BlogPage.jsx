@@ -1,4 +1,6 @@
 import React, { useState, useMemo, useEffect } from 'react';
+import ContextualBookingBox from '../components/ContextualBookingBox';
+import InlineBookingTip from '../components/InlineBookingTip';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Calendar, Clock, User, ArrowLeft, ArrowRight, Search, Share2, MessageCircle, Compass, Check, BookOpen, Tag, Landmark, Car, Sparkles, UtensilsCrossed } from 'lucide-react';
 import { BLOG_CATEGORIES } from '../data/blogData';
@@ -71,23 +73,23 @@ const BlogPage = () => {
   const filteredPosts = useMemo(() => {
     return localizedPosts.filter(post => {
       const selectedCategoryLabel = catMap[activeCategoryKey] || activeCategoryKey;
-      const matchesCategory = activeCategoryKey === 'All' || 
-        post.category === selectedCategoryLabel || 
+      const matchesCategory = activeCategoryKey === 'All' ||
+        post.category === selectedCategoryLabel ||
         (post.tags && post.tags.includes(selectedCategoryLabel));
-      
+
       const q = searchQuery.trim().toLowerCase();
       const matchesSearch = q === '' ||
         post.title.toLowerCase().includes(q) ||
         post.summary.toLowerCase().includes(q) ||
         post.content.toLowerCase().includes(q);
-      
+
       return matchesCategory && matchesSearch;
     });
   }, [activeCategoryKey, searchQuery, localizedPosts, catMap]);
 
   const handleShare = (post, platform) => {
-    const postUrl = typeof window !== 'undefined' 
-      ? `${window.location.origin}${getLocalizedPath(`/blog/${post.id}`, lang)}` 
+    const postUrl = typeof window !== 'undefined'
+      ? `${window.location.origin}${getLocalizedPath(`/blog/${post.id}`, lang)}`
       : `https://www.visitchittorgarh.in${getLocalizedPath(`/blog/${post.id}`, lang)}`;
     const text = `Check out this Chittorgarh travel article: "${post.title}"`;
 
@@ -112,35 +114,35 @@ const BlogPage = () => {
 
   const activeSchema = selectedPost
     ? [
-        {
-          "@context": "https://schema.org",
-          "@type": "BlogPosting",
-          "headline": selectedPost.title,
-          "description": selectedPost.summary,
-          "url": `https://www.visitchittorgarh.in${getLocalizedPath(`/blog/${selectedPost.id}`, lang)}`,
-          "author": {
-            "@type": "Organization",
-            "name": selectedPost.author || "Visit Chittorgarh — Mewari Heritage Desk"
-          },
-          "publisher": {
-            "@type": "Organization",
-            "name": "Visit Chittorgarh",
-            "logo": {
-              "@type": "ImageObject",
-              "url": "https://www.visitchittorgarh.in/chittorgarh-tourism-logo.png"
-            }
-          }
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": selectedPost.title,
+        "description": selectedPost.summary,
+        "url": `https://www.visitchittorgarh.in${getLocalizedPath(`/blog/${selectedPost.id}`, lang)}`,
+        "author": {
+          "@type": "Organization",
+          "name": selectedPost.author || "Visit Chittorgarh — Mewari Heritage Desk"
         },
-        {
-          "@context": "https://schema.org",
-          "@type": "BreadcrumbList",
-          "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.visitchittorgarh.in/" },
-            { "@type": "ListItem", "position": 2, "name": pageT.title || "Travel Blog", "item": `https://www.visitchittorgarh.in${getLocalizedPath('/blog', lang)}` },
-            { "@type": "ListItem", "position": 3, "name": selectedPost.title, "item": `https://www.visitchittorgarh.in${getLocalizedPath(`/blog/${selectedPost.id}`, lang)}` }
-          ]
+        "publisher": {
+          "@type": "Organization",
+          "name": "Visit Chittorgarh",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://www.visitchittorgarh.in/chittorgarh-tourism-logo.png"
+          }
         }
-      ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.visitchittorgarh.in/" },
+          { "@type": "ListItem", "position": 2, "name": pageT.title || "Travel Blog", "item": `https://www.visitchittorgarh.in${getLocalizedPath('/blog', lang)}` },
+          { "@type": "ListItem", "position": 3, "name": selectedPost.title, "item": `https://www.visitchittorgarh.in${getLocalizedPath(`/blog/${selectedPost.id}`, lang)}` }
+        ]
+      }
+    ]
     : BLOG_SCHEMA;
 
   return (
@@ -245,11 +247,10 @@ const BlogPage = () => {
                         setActiveCategoryKey('All');
                         setSearchQuery(searchQuery === kw ? '' : kw);
                       }}
-                      className={`px-3 py-1 rounded-full text-[11px] font-bold border transition-colors ${
-                        searchQuery === kw
+                      className={`px-3 py-1 rounded-full text-[11px] font-bold border transition-colors ${searchQuery === kw
                           ? 'bg-[#C49A32] text-[#1C1A17] border-[#C49A32]'
                           : 'bg-white text-[#25231F]/75 border-[#EFE7D9] hover:border-[#C49A32]'
-                      }`}
+                        }`}
                     >
                       #{kw}
                     </button>
@@ -265,11 +266,10 @@ const BlogPage = () => {
                     <button
                       key={catKey}
                       onClick={() => setActiveCategoryKey(catKey)}
-                      className={`px-4 py-2 rounded-xl text-xs font-bold tracking-wide transition-all ${
-                        activeCategoryKey === catKey
+                      className={`px-4 py-2 rounded-xl text-xs font-bold tracking-wide transition-all ${activeCategoryKey === catKey
                           ? 'bg-[#25231F] text-white shadow-md'
                           : 'bg-white text-[#25231F]/70 border border-[#EFE7D9] hover:border-[#C49A32] hover:text-[#25231F]'
-                      }`}
+                        }`}
                     >
                       {label}
                     </button>
@@ -503,6 +503,9 @@ const BlogPage = () => {
                     </NavLink>
                   </div>
                 )}
+
+                <InlineBookingTip />
+                <ContextualBookingBox source={`blog_${selectedPost.slug || 'article'}`} />
               </article>
             </motion.div>
           )}

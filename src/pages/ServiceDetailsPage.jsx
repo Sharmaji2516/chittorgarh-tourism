@@ -92,7 +92,7 @@ const ServiceDetailsPage = () => {
             desc: pageT.taxiDesc || taxiT.desc || "Punctual, sanitized private cabs for Chittorgarh Fort exploration, Udaipur airport transfers, and customized Rajasthan road trips. Chauffeurs are local, courteous, and highly experienced.",
             question: pageT.taxiWhy || "Why Book Our Private Cab Fleet?",
             badge: "Sanitized AC Private Chauffeur Fleet • Doorstep Transfers",
-            startingPrice: "Starting From ₹1,699",
+            startingPrice: "Starting From ₹1,799",
             startingNote: "*Starting Price – Tolls & Parking Extra (as applicable). Rates vary by route & vehicle.",
             valuePillars: [
                 { title: "Mineral Water Included", subtitle: "Complimentary Bottles in Every Cab", icon: Droplets },
@@ -111,7 +111,7 @@ const ServiceDetailsPage = () => {
                 {
                     name: "AC Sedan (Swift Dzire / Etios)",
                     capacity: "1 - 4 Guests",
-                    price: "Starting From ₹999",
+                    price: "Starting From ₹1,799",
                     tag: "Most Popular for Couples & Small Families",
                     features: [
                         "Complimentary Packaged Mineral Water Bottles",
@@ -171,7 +171,7 @@ const ServiceDetailsPage = () => {
             desc: pageT.guideDesc || guideT.desc || "Unlock the epic history of Mewar with certified local historians who narrate the true legends of Rani Padmini, Maharana Kumbha, and the historic sieges with deep scholarly reverence. Certified guides available in English, French (Français), German (Deutsch), Spanish & Hindi.",
             question: pageT.guideWhy || "What Makes Our Historians Exceptional?",
             badge: "District Tourism Approved / Local Guide",
-            startingPrice: "Starting From ₹999",
+            startingPrice: "Starting From ₹1,250",
             startingNote: "*Rates may vary based on group size & foreign language selection",
             valuePillars: [
                 { title: "Local Guide Expertise", subtitle: "District Tourism Approved / Local Guide", icon: Award },
@@ -197,7 +197,7 @@ const ServiceDetailsPage = () => {
                 {
                     title: "Half-Day Citadel Heritage Tour",
                     duration: "3 – 4 Hours",
-                    price: "Starting From ₹999",
+                    price: "Starting From ₹1,250",
                     target: "English / Hindi Certified Historian",
                     highlights: [
                         "All 7 Historic Fort Gates (Padan Pol to Ram Pol)",
@@ -210,7 +210,7 @@ const ServiceDetailsPage = () => {
                 {
                     title: "Full-Day Deep Citadel & Temples Expedition",
                     duration: "6 – 7 Hours",
-                    price: "Starting From ₹2,500 (~$30 USD)",
+                    price: "Custom Quote on WhatsApp",
                     target: "Complete 700-Acre Fort Circuit",
                     highlights: [
                         "All 65 Protected Monuments & Temples",
@@ -261,7 +261,7 @@ const ServiceDetailsPage = () => {
             desc: t.staysPage?.desc || "Rest like royalty in verified heritage havelis, boutique fort-view palaces, and comfortable luxury resorts with personalized concierge assistance.",
             question: "Our Heritage Stay Promise",
             badge: "Verified Heritage Partner Havelis & Resorts",
-            startingPrice: "Starting From ₹2,500 / Night",
+            startingPrice: "Custom Quote on WhatsApp",
             startingNote: "*Rates vary by season & heritage room category",
             valuePillars: [
                 { title: "Fort View Properties", subtitle: "Direct Views of the Historic Ramparts", icon: Hotel },
@@ -281,7 +281,7 @@ const ServiceDetailsPage = () => {
             desc: t.flavorsPage?.desc || "Indulge in royal Rajasthani recipes passed down through generations. Prepared in pure desi ghee with signature spice blends.",
             question: "Culinary Highlights",
             badge: "Hygienic Verified Heritage Dining Halls",
-            startingPrice: "Starting From ₹350 / Thali",
+            startingPrice: "Custom Quote on WhatsApp",
             startingNote: "*Pure Desi Ghee & Mild Spices for International Guests",
             valuePillars: [
                 { title: "Pure Desi Ghee", subtitle: "Slow-Cooked Authentic Recipes", icon: Utensils },
@@ -301,7 +301,7 @@ const ServiceDetailsPage = () => {
             desc: "Relax with freshly brewed artisan coffee, continental bites, and panoramic rooftop sunset views overlooking the ancient ramparts.",
             question: "Cafe Ambiance",
             badge: "Panoramic Rooftop Fort Sunset Spots",
-            startingPrice: "Starting From ₹150",
+            startingPrice: "Custom Quote on WhatsApp",
             startingNote: "*Artisan Coffees, Fresh Pastas & Local Snacks",
             valuePillars: [
                 { title: "Sunset Rampart Views", subtitle: "Unrivaled Photography Vantage Points", icon: Coffee },
@@ -321,7 +321,7 @@ const ServiceDetailsPage = () => {
             desc: "Capture timeless holiday memories against the monumental sandstone arches, carved towers, and serene water pavilions of Chittorgarh.",
             question: "Photography Packages",
             badge: "Verified Fort Portrait & Heritage Photographers",
-            startingPrice: "Starting From ₹3,500",
+            startingPrice: "Custom Quote on WhatsApp",
             startingNote: "*High-Res Edited Portraits Delivered in 48 Hours",
             valuePillars: [
                 { title: "Golden Hour Shoots", subtitle: "Sunset Light at Suraj Pol & Gaumukh", icon: Camera },
@@ -341,7 +341,7 @@ const ServiceDetailsPage = () => {
             desc: "Pose in regal Rajasthani safas and traditional royal attire on trained Marwari horses outside the grand fort gates.",
             question: "Experience Highlights",
             badge: "Authentic Marwari Steeds & Heritage Attire",
-            startingPrice: "Starting From ₹500",
+            startingPrice: "Custom Quote on WhatsApp",
             startingNote: "*Includes Souvenir Print & Traditional Turban Styling",
             valuePillars: [
                 { title: "Royal Marwari Steeds", subtitle: "Trained Horses with Curved Ears", icon: Sparkles },

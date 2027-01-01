@@ -241,7 +241,7 @@ const Navbar = () => {
                   }}
                   aria-label="Go back"
                   className={cn(
-                    'w-8 h-8 sm:w-9 sm:h-9 rounded-xl border flex items-center justify-center transition-all active:scale-95 shrink-0 shadow-sm',
+                    'w-8 h-8 sm:w-9 sm:h-9 rounded-xl border flex xl:hidden items-center justify-center transition-all active:scale-95 shrink-0 shadow-sm',
                     scrolled || !isHome || isOpen
                       ? 'bg-white border-[#EFE7D9] text-[#25231F] hover:bg-[#EFE7D9]/40'
                       : 'bg-white/20 hover:bg-white/30 border-white/30 text-white backdrop-blur-md'
@@ -260,7 +260,7 @@ const Navbar = () => {
               >
                 <div className="w-10 h-10 sm:w-13 sm:h-13 flex items-center justify-center shrink-0 drop-shadow-md group-hover:scale-105 transition-transform">
                   <img
-                    src="/chittorgarh-tourism-logo.webp"
+                    src="/chittorgarh-tourism-logo-128.webp"
                     alt="Visit Chittorgarh Official Heritage Emblem"
                     width={52}
                     height={52}
@@ -286,7 +286,7 @@ const Navbar = () => {
             </div>
 
             {/* Desktop Menu — Exact 8 Items, Full-Width Fluid, Zero Scrollbar */}
-            <div className="hidden xl:flex items-center justify-center gap-0.5 xl:gap-1 2xl:gap-5 flex-1 min-w-0 mx-2 2xl:mx-4">
+            <div className="hidden xl:flex items-center justify-center gap-0.5 2xl:gap-4 flex-1 min-w-0 mx-2 2xl:mx-4">
               {desktopNavLinks.map((link) => {
                 if (link.isAnchor) {
                   return (
@@ -487,7 +487,7 @@ const Navbar = () => {
                 <div className="flex items-center gap-2.5">
                   <div className="w-10 h-10 flex items-center justify-center shrink-0 drop-shadow-sm">
                     <img
-                      src="/chittorgarh-tourism-logo.webp"
+                      src="/chittorgarh-tourism-logo-128.webp"
                       alt="Visit Chittorgarh"
                       className="w-full h-full object-contain"
                     />

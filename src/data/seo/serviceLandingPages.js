@@ -63,7 +63,6 @@ export const SERVICE_LANDING_PAGES_SEO = [
       { to: '/service/taxi', label: 'All Taxi & Auto Tariffs' },
       { to: '/service/guide', label: 'Book District Tourism Approved / Local Guide' },
       { to: '/chittorgarh-to-sanwariya-seth-taxi', label: 'Chittorgarh to Sanwariya Seth Taxi' },
-      { to: '/chittorgarh-taxi-and-guide-package', label: 'Taxi + Guide Combo Package' },
     ],
   },
   {
@@ -306,66 +305,4 @@ export const SERVICE_LANDING_PAGES_SEO = [
       { to: '/stays', label: 'Explore Stays in Chittorgarh' },
     ],
   },
-  {
-    type: 'serviceLanding',
-    slug: 'chittorgarh-taxi-and-guide-package',
-    name: 'Chittorgarh Taxi & Guide Package',
-    seoTitle: 'Chittorgarh Taxi & Guide Combo Package | All-In-One',
-    metaDescription:
-      'Combine your private Chittorgarh sightseeing cab and District Tourism Approved / Local Guide in one seamless booking. Starting Price – Tolls & Parking Extra.',
-    badge: 'Cab + District Tourism Approved / Local Guide',
-    h1: 'Chittorgarh Taxi & Tour Guide Combo Package',
-    subtitle:
-      'Skip unverified gate touts and separate coordination—book your AC cab (or Auto) together with a District Tourism Approved / Local Guide in one clean WhatsApp booking.',
-    heroImage: '/home-banner/fort-4.jpg',
-    imageAlt: 'Chittorgarh taxi and local tour guide sightseeing combo package',
-    startingPriceLabel: 'Cab (From ₹1,199 / ₹300) + Guide (From ₹499)',
-    priceDisclaimer: 'Starting Price – Tolls & Parking Extra (as applicable)',
-    options: [
-      {
-        title: 'Budget Combo: Auto + Local Guide',
-        capacity: '2 – 4 Passengers',
-        price: 'Auto From ₹300 + Guide From ₹499',
-        note: 'Great for 3–4 hour Chittorgarh Fort sightseeing. Parking extra as applicable.',
-      },
-      {
-        title: 'Comfort Combo: AC Sedan + Local Guide',
-        capacity: 'Up to 4 Passengers',
-        price: 'Sedan From ₹1,199 + Guide From ₹499',
-        note: 'Doorstep hotel/station pickup + full 700-acre Fort tour. Tolls & parking extra.',
-      },
-      {
-        title: 'Full-Day Fort + Sanwariya Ji + Guide',
-        capacity: 'Up to 4 Passengers',
-        price: 'Sedan From ₹3,100 + Guide Option',
-        note: 'Heritage Fort exploration followed by Sanwariya Seth Darshan. Tolls & parking extra.',
-      },
-    ],
-    inclusions: [
-      'Coordinated private vehicle + District Tourism Approved / Local Guide',
-      'All 7 Fort Pols, Vijay Stambha, Kumbha Palace, Gaumukh & Padmini Palace coverage',
-      'Zero forced shopping stops guarantee',
-    ],
-    exclusions: [
-      'Vehicle parking fees & highway tolls (extra as applicable)',
-      'ASI monument entry tickets (₹40 Indian / ₹600 Foreign) & meals',
-      'Extra charges for international language guides (confirmed on WhatsApp)',
-    ],
-    faqs: [
-      {
-        q: 'Why book Taxi and Guide together instead of separately at the gate?',
-        a: 'Your driver and District Tourism Approved / Local Guide coordinate every monument drop-off inside the 700-acre fort, saving time and protecting you from unverified touts.',
-      },
-      {
-        q: 'Are monument entry tickets, tolls, and parking included in the combo starting price?',
-        a: 'No. Listed rates are starting prices; tolls, parking, and ASI entry tickets are extra as applicable.',
-      },
-    ],
-    relatedLinks: [
-      { to: '/service/taxi', label: 'Taxi & Auto Services' },
-      { to: '/service/guide', label: 'Tour Guide Categories & Rates' },
-      { to: '/chittorgarh-1-day-tour', label: '1-Day Chittorgarh Tour Plan' },
-    ],
-  },
 ];
-

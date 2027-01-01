@@ -1,6 +1,8 @@
 import React from 'react';
 import { NavLink } from 'react-router-dom';
 import SEOHead from '../../components/SEOHead';
+import ContextualBookingBox from '../../components/ContextualBookingBox';
+import InlineBookingTip from '../../components/InlineBookingTip';
 import { Clock, Ticket, ShieldCheck, Compass, MessageCircle, Phone, AlertCircle, Award, CheckCircle2, ChevronRight, Info } from 'lucide-react';
 import { trackWhatsAppClick, trackPhoneCallClick } from '../../utils/analytics';
 
@@ -262,6 +264,11 @@ const ChittorgarhFortTimingsTickets = () => {
           ))}
         </div>
       </section>
+
+      <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <InlineBookingTip />
+        <ContextualBookingBox source="fort_timings_tickets" />
+      </div>
     </div>
   );
 };

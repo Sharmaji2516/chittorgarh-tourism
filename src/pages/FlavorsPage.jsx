@@ -1,4 +1,6 @@
 import React, { useState } from 'react';
+import ContextualBookingBox from '../components/ContextualBookingBox';
+import InlineBookingTip from '../components/InlineBookingTip';
 import Section from '../components/Section';
 import VendorCard from '../components/VendorCard';
 import { motion, AnimatePresence } from 'framer-motion';
@@ -380,6 +382,9 @@ const FlavorsPage = ({ filteredVendors = [], filteredCafes = [], searchQuery }) 
                         </div>
                     </div>
                 </div>
+
+                <InlineBookingTip />
+                <ContextualBookingBox source="flavors_food_guide" />
             </div>
         </div>
     );

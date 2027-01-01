@@ -61,6 +61,8 @@ const Hero = () => {
               src={BANNER_IMAGES[currentSlide].src}
               alt={BANNER_IMAGES[currentSlide].alt}
               draggable={false}
+              fetchPriority={currentSlide === 0 ? 'high' : 'auto'}
+              decoding="async"
               className="relative z-10 w-full h-full object-contain object-center select-none"
             />
           </motion.div>
